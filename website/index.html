@@ -1,0 +1,782 @@
+<!doctype html>
+<!--
+ [INPUT]: 构建脚本填入各平台安装包、统计 ID 与缓存版本。
+ [OUTPUT]: 提供整窗截图、口水词逐句试听、交互工作台与四个下载入口。
+ [POS]: 官网首页。核心内容独立于交互脚本和 WebGL。
+ [PROTOCOL]: Update this header on change, then check AGENTS.md
+-->
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#08090a" />
+		<title>灵录 Capwise · 免费开源的跨平台录屏与视频剪辑工具</title>
+		<meta
+			name="description"
+			content="灵录 Capwise 是面向 Windows、macOS 和 Linux 的免费开源录屏与剪辑工作台。录完后可自动识别字幕、增强人声，并用配置好的 AI 校对和翻译。继续按文字剪辑、加贴纸与配乐，再导出成片。"
+		/>
+		<link rel="canonical" href="https://capwise.qiaomu.ai/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="zh_CN" />
+		<meta property="og:site_name" content="灵录 Capwise" />
+		<meta property="og:title" content="灵录 Capwise · 录屏结束，剪辑自动搞定" />
+		<meta property="og:description" content="自动缩放、清理口水词、录后双语字幕和 CLI 批量导出。免费开源，项目保存在本机。" />
+		<meta property="og:url" content="https://capwise.qiaomu.ai/" />
+		<meta property="og:image" content="https://capwise.qiaomu.ai/assets/social-card.png?v=__ASSET_VERSION__" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@vista8" />
+		<meta name="twitter:title" content="灵录 Capwise · 录屏结束，剪辑自动搞定" />
+		<meta name="twitter:description" content="自动缩放、清理口水词、录后双语字幕和 CLI 批量导出。" />
+		<meta name="twitter:image" content="https://capwise.qiaomu.ai/assets/social-card.png?v=__ASSET_VERSION__" />
+		<link rel="icon" href="/assets/app-icon.png?v=__ASSET_VERSION__" type="image/png" />
+		<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=__ASSET_VERSION__" />
+		<link rel="manifest" href="/site.webmanifest?v=__ASSET_VERSION__" />
+		<link rel="preload" href="/assets/bilingual.webp?v=__ASSET_VERSION__" as="image" />
+		<link rel="stylesheet" href="/styles.css?v=__ASSET_VERSION__" />
+		<link rel="stylesheet" href="/features.css?v=__ASSET_VERSION__" />
+		<link rel="stylesheet" href="/showcase.css?v=__ASSET_VERSION__" />
+		<script defer src="https://umami.qiaomu.ai/script.js" data-website-id="__UMAMI_ID__" data-domains="capwise.qiaomu.ai"></script>
+		<script defer src="/app.js?v=__ASSET_VERSION__"></script>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "SoftwareApplication",
+				"name": "灵录 Capwise",
+				"url": "https://capwise.qiaomu.ai/",
+				"applicationCategory": "MultimediaApplication",
+				"operatingSystem": "Windows x64, macOS (Apple Silicon 13.3+ or Intel), Linux x64",
+				"description": "开源跨平台录屏与剪辑工作台，支持字幕、配音、画面美化、提词器及 AI 辅助剪辑。",
+				"offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+				"downloadUrl": "__DOWNLOAD_URLS__",
+				"license": "https://github.com/joeseesun/capwise/blob/main/LICENSE",
+				"author": { "@type": "Person", "name": "向阳乔木", "url": "https://qiaomu.ai" },
+				"isBasedOn": "https://github.com/CapSoftware/Cap"
+			}
+		</script>
+	</head>
+	<body>
+		<a class="skip-link" href="#main">跳到正文</a>
+		<header class="site-header">
+			<div class="nav-wrap">
+				<a class="brand" href="/" aria-label="灵录 Capwise 首页"
+					><img src="/assets/app-icon.png?v=__ASSET_VERSION__" width="34" height="34" alt="" /><span
+						>灵录 <span class="brand-en">Capwise</span></span
+					></a
+				>
+				<nav aria-label="主导航" id="nav">
+					<a href="#tour">工作台</a><a href="#features">核心功能</a><a href="#cli">CLI</a><a href="/music/">配乐库</a><a href="#faq">常见问题</a>
+				</nav>
+				<div class="actions">
+					<a class="github" href="https://github.com/joeseesun/capwise"
+						><svg aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub</span></a
+					>
+					<a class="button small" href="#download">免费下载</a>
+					<button type="button" class="menu" aria-label="展开导航" aria-controls="nav" aria-expanded="false">
+						<svg aria-hidden="true"><use href="#i-menu"></use></svg>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main id="main">
+			<section class="hero section-wrap">
+				<div class="hero-copy">
+					<h1>录屏结束，<br />剪辑自动搞定</h1>
+					<p class="lead">灵录自动缩放、清理口水词、生成双语字幕。<br />免费开源，支持命令行批量导出。</p>
+					<div class="hero-buttons">
+						<a class="button" href="#download"
+							><svg aria-hidden="true"><use href="#i-download"></use></svg>免费下载</a
+						>
+						<a class="button secondary" id="watch" href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__"
+							><svg aria-hidden="true"><use href="#i-play"></use></svg>看导出效果 <span>00:24</span></a
+						>
+					</div>
+					<div class="systems">
+						<a href="#windows-x64"
+							><svg aria-hidden="true"><use href="#i-windows"></use></svg>Windows</a
+						><a href="#mac-arm"
+							><svg aria-hidden="true"><use href="#i-apple"></use></svg>macOS</a
+						><a href="#linux-x64"
+							><svg aria-hidden="true"><use href="#i-linux"></use></svg>Linux</a
+						>
+					</div>
+				</div>
+			</section>
+			<section id="tour" class="section-wrap tour-section" aria-label="灵录工作台">
+				<div class="tour-tabs" role="tablist" aria-label="查看实机操作">
+					<button type="button" role="tab" id="tour-tab-captions" aria-controls="tour-panel" aria-selected="true" data-tour="captions">
+						双语字幕
+					</button>
+					<button type="button" role="tab" id="tour-tab-zoom" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-tour="zoom">
+						自动缩放
+					</button>
+					<button type="button" role="tab" id="tour-tab-clean" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-tour="clean">
+						去口水词
+					</button>
+					<button type="button" role="tab" id="tour-tab-editor" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-tour="editor">
+						多轨剪辑
+					</button>
+					<button type="button" role="tab" id="tour-tab-export" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-tour="export">
+						导出
+					</button>
+				</div>
+				<div id="tour-panel" class="tour-panel" role="tabpanel" aria-labelledby="tour-tab-captions" tabindex="0">
+					<div class="tour-stage">
+						<img
+							id="tour-image"
+							src="/assets/bilingual.webp?v=__ASSET_VERSION__"
+							fetchpriority="high"
+							width="2400"
+							height="1506"
+							alt="灵录编辑器里的双语预览、字幕列表和时间线"
+						/>
+						<video
+							id="walkthrough"
+							muted
+							playsinline
+							loop
+							preload="none"
+							hidden
+							src="/assets/workspace.mp4?v=__ASSET_VERSION__"
+							aria-label="灵录工作台实机回放"
+						></video>
+						<button type="button" id="preview-toggle" hidden aria-label="播放实机回放">
+							<svg aria-hidden="true"><use href="#i-play"></use></svg>
+						</button>
+						<button type="button" id="enlarge-screenshot" aria-label="放大查看实机截图">
+							<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6" /></svg>
+						</button>
+					</div>
+					<div class="tour-caption">
+						<p id="tour-description">配置好模型，录完自动识别、校对、翻译。原文和译文可以分开改样式。</p>
+						<button id="tour-action" type="button" hidden>看字幕细节</button>
+					</div>
+				</div>
+				<div class="samples">
+					<span>macOS 实机录屏与截图 · 豆包男声配音 · 示例译文为人工编写</span>
+					<a href="/downloads/capwise-demo.zip?v=__ASSET_VERSION__">下载可编辑演示工程 ↓</a
+					><a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__">查看 24 秒成片 ↗</a>
+				</div>
+			</section>
+			<section class="section-wrap auto-section" id="features">
+				<div class="auto-copy">
+					<h2>按下停止，<br />灵录接着做。</h2>
+					<p>把每次都要做的事存成录后预设。录完一节课，灵录就开始听写、校对、翻译，再按你的设置处理人声、摄像头和语速。</p>
+					<ul class="check-list">
+						<li>录制时点击处自动缩放，观众跟得上操作</li>
+						<li>每一步都能关掉，或复制成自己的预设</li>
+						<li>改动都在工程里，随时调整、撤销</li>
+					</ul>
+					<p class="fine-print">只影响新录制。AI 校对和翻译需要先配置模型。未配置时，其余步骤照常完成。</p>
+				</div>
+				<div class="preset-card" aria-label="录后工作流预设示意">
+					<div class="preset-head">
+						<span class="rec-chip"><span class="rec-dot"></span>停止录制</span>
+						<span class="preset-name">乔木预设</span>
+					</div>
+					<ol class="preset-steps">
+						<li>
+							<svg aria-hidden="true"><use href="#i-captions"></use></svg>
+							<div><strong>识别字幕</strong><span>按句断开，时间对齐</span></div>
+							<em>自动</em>
+						</li>
+						<li>
+							<svg aria-hidden="true"><use href="#i-wand"></use></svg>
+							<div><strong>AI 校对字幕</strong><span>纠正错字，自动隐藏字幕里的口水词</span></div>
+							<em>开</em>
+						</li>
+						<li>
+							<svg aria-hidden="true"><use href="#i-globe"></use></svg>
+							<div><strong>自动翻译成双语字幕</strong><span>默认英文，可换成日语、法语等 16 种语言</span></div>
+							<em>开</em>
+						</li>
+						<li>
+							<svg aria-hidden="true"><use href="#i-mic"></use></svg>
+							<div><strong>人声增强</strong><span>讲解更清楚</span></div>
+							<em>开</em>
+						</li>
+						<li>
+							<svg aria-hidden="true"><use href="#i-camera"></use></svg>
+							<div><strong>摄像头美颜</strong><span>只处理摄像头，不动录屏画面</span></div>
+							<em>最大</em>
+						</li>
+						<li>
+							<svg aria-hidden="true"><use href="#i-gauge"></use></svg>
+							<div><strong>成片速度</strong><span>保持原声音高</span></div>
+							<em>1.25×</em>
+						</li>
+					</ol>
+					<div class="preset-foot">
+						<svg aria-hidden="true"><use href="#i-check"></use></svg>打开编辑器，检查一遍，导出
+					</div>
+				</div>
+			</section>
+			<section class="story section-wrap" id="visuals">
+				<div class="story-copy">
+					<h2>点到哪里，<br />就放大哪里。</h2>
+					<p>
+						跟随点击自动放大，或在时间线上手动指定区域。调整背景、留白、圆角与边框，再加上文字、箭头和贴纸。横屏、竖屏 9:16
+						都能出，屏幕和摄像头可以画中画，也可以并排。
+					</p>
+					<ul class="check-list">
+						<li>用关键帧控制贴纸和图片的位置、大小、旋转与透明度</li>
+						<li>标题、字幕条、标签与高亮文字样式</li>
+						<li>脱敏遮住密码、邮箱等隐私信息</li>
+						<li>用平台安全区、吸附参考线和手机缩略图预览检查封面</li>
+					</ul>
+				</div>
+				<div class="grading">
+					<a class="story-media" href="/assets/framing.webp?v=__ASSET_VERSION__" aria-label="放大查看画面设置实机截图">
+						<img
+							src="/assets/framing.webp?v=__ASSET_VERSION__"
+							width="2400"
+							height="1506"
+							loading="lazy"
+							alt="灵录编辑器，画面面板里的背景颜色、边距和圆角"
+						/>
+						<span>画面设置</span>
+					</a>
+					<div class="chapters" aria-label="播放成片片段">
+						<a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=3.5" data-seek="3.5"><time>00:03.5</time>点击放大</a>
+						<a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=11" data-seek="11"><time>00:11</time>跟随拖动</a>
+						<a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=14" data-seek="14"><time>00:14</time>聚焦滑块</a>
+					</div>
+				</div>
+			</section>
+			<section class="story reverse section-wrap" id="editing">
+				<div class="story-copy">
+					<h2>划掉口水词，<br />声画一起剪。</h2>
+					<p>在「按文字剪辑视频」里选中一句话，或确认清理建议，就能剪掉对应的声音和画面。只想改字幕？用 AI 校对隐藏口水词，保留原声。</p>
+					<div class="cut-lines" role="group" aria-label="从原片中试听三处划掉的口水词">
+						<a data-seek="3.5" href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=3.5" aria-label="听原句，嗯，先试试暖色调。"
+							><svg aria-hidden="true"><use href="#i-play"></use></svg><time>00:03.5</time><span><del>嗯，</del>先试试暖色调。</span></a
+						>
+						<a data-seek="6.6" href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=6.6" aria-label="听原句，呃，再换成冰蓝色。"
+							><svg aria-hidden="true"><use href="#i-play"></use></svg><time>00:06.6</time><span><del>呃，</del>再换成冰蓝色。</span></a
+						>
+						<a data-seek="12.3" href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__#t=12.3" aria-label="听原句，啊，向右拖动，加快流速。"
+							><svg aria-hidden="true"><use href="#i-play"></use></svg><time>00:12.3</time><span><del>啊，</del>向右拖动，加快流速。</span></a
+						>
+					</div>
+					<div class="compare" aria-label="对比口水词清理效果">
+						<a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__" data-seek="0"
+							><svg aria-hidden="true"><use href="#i-play"></use></svg>原片 <time>24 s</time></a
+						>
+						<a href="/downloads/clean.mp4?v=__ASSET_VERSION__" data-clean
+							><svg aria-hidden="true"><use href="#i-play"></use></svg>剪掉 3 处 <time>21.2 s</time></a
+						>
+					</div>
+				</div>
+				<a class="story-media" href="/assets/cut.webp?v=__ASSET_VERSION__" aria-label="放大查看按文字剪辑实机截图">
+					<img
+						src="/assets/cut.webp?v=__ASSET_VERSION__"
+						width="2400"
+						height="1506"
+						loading="lazy"
+						alt="灵录剪后实机截图，转写稿中的「嗯、呃、啊」已划掉，时间线对应剪成四段"
+					/>
+					<span>按文字剪辑 · 已剪掉 3 处</span>
+				</a>
+			</section>
+			<section class="story section-wrap" id="captions">
+				<div class="story-copy">
+					<h2>讲一种语言，<br />出两行字幕。</h2>
+					<p>
+						录制结束后可自动识别字幕。像改文档一样校对、查找替换，或请 AI
+						帮你润色。原文和译文可以分别设置字体、颜色、描边与阴影，默认样式就能直接发布。
+					</p>
+					<ul class="check-list">
+						<li>内容、翻译、样式分开操作</li>
+						<li>追加录制时，新片段可按预设自动生成并翻译字幕</li>
+						<li>支持常见语种和自定义翻译语言，可切换原文、译文或双语</li>
+						<li>导出视频，也可以单独导出 SRT / VTT</li>
+					</ul>
+					<a class="text-link" href="https://github.com/joeseesun/capwise#字幕与文字剪辑">了解字幕工作流 <span aria-hidden="true">↗</span></a>
+				</div>
+				<a class="story-media" href="/assets/bilingual.webp?v=__ASSET_VERSION__" aria-label="放大查看字幕工作台实机截图">
+					<img
+						src="/assets/bilingual.webp?v=__ASSET_VERSION__"
+						width="2400"
+						height="1506"
+						loading="lazy"
+						alt="灵录编辑器，字幕内容列表与双语预览"
+					/>
+					<span>字幕工作台</span>
+				</a>
+			</section>
+			<section class="story section-wrap" id="presenter">
+				<div class="story-copy">
+					<h2>不想露脸，<br />让虚拟形象出镜。</h2>
+					<p>录下桌面、窗口或选定区域，按需加入系统声音和麦克风。打开摄像头，让虚拟形象跟着你眨眼、点头，开口时口型随声音变化。</p>
+					<ul class="check-list">
+						<li>人脸追踪在本机运行</li>
+						<li>可选内置形象，也能导入自己的立绘或头像包</li>
+						<li>提词器跟随录制，随时调速、跳行</li>
+					</ul>
+				</div>
+				<figure class="portraits">
+					<img src="/assets/kaito_live.webp" alt="极客凯" loading="lazy" /><img src="/assets/cyber_neko.webp" alt="潮玩猫耳" loading="lazy" /><img
+						src="/assets/sakura_live.webp"
+						alt="绯樱"
+						loading="lazy"
+					/>
+				</figure>
+			</section>
+			<section class="story reverse section-wrap" id="assistant">
+				<div class="story-copy">
+					<h2>告诉助手，<br />你想怎么剪。</h2>
+					<p>润色字幕、翻译内容、调整声音，或准备一张封面。常用快捷任务直接发送，也可以导入本地 SKILL.md，让模型按你的方法处理。</p>
+					<div class="prompt-examples">
+						<span>“润色字幕，保留原意。”</span><span>“把背景音乐调低一点。”</span><span>“做一张深红色的教程封面。”</span>
+					</div>
+					<p class="fine-print">
+						使用你配置的模型或本机 ACP
+						助手。字幕与编辑方案先审阅再应用。封面生成会直接调用图片服务并应用，可继续编辑或撤销。云端服务可能按量收费。
+					</p>
+				</div>
+				<a class="story-media" href="/assets/helper.webp?v=__ASSET_VERSION__" aria-label="放大查看 AI 助手实机截图">
+					<img
+						src="/assets/helper.webp?v=__ASSET_VERSION__"
+						width="2400"
+						height="1506"
+						loading="lazy"
+						alt="灵录编辑器，AI 助手的快捷任务与输入框"
+					/>
+					<span>AI 助手</span>
+				</a>
+			</section>
+			<section class="story section-wrap" id="teleprompter">
+				<div class="story-copy">
+					<h2>照着稿子讲，<br />观众只看见演示。</h2>
+					<p>把讲稿放在屏幕上，开启语音跟读，按自己的节奏讲。提词器窗口不会出现在灵录的录屏里。</p>
+					<ul class="check-list">
+						<li>录制前写稿，开讲时切换到阅读模式</li>
+						<li>调字号和滚动速度，拖动两侧三角标记调整阅读线</li>
+						<li>按空格暂停，用方向键回到上一句</li>
+					</ul>
+				</div>
+				<a class="story-media" href="/assets/teleprompter.webp" aria-label="放大查看提词器">
+					<img
+						src="/assets/teleprompter.webp"
+						width="1200"
+						height="720"
+						loading="lazy"
+						alt="灵录提词器使用语音跟读，高亮当前讲稿并显示阅读线和播放控件"
+					/>
+					<span>提词器</span></a
+				>
+			</section>
+			<section class="story section-wrap" id="covers">
+				<div class="story-copy">
+					<h2>同一节课，<br />给每个平台做封面。</h2>
+					<p>选一帧画面做背景，调整标题和副标题。切换 YouTube、B 站、小红书或视频号的安全区，检查标题和人物的位置。</p>
+					<ul class="check-list">
+						<li>用手机缩略图预览，检查小屏上能否读清标题</li>
+						<li>选择大字、居中聚焦或人物分栏等模板</li>
+						<li>保留可编辑的片头，单独导出 PNG 封面</li>
+					</ul>
+				</div>
+				<a class="story-media" href="/assets/covers.webp" aria-label="放大查看多平台封面设计">
+					<img
+						src="/assets/covers.webp"
+						width="2400"
+						height="1506"
+						loading="lazy"
+						alt="灵录封面编辑器，展示动态壁纸制作课的标题、平台安全区选项、手机预览和模板"
+					/>
+					<span>多平台封面</span></a
+				>
+			</section>
+			<section class="section-wrap story" id="cli">
+				<div class="story-copy">
+					<h2>一次录十节课，<br />用 CLI 批量导出。</h2>
+					<p>在脚本里检查工程、导出双语 SRT、渲染 MP4。加上 <code>--json</code>，Agent 就能读取结果，继续下一步。</p>
+					<p class="fine-print">在演示工程解压目录运行 macOS 安装版内置的 cap-cli。批量示例还需准备 Second.cap 和空目录 videos。</p>
+					<a class="text-link" href="/downloads/capwise-demo.zip?v=__ASSET_VERSION__">下载示例工程 ↓</a>　<a
+						class="text-link"
+						href="/downloads/lesson.srt?v=__ASSET_VERSION__"
+						download
+						>查看双语 SRT ↓</a
+					>
+				</div>
+				<div class="terminal">
+					<div role="group" aria-label="命令示例">
+						<button aria-pressed="true" data-command="inspect">工程检查</button
+						><button aria-pressed="false" data-command="subtitle">双语字幕</button
+						><button aria-pressed="false" data-command="render">导出视频</button
+						><button aria-pressed="false" data-command="batch">批量导出</button>
+					</div>
+					<pre id="command">
+cli=/Applications/Capwise.app/Contents/MacOS/cap-cli
+"$cli" --json project validate Studio.cap</pre>
+					<pre id="response" aria-label="实测输出节选">
+"valid": true,
+"durationSeconds": 24.0,
+"recordingType": "studio"</pre>
+					<button type="button" id="copy-command">复制命令</button><span id="command-status" role="status"></span>
+				</div>
+			</section>
+			<section class="feature-catalog section-wrap" id="record">
+				<div class="section-heading centered">
+					<h2>从录屏到导出</h2>
+				</div>
+				<div class="capability-grid">
+					<article>
+						<svg aria-hidden="true"><use href="#i-monitor"></use></svg>
+						<h3>录屏与截图标注</h3>
+						<p>录制全屏、窗口或区域，自选摄像头和音源。也能截取静态画面，标注后保存或复制。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-text"></use></svg>
+						<h3>提词器</h3>
+						<p>写稿和读稿分开，滚动、调速、跳行，录制时不用来回找稿子。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-scissors"></use></svg>
+						<h3>多轨时间线</h3>
+						<p>录制或回放时添加标记，按标记拆分片段或按时长缩短停顿。用缩略导航条定位，拖动片段调序、加转场或变速。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-mic"></use></svg>
+						<h3>音乐与配音</h3>
+						<p>边看画面边配音，停录自动落轨。可搜索、试听<a href="/music/">在线配乐</a>，说话时自动压低背景音乐。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-sticker"></use></svg>
+						<h3>贴纸与动画</h3>
+						<p>可搜索的 Emoji 和图标贴纸，箭头会顺着方向滑入，提醒会轻轻晃动。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-eye-off"></use></svg>
+						<h3>脱敏</h3>
+						<p>模糊或遮挡屏幕上的隐私信息，样式可以一次应用到全部。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-film"></use></svg>
+						<h3>片头片尾</h3>
+						<p>封面标题保持可编辑，停留时长可选。做好的片头片尾存成模板。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-folder"></use></svg>
+						<h3>共享素材库</h3>
+						<p>图片、音乐、视频以缩略图管理，跨项目复用，也能按类型在线搜索。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-key"></use></svg>
+						<h3>模型与 ACP 接入</h3>
+						<p>语音、文本、图片分别配置，也可以连接本机已安装并登录的 AI 助手。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-panels-top-left"></use></svg>
+						<h3>多平台封面</h3>
+						<p>按 YouTube、B 站、小红书和视频号的尺寸导出封面。支持人物抠图与可编辑标题。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-mouse-pointer-click"></use></svg>
+						<h3>放大关键操作</h3>
+						<p>跟随点击自动缩放，显示按键和光标效果。用 3D 透视镜头强调局部操作。</p>
+					</article>
+					<article>
+						<svg aria-hidden="true"><use href="#i-clapperboard"></use></svg>
+						<h3>本地工程与导出</h3>
+						<p>导入已有视频，保存可继续编辑的工程。选择画幅和画质，导出 MP4、GIF 或独立的 SRT、VTT 字幕。</p>
+					</article>
+				</div>
+			</section>
+			<section class="download-section section-wrap" id="download">
+				<div class="section-heading">
+					<h2>选择你的系统</h2>
+					<p>基础录制、剪辑和导出无需注册。项目保存在本机，第三方 AI 服务可能收费。</p>
+					<p>预览版的功能和稳定性因平台而异。Windows 安装程序可能未签名，安装前请核对发布页的 SHA-256。</p>
+					<a class="text-link" href="https://github.com/joeseesun/capwise/releases">查看全部版本 ↗</a>
+				</div>
+				<ul id="platform-downloads">
+					__PLATFORM_DOWNLOADS__
+				</ul>
+				<details id="agent">
+					<summary>安装指南与 Agent 提示词</summary>
+					<p>
+						Windows 打开 .exe，Debian / Ubuntu 使用系统安装程序打开 .deb。Mac 先确认芯片型号，再打开对应的 DMG，把 Capwise
+						拖入「应用程序」。启动后按需授权屏幕录制、麦克风与摄像头。
+					</p>
+					<pre id="agent-prompt">
+请帮我安装灵录 Capwise。先阅读 https://capwise.qiaomu.ai/llms.txt，核对当前系统与架构，在官方 GitHub Release 中选择对应安装包，验证 SHA-256。预览版先征求我的同意。保留原应用备份、项目和设置。Mac 还需验证 Developer ID 签名与 Apple 公证。不要绕过系统安全检查，不要使用 sudo 或索取密钥，权限与登录由我自己操作。</pre>
+					<button id="copy-agent" class="button small" type="button">复制安装提示词</button> <a href="/llms.txt">Agent 安装说明 ↗</a>
+					<p id="copy-status" role="status"></p>
+				</details>
+			</section>
+			<section class="faq-section section-wrap" id="faq">
+				<div class="section-heading">
+					<h2>你可能还想知道</h2>
+				</div>
+				<div class="faq-list">
+					<details>
+						<summary>这是免费的软件吗？</summary>
+						<p>灵录免费开源。基础录制、编辑与本地导出不需要购买应用订阅。第三方 AI 服务可能按量计费，需要使用你自己的服务或账号。</p>
+					</details>
+					<details>
+						<summary>支持哪些电脑？</summary>
+						<p>
+							Windows x64、Linux x64（.deb）和 Intel Mac 提供预览版。Apple Silicon Mac 正式版要求 macOS 13.3 或更高版本。请在<a href="#download"
+								>下载区</a
+							>选择对应的安装包。
+						</p>
+					</details>
+					<details>
+						<summary>录完会自动做哪些事？能关掉吗？</summary>
+						<p>
+							默认的「乔木预设」会识别字幕、AI 校对、自动翻译成双语字幕（默认英文，可选其他语种）、增强人声、给摄像头美颜，并把成片速度设为 1.25
+							倍（保持原声音高）。在「设置 → 关于」开启「显示高级设置」，再到「通用 →
+							录后工作流预设」逐项关闭、修改，或复制成自己的预设。只影响之后的新录制。
+						</p>
+					</details>
+					<details>
+						<summary>不开通 AI 服务，可以用吗？</summary>
+						<p>
+							可以。录制、时间线编辑、画面美化、文字标注、配乐与本地导出都可以先用。AI
+							校对、翻译和封面生图需要配置相应模型。本地识别可能需要先下载模型文件。
+						</p>
+					</details>
+					<details>
+						<summary>AI 会直接替我修改整个视频吗？</summary>
+						<p>
+							字幕与编辑操作会先提出可审阅的修改方案，应用后可以撤销。生成封面会直接调用你配置的图片服务并应用结果，对话内可编辑、重做或撤销。AI
+							可能改错术语和语气，重要内容请在导出前检查。长字幕会分批处理，不等于一次请求检查了全片。
+						</p>
+					</details>
+					<details>
+						<summary>“删字幕”会不会把声音也删掉？</summary>
+						<p>
+							普通字幕修改只改变文字。明确进入“按文字剪辑视频”时，删除文字也会剪掉对应的音视频区间。AI
+							助手只有在你明确要求剪除语音或视频时才使用这类操作，请审阅时长变化。
+						</p>
+					</details>
+					<details>
+						<summary>视频和 API Key 会被上传吗？</summary>
+						<p>
+							项目和媒体保存在本机，macOS API Key 保存在登录钥匙串。云端识别会上传音频。文本 AI
+							使用相关字幕和编辑上下文。封面生图发送图片描述。你可以选择本地模型，或不启用云端 AI。
+						</p>
+					</details>
+					<details>
+						<summary>安装或使用遇到问题怎么办？</summary>
+						<p>
+							先确认系统与芯片符合要求，再查看
+							<a href="https://github.com/joeseesun/capwise/releases">更新说明</a>。也欢迎在
+							<a href="https://github.com/joeseesun/capwise/issues">GitHub 报告问题</a>，附上版本、系统和复现步骤，别上传密钥或私人录屏。
+						</p>
+					</details>
+				</div>
+			</section>
+		</main>
+		<footer class="site-footer section-wrap">
+			<div class="outro">
+				<div class="transport" hidden>
+					<button id="roll" type="button" aria-label="播放片尾">
+						<svg aria-hidden="true"><use href="#i-play" /></svg>
+					</button>
+					<output id="counter" for="scrub">00:00.0</output>
+					<div class="ruler"><input aria-label="拖动预览片尾动画" type="range" id="scrub" min="0" max="1200" step="1" value="0" /></div>
+					<span>00:12</span>
+				</div>
+				<div class="letter-stage" aria-hidden="true">
+					<strong>Capwise</strong><canvas hidden data-scene="/letters.js?v=__ASSET_VERSION__"></canvas>
+				</div>
+				<div class="outro-actions"><span>拖动时间轴，预览片尾</span><a href="#main">回到顶部 ↑</a></div>
+			</div>
+			<div class="footer-top">
+				<a class="brand" href="/"
+					><img src="/assets/app-icon.png?v=__ASSET_VERSION__" width="32" height="32" alt="" /><span>灵录 Capwise</span></a
+				>
+				<p>把你知道的，讲给更多人。</p>
+				<div class="social-actions">
+					<button class="icon-button" type="button" data-modal="reward" aria-label="打赏支持">
+						<svg aria-hidden="true"><use href="#i-heart"></use></svg></button
+					><button class="icon-button" type="button" data-modal="follow" aria-label="关注向阳乔木">
+						<svg aria-hidden="true"><use href="#i-message"></use></svg></button
+					><a class="icon-button" href="https://github.com/joeseesun/capwise" aria-label="GitHub"
+						><svg aria-hidden="true"><use href="#i-github"></use></svg></a
+					><a class="icon-button social-x" href="https://x.com/vista8" aria-label="X @vista8">𝕏</a>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<span
+					>由 <a href="https://qiaomu.ai">向阳乔木</a> 维护 · <a href="https://github.com/CapSoftware/Cap">上游开源项目</a> ·
+					<a href="https://github.com/joeseesun/capwise/blob/main/LICENSE">AGPLv3 与许可说明</a></span
+				>
+				<div>
+					<a href="https://tuijian.qiaomu.ai/">乔木推荐</a><a href="https://blog.qiaomu.ai/">博客</a
+					><a href="https://github.com/joeseesun/capwise#english">English docs</a><a href="/llms.txt">llms.txt</a>
+				</div>
+			</div>
+		</footer>
+		<dialog id="demo" aria-label="演示成片">
+			<button type="button" class="icon-button" data-close-dialog aria-label="关闭视频">
+				<svg aria-hidden="true"><use href="#i-close"></use></svg>
+			</button>
+			<video
+				controls
+				playsinline
+				preload="none"
+				poster="/assets/sample.webp?v=__ASSET_VERSION__"
+				src="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__"
+				aria-label="灵录导出样片，含豆包男声讲解、双语字幕和配乐"
+			></video>
+			<a href="/downloads/capwise-demo.zip?v=__ASSET_VERSION__">下载可编辑演示工程 ↓</a>
+			<a href="/downloads/capwise-demo.mp4?v=__ASSET_VERSION__" id="open-video">打开视频 ↗</a>
+		</dialog>
+		<dialog class="support-dialog" id="support-dialog" aria-labelledby="support-title">
+			<div class="dialog-heading">
+				<h2 id="support-title">关注向阳乔木</h2>
+				<button class="icon-button" type="button" data-close-dialog aria-label="关闭弹窗">
+					<svg aria-hidden="true"><use href="#i-close"></use></svg>
+				</button>
+			</div>
+			<img id="support-image" src="/assets/follow-qr.jpg" width="400" height="400" alt="向阳乔木推荐看公众号二维码" />
+			<p id="support-description">微信公众号「向阳乔木推荐看」</p>
+			<div class="dialog-links">
+				<a href="https://github.com/joeseesun">GitHub</a><a href="https://x.com/vista8">X @vista8</a
+				><a href="https://tuijian.qiaomu.ai/">乔木推荐</a>
+			</div>
+		</dialog>
+		<dialog class="image-dialog" id="image-dialog" aria-label="放大产品截图">
+			<div class="zoom-area"><img id="large-screenshot" src="/assets/bilingual.webp?v=__ASSET_VERSION__" alt="灵录产品截图放大查看" /></div>
+			<div class="lightbox-controls">
+				<button id="previous-image" type="button" aria-label="上一张">←</button>
+				<span id="image-name" aria-live="polite"></span>
+				<button id="zoom" type="button" aria-pressed="false">查看细节 ＋</button>
+				<button id="next-image" type="button" aria-label="下一张">→</button
+				><button class="icon-button" type="button" data-close-dialog aria-label="关闭截图">
+					<svg aria-hidden="true"><use href="#i-close"></use></svg>
+				</button>
+			</div>
+		</dialog>
+		<svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+			<defs>
+				<symbol id="i-linux" viewBox="0 0 24 24">
+					<path
+						d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"
+					/>
+				</symbol>
+				<symbol id="i-windows" viewBox="0 0 24 24">
+					<path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623" />
+				</symbol>
+				<symbol id="i-apple" viewBox="0 0 24 24">
+					<path
+						d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
+					/>
+				</symbol>
+				<symbol id="i-play" viewBox="0 0 24 24">
+					<polygon points="6 3 20 12 6 21 6 3" />
+				</symbol>
+				<symbol id="i-pause" viewBox="0 0 24 24">
+					<rect x="14" y="4" width="4" height="16" rx="1" />
+					<rect x="6" y="4" width="4" height="16" rx="1" />
+				</symbol>
+				<symbol id="i-menu" viewBox="0 0 24 24">
+					<line x1="4" x2="20" y1="12" y2="12" />
+					<line x1="4" x2="20" y1="6" y2="6" />
+					<line x1="4" x2="20" y1="18" y2="18" />
+				</symbol>
+				<symbol id="i-sticker" viewBox="0 0 24 24">
+					<path d="M15.5 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z" />
+					<path d="M14 3v4a2 2 0 0 0 2 2h4" />
+					<path d="M8 13h.01" />
+					<path d="M16 13h.01" />
+					<path d="M10 16s.8 1 2 1c1.3 0 2-1 2-1" />
+				</symbol>
+				<symbol id="i-mouse-pointer-click" viewBox="0 0 24 24">
+					<path d="M14 4.1 12 6" />
+					<path d="m5.1 8-2.9-.8" />
+					<path d="m6 12-1.9 2" />
+					<path d="M7.2 2.2 8 5.1" />
+					<path
+						d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"
+					/>
+				</symbol>
+				<symbol id="i-panels-top-left" viewBox="0 0 24 24">
+					<rect width="18" height="18" x="3" y="3" rx="2" />
+					<path d="M3 9h18" />
+					<path d="M9 21V9" />
+				</symbol>
+				<symbol id="i-clapperboard" viewBox="0 0 24 24">
+					<path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z" />
+					<path d="m6.2 5.3 3.1 3.9" />
+					<path d="m12.4 3.4 3.1 4" />
+					<path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+				</symbol>
+
+				<symbol id="i-download" viewBox="0 0 24 24">
+					<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+				</symbol>
+				<symbol id="i-record" viewBox="0 0 24 24">
+					<rect x="3" y="3" width="18" height="18" rx="4" />
+					<circle cx="12" cy="12" r="4" />
+				</symbol>
+				<symbol id="i-monitor" viewBox="0 0 24 24">
+					<rect x="2" y="3" width="20" height="14" rx="2" />
+					<path d="M8 21h8m-4-4v4" />
+				</symbol>
+				<symbol id="i-captions" viewBox="0 0 24 24">
+					<rect x="2" y="4" width="20" height="16" rx="2" />
+					<path d="M6 9h2m4 0h6M6 15h6m4 0h2" />
+				</symbol>
+
+				<symbol id="i-wand" viewBox="0 0 24 24">
+					<path d="m15 4 5 5L7 22l-5-5L15 4Zm-3 3 5 5M5 2v4M3 4h4m13 10v4m-2-2h4" />
+				</symbol>
+				<symbol id="i-folder" viewBox="0 0 24 24">
+					<path d="M3 7V5a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" />
+				</symbol>
+				<symbol id="i-key" viewBox="0 0 24 24">
+					<circle cx="8" cy="8" r="5" />
+					<path d="m12 12 9 9m-3-3 3-3m-6 0 3-3" />
+				</symbol>
+				<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
+				<symbol id="i-globe" viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="10" />
+					<path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z" />
+				</symbol>
+				<symbol id="i-camera" viewBox="0 0 24 24">
+					<path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 11" />
+					<rect x="2" y="6" width="14" height="12" rx="2" />
+				</symbol>
+				<symbol id="i-gauge" viewBox="0 0 24 24">
+					<path d="m12 14 4-4M3.3 19a10 10 0 1 1 17.4 0" />
+				</symbol>
+				<symbol id="i-eye-off" viewBox="0 0 24 24">
+					<path
+						d="M10.7 5.1A10.7 10.7 0 0 1 22 12a11 11 0 0 1-1.6 2.4M14.1 14.2a3 3 0 0 1-4.2-4.2M17.5 17.5A10.8 10.8 0 0 1 2 12a10.8 10.8 0 0 1 4.4-5.6M2 2l20 20"
+					/>
+				</symbol>
+				<symbol id="i-film" viewBox="0 0 24 24">
+					<rect x="3" y="3" width="18" height="18" rx="2" />
+					<path d="M7 3v18M17 3v18M3 7.5h4m-4 9h4m10-9h4m-4 9h4M3 12h18" />
+				</symbol>
+				<symbol id="i-scissors" viewBox="0 0 24 24">
+					<circle cx="6" cy="6" r="3" />
+					<circle cx="6" cy="18" r="3" />
+					<path d="m8 8 12 12M8 16 20 4" />
+				</symbol>
+				<symbol id="i-mic" viewBox="0 0 24 24">
+					<rect x="9" y="2" width="6" height="12" rx="3" />
+					<path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8" />
+				</symbol>
+				<symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6V3h16v3M12 3v18m-4 0h8" /></symbol>
+				<symbol id="i-heart" viewBox="0 0 24 24">
+					<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" />
+				</symbol>
+				<symbol id="i-message" viewBox="0 0 24 24">
+					<path
+						d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"
+					/>
+				</symbol>
+				<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" /></symbol>
+				<symbol id="i-github" viewBox="0 0 24 24">
+					<path
+						d="M9 19c-4.3 1.3-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-6.9a5.4 5.4 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.7s-1.2-.4-3.8 1.4a12.8 12.8 0 0 0-6.8 0C5.5.7 4.3 1.1 4.3 1.1a5 5 0 0 0-.1 3.7 5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.2 6.6 6.2 6.9a3.4 3.4 0 0 0-.9 2.7V22"
+					/>
+				</symbol>
+			</defs>
+		</svg>
+	</body>
+</html>

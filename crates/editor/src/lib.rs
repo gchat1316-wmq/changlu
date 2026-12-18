@@ -1,0 +1,73 @@
+//! [INPUT]: 项目、预览引擎与源媒体。
+//! [OUTPUT]: 编辑器能力和配音预览接口。
+//! [POS]: 编辑器 crate 的公共接口。
+//! [PROTOCOL]: Update this header on change, then check AGENTS.md
+
+mod audio;
+mod audio_output;
+mod completed_audio;
+mod editor;
+mod editor_instance;
+mod export_audio;
+mod join_fade;
+mod playback;
+mod preparing_audio;
+mod preparing_editor;
+mod preparing_handoff;
+mod preparing_playback;
+mod preparing_preview;
+mod preview_speed;
+mod preview_stretch;
+mod segments;
+mod telemetry;
+mod thumbnail;
+
+pub use audio::{AudioRenderer, AudioSegment, MusicTracks, release_playback_audio_caches};
+#[cfg(feature = "test-hooks")]
+pub use audio_output::OfflineAudioSink;
+pub use audio_output::{
+    AudioOutput, HEADLESS_BLOCK_FRAMES, HEADLESS_CHANNELS, HEADLESS_SAMPLE_RATE, HeadlessAudioTap,
+    PlaySpec,
+};
+pub use cap_audio::{
+    TranscriptionAudioSource, TranscriptionAudioTake, append_transcription_audio,
+    assemble_transcription_audio, waveform_peaks,
+};
+pub use cap_rendering::FrameLayout;
+pub use completed_audio::CompletedAudioHandoff;
+pub use editor::{
+    EditorFrameCallback, EditorFrameFormat, EditorFrameOutput, Renderer, RendererHandle,
+    finish_renderer_layers_creation, start_renderer_layers_creation,
+};
+pub use editor_instance::{
+    AudioLoader, EditorInstance, EditorStartupInputs, EditorState, SegmentAudioTimingRepair,
+    SegmentMedia, create_segments, create_segments_without_audio, initial_clip_configuration,
+    segment_audio_timing_repairs,
+};
+pub use export_audio::{
+    ExportAudioError, ExportAudioPreparation, ExportAudioRenderer, ExportAudioValidation,
+};
+pub use playback::{Playback, PlaybackEvent, PlaybackHandle, PlaybackStartError, VoiceoverPreview};
+pub use preparing_editor::{PreparingEditorPhase, PreparingEditorProgress, PreparingPlaybackState};
+pub use preparing_handoff::{
+    PreparingPlaybackAdoption, PreparingPlaybackHandoff, PreparingPlaybackIntent,
+};
+pub use preparing_playback::{
+    PreparingAudioSegmentInput, PreparingPlaybackController, PreparingPlaybackExit,
+    PreparingPlaybackOptions, PreparingPlaybackSession, PreparingPlaybackSnapshot,
+    PreparingPlaybackStopHandle,
+};
+pub use preparing_preview::{
+    PreparingFrameRequest, PreparingPreview, PreparingPreviewCallback, PreparingPreviewError,
+    PreparingPreviewExit, PreparingPreviewInput, PreparingPreviewOptions, PreparingPreviewReady,
+    PreparingPreviewSegment, PreparingPreviewStopHandle,
+};
+pub use preview_speed::{PreviewSpeed, PreviewSpeedHandle};
+pub use segments::{
+    audio_segment_from_decoded, get_audio_segments, load_music_tracks, load_music_tracks_uncached,
+    music_track_ranges,
+};
+pub use telemetry::{
+    PlaybackFrameSource, PlaybackRenderOutputFormat, PlaybackSkipReason, PlaybackTelemetry,
+    PlaybackTelemetryEvent,
+};

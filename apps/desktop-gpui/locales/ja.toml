@@ -1,0 +1,4200 @@
+[common]
+add = "追加"
+back = "戻る"
+cancel = "キャンセル"
+choose_allow_prompt = "macOSのダイアログで「許可」を選択してください。"
+close = "閉じる"
+copied = "コピーしました"
+dismiss = "閉じる"
+go_back = "戻る"
+loading = "読み込み中..."
+no = "いいえ"
+ok = "OK"
+reset = "リセット"
+reset_to_default = "デフォルトに戻す"
+save = "保存"
+search = "検索"
+yes = "はい"
+
+[menu.app]
+about = "Changluについて"
+hide = "Changluを非表示"
+hide_others = "ほかを非表示"
+quit = "Changluを終了"
+services = "サービス"
+settings = "設定…"
+
+[menu.about]
+licensed = "AGPL-3.0ライセンス"
+website = "ウェブサイト"
+commit = "コミット"
+
+[menu.file]
+open_prompt = ".cap プロジェクトを開く"
+close_window = "ウインドウを閉じる"
+title = "ファイル"
+open_file = "ファイルを開く…"
+open_recent = "最近使った項目を開く"
+import_media = "メディアを読み込む…"
+open_failed_title = "プロジェクトを開けませんでした"
+open_unsupported = "Changlu の .cap プロジェクトを選択してください。メディアを追加するには、エディターの読み込み機能を使用してください。"
+open_missing = "この場所にプロジェクトが見つかりません。.cap フォルダーを探して、もう一度開いてください。"
+open_unreadable = "プロジェクトを読み取れませんでした。.cap フォルダーの内容が揃っていることと、アクセス権があることを確認してください。"
+open_instant_missing = "この録画のローカル動画が見つからず、共有版もありません。バックアップから録画を復元するか、別のプロジェクトを開いてください。"
+open_dialog_failed = "ファイルを選択できませんでした。もう一度お試しください。"
+
+[menu.edit]
+copy = "コピー"
+cut = "カット"
+paste = "ペースト"
+redo = "やり直す"
+select_all = "すべてを選択"
+title = "編集"
+undo = "取り消す"
+
+[menu.view]
+enter_full_screen = "フルスクリーンにする"
+title = "表示"
+
+[menu.window]
+recorder = "録画ウィンドウ"
+close_window = "ウインドウを閉じる"
+minimize = "しまう"
+title = "ウインドウ"
+zoom = "拡大/縮小"
+
+[menu.help]
+title = "ヘルプ"
+feedback = "フィードバックを送る…"
+changelog = "変更履歴"
+documentation = "ドキュメント"
+
+[tray]
+import_media = "メディアを読み込む..."
+no_recent_items = "最近の項目はありません"
+open_main_window = "メインウィンドウを開く"
+previous = "最近の項目"
+recording_mode = "録画モード"
+quit = "Changluを終了"
+record_area = "範囲を録画"
+record_display = "ディスプレイを録画"
+record_window = "ウィンドウを録画"
+request_permissions = "権限を要求"
+screenshot_area = "範囲のスクリーンショット"
+screenshot_display = "ディスプレイのスクリーンショット"
+screenshot_window = "ウィンドウのスクリーンショット"
+select_mode = "モードを選択"
+settings = "設定"
+tooltip_recording = "Changlu - 録画を停止"
+version = "Changlu v{version}"
+view_all_recordings = "すべての録画を表示"
+
+[tray.mode]
+instant = "Instant"
+screenshot = "スクリーンショット"
+studio = "Studio"
+
+[settings.nav]
+avatars = "アバター"
+automations = "オートメーション"
+changelog = "変更履歴"
+cli = "CLI"
+experimental = "実験的機能"
+feedback = "フィードバック"
+general = "一般"
+integrations = "連携"
+license = "プランとライセンス"
+quality = "録画と書き出し"
+recordings = "プロジェクト"
+screenshots = "スクリーンショット"
+shortcuts = "ショートカット"
+transcription = "文字起こし"
+about = "Changluについて"
+
+[settings.general.language]
+description = "Changluの表示言語を選択します。"
+label = "アプリの言語"
+system_default = "システムのデフォルト（{language}）"
+title = "言語"
+
+[settings.general.appearance]
+dark = "ダーク"
+description = "Changluの外観をシステムのテーマに合わせるか、固定の外観を選択します。"
+light = "ライト"
+system = "システム"
+title = "外観"
+
+[settings.general.app]
+description = "システム上でのChangluの表示方法を選択します。"
+title = "アプリ"
+
+[settings.general.app.dock_icon]
+description = "ウィンドウが開いていないときもChangluをDockに表示します。"
+label = "Dockアイコンを常に表示"
+
+[settings.general.app.notifications]
+description = "クリップボードへのコピーやファイルの保存などを通知します。システムの通知設定でChangluを許可する必要がある場合があります。"
+label = "システム通知"
+
+[settings.general.recording]
+description = "録画中と録画停止後の動作。"
+title = "録画"
+
+[settings.general.recording.countdown]
+description = "録画が始まるまでの待ち時間。"
+label = "カウントダウン"
+off = "オフ"
+seconds_10 = "10秒"
+seconds_3 = "3秒"
+seconds_5 = "5秒"
+
+[settings.general.recording.confirm_without_mic]
+description = "マイクが選択されていないとき、または選択したマイクが使用できないときに確認します。"
+label = "マイクなしで録画する前に確認"
+
+[settings.general.recording.studio_sound]
+description = "マイク音声を自動でクリーンアップします。エディタで録画ごとにオフにすることもできます。"
+label = "新しい録画でStudio Soundを使用"
+
+[settings.general.recording.main_window_start]
+description = "録画が始まったときのメインウィンドウの動作。"
+label = "録画開始時のメインウィンドウ"
+
+[settings.general.recording.window_capture]
+description = "フォーカスモードは選択したウィンドウだけを録画し、移動しても追従します。中央への配置は任意です。画面の範囲を録画すると、重なった別のウィンドウやフローティングパネルも含まれます。カメラ使用時のInstantは画面の範囲を録画します。"
+label = "ウィンドウのキャプチャ方法"
+
+[settings.general.recording.post_deletion]
+description = "録画ウィンドウをもう一度開くかどうか。"
+label = "録画を削除した後"
+
+[settings.general.recording.crash_recovery]
+description = "クラッシュや電源断の後でも復元できるよう、分割して録画します。録画中はファイルが少し大きくなります。"
+label = "クラッシュから復元できる録画"
+
+[settings.general.recording.custom_cursor]
+description = "カーソルの状態を個別に記録し、エディタでサイズやスムージングを調整できるようにします。"
+label = "カーソルの個別キャプチャ（Studio）"
+
+[settings.general.recording.auto_zoom]
+description = "Studio録画で、マウスクリックの位置に自動でズームセグメントを追加します。"
+label = "クリック時に自動ズーム"
+
+[settings.general.recording.default_zoom]
+description = "新しく作成したズームセグメントと自動生成されたズームセグメントの倍率。"
+label = "デフォルトのズーム倍率"
+
+[settings.general.recording.capture_keyboard]
+description = "キー入力を記録し、エディタでキーボードオーバーレイを追加できるようにします。"
+label = "キー入力を記録"
+
+[settings.general.recording.notch_overlay]
+description = "選択した範囲にノッチ全体が含まれる場合、新しい画面録画と範囲録画でノッチを自動的に復元します。外部ディスプレイ、部分的な範囲、ウィンドウ録画には適用されません。録画ごとにエディタで変更できます。"
+label = "画面録画にMacBookのノッチを描画"
+
+[settings.general.recording.max_fps]
+description = "画面キャプチャの最大フレームレート。"
+description_high = "画面キャプチャの最大フレームレート。値を高くすると、一部のシステムでフレーム落ちやCPU使用率の上昇が起こる場合があります。"
+fps_120 = "120 FPS"
+fps_24 = "24 FPS"
+fps_25 = "25 FPS"
+fps_30 = "30 FPS"
+fps_60 = "60 FPS（推奨）"
+label = "最大キャプチャフレームレート"
+
+[settings.general.recording.marker_sound]
+description = "Studio録画中にマーカーを追加すると短い音を鳴らします。マイクやシステムオーディオに録音される場合があります。"
+label = "マーカー追加時に音を鳴らす"
+
+[settings.general.storage]
+choose_folder = "フォルダを選択"
+default_location = "デフォルト（Application Support）"
+description = "Changluが録画を保存する場所。"
+title = "保存先"
+
+[settings.general.project_name]
+available_placeholders = "使用できるプレースホルダ"
+description = "新しい録画と書き出したファイルに使うテンプレート。"
+title = "デフォルトのプロジェクト名"
+
+[settings.general.project_name.placeholders]
+date_time = "日付と時刻"
+date_values = "録画の日付"
+mode_values = "\"studio\"、\"instant\"、\"screenshot\"のいずれか"
+random = "ランダム"
+random_values = "ファイル名に使える16進数10文字。1–32文字にするには{{random:N}}を使用します。"
+recording_mode = "録画モード"
+recording_mode_values = "\"Studio\"、\"Instant\"、\"Screenshot\"のいずれか"
+target = "対象"
+target_kind_values = "\"Display\"、\"Window\"、\"Area\"のいずれか"
+target_name_values = "モニター名またはウィンドウのタイトル。"
+time_values = "録画の時刻"
+
+[settings.general.excluded_windows]
+description = "録画に映さないウィンドウ。"
+empty = "現在、除外されているウィンドウはありません。"
+missing_body = "カメラ、設定、録画のウィンドウが画面録画に黒い四角形として映ることがあります。除外されていないウィンドウ：{names}。"
+missing_title = "推奨されるChangluのウィンドウが除外されていません"
+restore = "元に戻す"
+title = "除外するウィンドウ"
+
+[settings.general.self_host]
+confirm_change = "サーバーURLを「{origin}」に変更してもよろしいですか？もう一度サインインする必要があります。"
+description = "独自のChanglu Webインスタンスを運用している場合にのみ変更してください。"
+server_url = "ChangluサーバーURL"
+title = "セルフホスト"
+update = "更新"
+
+[settings.general.privacy]
+title = "プライバシー"
+
+[settings.general.privacy.telemetry]
+description = "Changluは信頼性の向上と不具合の修正のために匿名のテレメトリを使用します。録画の内容、ウィンドウのタイトル、ファイルパス、個人情報を収集することはありません。"
+label = "匿名のテレメトリを共有"
+[settings.prompt]
+ok = "OK"
+
+[settings.sidebar]
+account = "アカウント"
+cancel_sign_in = "サインインをキャンセル"
+check_for_updates = "アップデートを確認"
+checking_for_updates = "アップデートを確認中…"
+click_to_sign_in = "クリックしてサインイン"
+downloading = "v{version}をダウンロード中…"
+downloading_progress = "v{version}をダウンロード中… {percent}%"
+installing = "v{version}をインストール中…"
+previous_versions = "以前のバージョンを表示"
+restart_to_update = "再起動してv{version}にアップデート"
+sign_in = "サインイン"
+sign_out = "サインアウト"
+signed_in = "サインイン済み"
+
+[settings.recordings]
+delete_failed = "プロジェクトの削除を完了できませんでした。フォルダを開いてファイルを確認し、もう一度試してください。詳細：{error}"
+corrupted_body = "録画に失敗したため、このファイルはエディタで問題が起きる可能性があります。ファイルを復元できない場合は、サポートにお問い合わせください。"
+corrupted_title = "録画が破損している可能性があります"
+delete = "削除"
+description = "録画・読み込みしたプロジェクトを管理します。"
+edit = "編集"
+empty_library = "プロジェクトはありません"
+failed = "録画に失敗しました"
+import = "読み込む"
+in_progress = "録画中"
+load_more = "さらに読み込む"
+open_bundle = "録画バンドルを開く"
+open_link = "リンクを開く"
+retry_upload = "アップロードを再試行"
+show_all = "すべて表示"
+title = "プロジェクト"
+
+[settings.recordings.empty]
+all = "プロジェクトはありません"
+all_matching = "一致する録画はありません"
+instant = "Instant録画はありません"
+instant_matching = "一致するInstant録画はありません"
+studio = "Studio録画はありません"
+studio_matching = "一致するStudio録画はありません"
+
+[settings.screenshots]
+save_failed = "スクリーンショットを保存できませんでした。別のフォルダを選んで、もう一度試してください。詳細：{error}"
+delete_failed = "スクリーンショットの削除を完了できませんでした。フォルダを開いてファイルを確認し、もう一度試してください。詳細：{error}"
+copy = "クリップボードにコピー"
+delete = "削除"
+description = "スクリーンショットを管理し、操作を行います。"
+empty = "スクリーンショットはありません"
+empty_library = "スクリーンショットが見つかりません"
+empty_matching = "一致するスクリーンショットはありません"
+import = "画像を読み込む"
+load_more = "さらに読み込む"
+open_folder = "フォルダを開く"
+save_as = "名前を付けて保存"
+title = "スクリーンショット"
+
+[settings.quality]
+save_failed = "録画設定を保存できませんでした。もう一度お試しください。"
+
+[settings.quality.studio]
+balanced = "バランス"
+balanced_description = "適度なファイルサイズで鮮明なディテール。ほとんどの録画に最適です。"
+compatibility = "小さいファイル"
+compatibility_description = "ディスク容量を節約します。細部がやわらかくなることがあり、特にカメラ映像で目立ちます。"
+description = "編集用にコンピュータへ保存されます。書き出しサイズは後でエディタで選びます。"
+recommended = "推奨"
+title = "Studio録画"
+ultra = "最大限のディテール"
+ultra_description = "本格的な編集のためにディテールを最大限残します。ディスク容量を最も多く使います。"
+
+[settings.quality.instant]
+description = "録画しながらアップロードされるため、停止した瞬間にリンクが使えます。最高画質が必要な場合はStudioモードを使ってください。画面が許す最高画質で録画し、最大4Kで書き出せます。"
+free_plan = "無料プランでは720pです。Changlu Proでは最大4Kで録画できます。"
+max_resolution = "最大解像度"
+res_1080p = "実用的なアップロードサイズで文字がくっきり。"
+res_1440p = "大きな高解像度画面向けのより細かいディテール。"
+res_4k = "最も細かいディテール。高速な回線向きです。"
+res_720p = "アップロードが最も小さく、リンクが最も早く使えます。"
+title = "Instant録画"
+
+[settings.options.studio_quality]
+balanced = "バランス"
+compatibility = "互換性重視"
+ultra = "最高"
+
+[settings.options.main_window_start]
+close = "閉じる"
+minimise = "最小化"
+
+[settings.options.window_capture]
+focused_window = "フォーカスしたウィンドウ"
+screen_region = "画面の範囲"
+
+[settings.options.post_studio]
+do_nothing = "何もしない"
+open_editor = "エディタを開く"
+show_cap = "Changluを表示"
+
+[settings.options.post_screenshot]
+copy = "クリップボードにコピー"
+copy_and_open_editor = "コピーしてエディタを開く"
+do_nothing = "何もしない"
+open_editor = "エディタを開く"
+
+[settings.options.post_deletion]
+do_nothing = "何もしない"
+reopen = "録画ウィンドウを再表示"
+
+[settings.options.preview_quality]
+full = "フル"
+half = "1/2"
+quarter = "1/4"
+
+[settings.shortcuts]
+blocked_while_recording = "録画が停止キーを使用している間はショートカットを変更できません。先に録画を停止してください。"
+cancelling_title = "キャンセル"
+needs_modifier_macos = "入力の邪魔にならないよう、⌘、⌃、⌥のいずれかを含めてください。"
+needs_modifier_other = "入力の邪魔にならないよう、Ctrl、Alt、Winのいずれかを含めてください。"
+record_shortcut = "ショートカットを記録"
+recording_description = "Changluを開かずに録画を開始できます。"
+recording_hint = "使いたいキーを押してください。Escでキャンセル、Deleteで削除します。"
+recording_title = "録画"
+saved = "保存しました。どのアプリでも{keys}を押すと{effect}。"
+saved_moved = "保存しました。どのアプリでも{keys}を押すと{effect}。「{shortcut}」からは削除しました。"
+type_shortcut = "ショートカットを入力…"
+unavailable = "このショートカットは別のアプリまたはシステムがすでに使用しています。クリックして別のものを選んでください。"
+unsupported_key = "このキーはショートカットに使えません。文字、数字、ファンクションキーを試してください。"
+while_recording_title = "録画中"
+cancelling_description = "ショートカットまたはChangluのメニューバーアイコンから開始した録画に適用されます。"
+
+[settings.shortcuts.after_studio]
+hint = "停止したとき"
+title = "Studio録画の後"
+
+[settings.shortcuts.on_cancel]
+hint = "Escまたはピッカーを閉じる"
+title = "キャンセルしたとき"
+
+[settings.shortcuts.outcome]
+cancel_show_cap = "Changluを表示"
+cancel_show_cap_hint = "レコーダーに戻る"
+cancel_stay_hidden = "非表示のまま"
+cancel_stay_hidden_hint = "Changluが開いていた場合を除く"
+saved_to_library = "ライブラリに保存"
+studio_do_nothing = "何もしない"
+studio_open_editor = "エディタを開く"
+studio_open_editor_hint = "すぐに編集"
+studio_show_cap = "Changluを表示"
+studio_show_cap_hint = "レコーダーに戻る"
+
+[settings.shortcuts.label]
+add_marker = "マーカーを追加"
+cycle_mode = "録画モードを切り替え"
+fallback = "ショートカット"
+open_picker = "録画ピッカーを開く"
+pause = "一時停止または再開"
+record_area = "範囲を録画"
+record_display = "ディスプレイを録画"
+record_window = "ウィンドウを録画"
+restart = "録画をやり直す"
+screenshot_area = "範囲のスクリーンショット"
+screenshot_display = "ディスプレイのスクリーンショット"
+screenshot_window = "ウィンドウのスクリーンショット"
+start_instant = "Instant録画を開始"
+start_studio = "Studio録画を開始"
+stop = "録画を停止"
+
+[settings.shortcuts.effect]
+add_marker = "Studio録画のこの瞬間にマーカーを付けます"
+cycle_mode = "Studio、Instant、スクリーンショットの各モードを切り替えます"
+instant_copy = "選択した画面またはウィンドウをInstantモードで録画し、停止すると共有リンクをコピーします"
+instant_copy_and_open = "選択した画面またはウィンドウをInstantモードで録画し、停止すると共有リンクをコピーして開きます"
+open_picker = "Changluを開いて録画する対象を選びます"
+pause = "現在の録画を一時停止または再開します"
+picker_area_instant = "範囲を選択してInstantモードで録画します"
+picker_area_screenshot = "範囲を選択してスクリーンショットを撮ります"
+picker_area_studio = "範囲を選択してStudioモードで録画します"
+picker_display_instant = "ディスプレイを選んでInstantモードで録画します"
+picker_display_screenshot = "ディスプレイを選んでスクリーンショットを撮ります"
+picker_display_studio = "ディスプレイを選んでStudioモードで録画します"
+picker_window_instant = "ウィンドウを選んでInstantモードで録画します"
+picker_window_screenshot = "ウィンドウを選んでスクリーンショットを撮ります"
+picker_window_studio = "ウィンドウを選んでStudioモードで録画します"
+restart = "現在のテイクを破棄してやり直します"
+screenshot_area_copy = "範囲を選択してクリップボードにコピーします"
+screenshot_area_copy_and_open_editor = "範囲を選択してコピーし、エディタを開きます"
+screenshot_area_open_editor = "範囲を選択してエディタで開きます"
+screenshot_area_save = "範囲を選択し、何も開かずにライブラリに保存します"
+screenshot_display_copy = "ポインタのあるディスプレイをキャプチャしてクリップボードにコピーします"
+screenshot_display_copy_and_open_editor = "ポインタのあるディスプレイをキャプチャしてコピーし、エディタを開きます"
+screenshot_display_open_editor = "ポインタのあるディスプレイをキャプチャしてエディタで開きます"
+screenshot_display_save = "ポインタのあるディスプレイをキャプチャし、何も開かずにライブラリに保存します"
+screenshot_window_copy = "ポインタの下のウィンドウをキャプチャしてクリップボードにコピーします"
+screenshot_window_copy_and_open_editor = "ポインタの下のウィンドウをキャプチャしてコピーし、エディタを開きます"
+screenshot_window_open_editor = "ポインタの下のウィンドウをキャプチャしてエディタで開きます"
+screenshot_window_save = "ポインタの下のウィンドウをキャプチャし、何も開かずにライブラリに保存します"
+stop = "現在の録画を停止します"
+studio = "選択した画面またはウィンドウをStudioモードで録画します"
+studio_open_editor = "選択した画面またはウィンドウをStudioモードで録画し、停止するとエディタを開きます"
+
+[settings.shortcuts.sentence]
+add_marker = "Studio録画のこの瞬間にマーカーを付けます。"
+cycle_mode = "Studio、Instant、スクリーンショットの各モードを切り替えます。"
+instant_copy = "選択した画面またはウィンドウをInstantモードで録画し、停止すると共有リンクをコピーします。"
+instant_copy_and_open = "選択した画面またはウィンドウをInstantモードで録画し、停止すると共有リンクをコピーして開きます。"
+open_picker = "Changluを開いて録画する対象を選びます。"
+pause = "現在の録画を一時停止または再開します。"
+picker_area_instant = "範囲を選択してInstantモードで録画します。"
+picker_area_screenshot = "範囲を選択してスクリーンショットを撮ります。"
+picker_area_studio = "範囲を選択してStudioモードで録画します。"
+picker_display_instant = "ディスプレイを選んでInstantモードで録画します。"
+picker_display_screenshot = "ディスプレイを選んでスクリーンショットを撮ります。"
+picker_display_studio = "ディスプレイを選んでStudioモードで録画します。"
+picker_window_instant = "ウィンドウを選んでInstantモードで録画します。"
+picker_window_screenshot = "ウィンドウを選んでスクリーンショットを撮ります。"
+picker_window_studio = "ウィンドウを選んでStudioモードで録画します。"
+restart = "現在のテイクを破棄してやり直します。"
+screenshot_area_copy = "範囲を選択してクリップボードにコピーします。"
+screenshot_area_copy_and_open_editor = "範囲を選択してコピーし、エディタを開きます。"
+screenshot_area_open_editor = "範囲を選択してエディタで開きます。"
+screenshot_area_save = "範囲を選択し、何も開かずにライブラリに保存します。"
+screenshot_display_copy = "ポインタのあるディスプレイをキャプチャしてクリップボードにコピーします。"
+screenshot_display_copy_and_open_editor = "ポインタのあるディスプレイをキャプチャしてコピーし、エディタを開きます。"
+screenshot_display_open_editor = "ポインタのあるディスプレイをキャプチャしてエディタで開きます。"
+screenshot_display_save = "ポインタのあるディスプレイをキャプチャし、何も開かずにライブラリに保存します。"
+screenshot_window_copy = "ポインタの下のウィンドウをキャプチャしてクリップボードにコピーします。"
+screenshot_window_copy_and_open_editor = "ポインタの下のウィンドウをキャプチャしてコピーし、エディタを開きます。"
+screenshot_window_open_editor = "ポインタの下のウィンドウをキャプチャしてエディタで開きます。"
+screenshot_window_save = "ポインタの下のウィンドウをキャプチャし、何も開かずにライブラリに保存します。"
+stop = "現在の録画を停止します。"
+studio = "選択した画面またはウィンドウをStudioモードで録画します。"
+studio_open_editor = "選択した画面またはウィンドウをStudioモードで録画し、停止するとエディタを開きます。"
+
+[settings.cli]
+command = "コマンド"
+copy = "コピー"
+description = "ターミナル、エージェント、スクリプト、ローカル自動化で使えるChangluコマンドをインストールします。"
+install = "CLIをインストール"
+installed = "インストール済み"
+installing = "インストール中..."
+installs_command = "デスクトップアプリは、同梱のCLIを指すローカルの\u00A0{command}\u00A0コマンドをインストールします。"
+load_failed = "CLIの状態を読み込めませんでした：{error}"
+not_installed = "未インストール"
+path_configured = "capをPATHに追加しました。使うにはターミナルを再起動するか、今すぐ次を実行してください："
+path_missing = "新しいターミナルでcapを使うには、{path}をPATHに追加してください。"
+remove = "削除"
+removing = "削除中..."
+repair = "修復"
+repairing = "修復中..."
+retry = "再試行"
+target = "参照先"
+title = "コマンドライン"
+
+[settings.transcription]
+active_title = "有効なヒント"
+applied_note = "これらのヒントは、エディタで字幕を生成するときに適用されます。"
+clear = "クリア"
+count = { other = "{count}件" }
+description = "字幕の生成時に考慮してほしい名前、表記、ドメイン、大文字小文字の使い分けを追加します。"
+fillers_description = "つい口にしてしまう言葉です。字幕では自動的に非表示になり、動画と音声はそのままです。"
+fillers_note = "文頭や間のあとにある場合だけ非表示にします。意味のある使い方は残します。"
+fillers_placeholder = "口ぐせを追加（スペースで複数入力）"
+fillers_reset = "デフォルトに戻す"
+fillers_save_failed = "フィラー語を保存できませんでした。もう一度お試しください。"
+fillers_title = "自分の口ぐせ"
+placeholder = "用語を追加"
+saved = "保存しました"
+saving = "保存中..."
+terms_description = "誤字や書式の誤りを減らすため、用語は1つずつ追加してください。"
+terms_title = "登録した用語"
+title = "文字起こし"
+
+[settings.experimental]
+muxer = "別プロセスのマルチプレクサ"
+muxer_description = "フラグメント化MP4のマルチプレクサを独立したサブプロセスで実行し、マルチプレクサがクラッシュしても録画が失われないようにします。同梱のcap-muxerバイナリが必要です。"
+reliability = "信頼性"
+
+[settings.feedback]
+app_version = "アプリのバージョン"
+capture_support = "キャプチャ対応"
+capture_supported = "画面キャプチャ：対応"
+capture_unsupported = "画面キャプチャ：非対応"
+community_description = "質問やアイデアの共有、ちょっとした雑談に。ChangluのDiscordコミュニティに参加しましょう。"
+community_title = "コミュニティに参加"
+debug_description = "ログをアップロードして、Changluの問題の診断にご協力ください。個人情報は含まれません。"
+debug_title = "デバッグ情報"
+description = "フィードバックやバグ報告を送って、Changluの改善にご協力ください。すぐに対応します。"
+join_discord = "Discordに参加"
+operating_system = "OS"
+placeholder = "Changluについてのご意見をお聞かせください..."
+submit = "フィードバックを送信"
+submit_failed = "フィードバックを送信できませんでした"
+submitting = "送信中..."
+system_loading = "システム情報を読み込み中..."
+system_title = "システム情報"
+thanks = "フィードバックをありがとうございます。"
+title = "フィードバック"
+upload_interrupted = "アップロードが中断されました"
+upload_logs = "ログをアップロード"
+upload_sent = "送信しました。ありがとうございます。問題の特定に役立てます。"
+uploading = "アップロード中..."
+
+[settings.feedback.diagnostic]
+confirm_body = "Changluは画面全体に点滅パターンを表示し、処理ごとに約{seconds}秒間大きなビープ音を鳴らします。ヘッドフォンを外し、音が聞こえる音量にして、終わるまでコンピュータに触れないでください。"
+confirm_title = "診断を実行しますか？"
+description = "点滅とビープ音の短いテストパターンを録画し、映像と音声のずれを測定して、ディスプレイ、カメラ、マイク、ディスク容量、録画設定の状態を記録します。送信を選ぶまで、何も送信されません。"
+mic_description = "マイクも録音し、ビープ音を正しいタイミングで拾えているか確認します。マイクに実際に聞こえるスピーカーが必要です。"
+mic_label = "マイクをテスト"
+mode_description = "テストする処理を選びます。「両方」を選ぶと、Studioモードの後にInstantモードを実行します。"
+mode_label = "録画モード"
+no_cli = "このビルドの横にChangluコマンドラインツールが見つからないため、レポートには環境情報のみが含まれます。"
+no_cli_sync = "このビルドの横にChangluコマンドラインツールが見つからないため、同期テストを実行できませんでした。"
+run = "診断を実行"
+run_again = "もう一度実行"
+send = "Changluに送信"
+sending = "送信中..."
+show_file = "ファイルを表示"
+stop_recording_first = "診断を実行する前に、現在の録画を停止してください。"
+title = "診断レポート"
+try_again = "再試行"
+warning_body = "全画面のウィンドウが白黒に点滅し、スピーカーから1kHzのビープ音が鳴ります。Changluはそれを録画し、映像と音声のずれを測定します。実行中はコンピュータに触れないでください。両方のモードで数分かかります。"
+warning_title = "テスト中は画面全体が使われ、音が鳴ります。"
+
+[settings.feedback.diagnostic.verdict]
+environment_only = "環境情報のみ"
+fail = "不合格"
+inconclusive = "判定不能"
+pass = "合格"
+warn = "警告"
+
+[settings.sign_in_required]
+body = "続けるにはサインインしてください。または、hello@cap.soにメールするか、cap.link/discordからDiscordに参加してください"
+title = "サインインが必要です"
+
+[settings.changelog]
+fetch_failed = "変更履歴を取得できませんでした"
+loading = "変更履歴を読み込み中..."
+new = "NEW"
+version = "バージョン{version} - {date}"
+
+[settings.license]
+activate = "ライセンスを有効化"
+activating = "有効化中..."
+active_title = "デスクトップライセンス"
+checking = "確認中…"
+deactivate = "ライセンスを無効化"
+description = "Changluのプランとデスクトップライセンスをまとめて確認できます。"
+desktop_description = "デスクトップライセンスで商用の録画と編集ができます。Changlu Proではさらにクラウド共有とコラボレーション機能が使えます。"
+desktop_name = "デスクトップライセンス"
+expires = "有効期限"
+explore_description = "現在の料金と含まれる内容をウェブサイトで比較できます。"
+explore_desktop = "デスクトップライセンス · デスクトップのレコーダーとエディタを商用利用できます。"
+explore_pro = "Changlu Pro · デスクトップライセンスに加え、クラウド共有、AI機能、コラボレーション。"
+explore_title = "プランを見る"
+free_description = "個人利用ならローカルで録画と編集ができます。商用利用やより多くのクラウド機能には有料プランを選んでください。"
+have_key = "ライセンスキーをお持ちですか？"
+key = "ライセンスキー"
+no_instance = "インスタンスIDが見つかりません"
+opens_pricing = "ブラウザでcap.so/pricingを開きます。"
+placeholder = "ライセンスキー"
+plan_title = "ご利用中のプラン"
+pro_description = "お使いのアカウントには、クラウド共有、Pro機能、商用利用できるデスクトップライセンスが含まれます。"
+refresh = "プラン情報を更新"
+refresh_failed = "プラン情報を更新できませんでした。もう一度お試しください。"
+save_failed = "ライセンスを保存できませんでした"
+sign_in_hint = "すでにChanglu Proをお持ちですか？サイドバーからアカウントでサインインしてください。"
+title = "プランとライセンス"
+view_pricing = "プランと料金を見る ↗"
+
+[settings.integrations]
+configure = "設定"
+description = "連携を設定して、Changluの機能を拡張し、外部サービスと接続します。"
+google_drive_description = "Google Driveを接続して、新しい共有リンクのアップロード先として使用します。Changluは新しい動画をDrive内の非公開のChangluフォルダに保存し、通常のアクセス確認を行ったうえでChanglu経由で配信します。"
+managed = "組織が管理しています"
+managed_by = "組織が管理しています：{organization}"
+request_timed_out = "リクエストがタイムアウトしました"
+s3_description = "独自のS3バケットを接続して、データの保存を完全に管理できます。新しい共有リンクのアップロードはすべて設定したS3バケットに自動でアップロードされ、コンテンツの所有権と管理を完全に保てます。データ主権や独自の保存ポリシーが必要な組織に最適です。"
+s3_name = "S3設定"
+title = "連携"
+upgrade = "Proにアップグレード"
+
+[settings.integrations.s3]
+access_key = "アクセスキーID"
+bucket = "バケット名"
+configuration = "設定"
+delete_failed = "S3設定を削除できませんでした"
+deleted = "S3設定を削除しました"
+endpoint = "エンドポイント"
+fetch_failed = "S3設定を取得できませんでした"
+guide = "ストレージ設定ガイド"
+guide_intro = "ストレージバケットの設定とChangluへの接続は10分以内で完了します。始めるには\u00A0{guide}\u00A0をご覧ください。"
+other_provider = "その他のS3互換"
+provider = "ストレージプロバイダ"
+region = "リージョン"
+remove = "設定を削除"
+removing = "削除中..."
+save_failed = "S3設定を保存できませんでした"
+saved = "S3設定を保存しました"
+saving = "保存中..."
+secret_key = "シークレットアクセスキー"
+test = "接続をテスト"
+test_failed = "S3の接続テストに失敗しました。設定とネットワーク接続を確認してください。"
+test_ok = "S3設定のテストに成功しました。接続は正常です。"
+test_timeout = "接続テストが5秒でタイムアウトしました。エンドポイントのURLとネットワーク接続を確認してください。"
+testing = "テスト中..."
+
+[settings.integrations.gdrive]
+active = "使用中"
+active_for_uploads = "新しいアップロードに使用中"
+cached = "{time}時点のキャッシュ"
+connect = "Google Driveを接続"
+connect_failed = "Google Driveの接続を開始できませんでした"
+connected_inactive = "接続済み（未使用）"
+connection_description = "Google Driveは新しいアップロードをDrive内の非公開のChangluフォルダに保存します。既存のChangluホストの動画とS3の動画は、現在の保存先を使い続けます。"
+connection_title = "接続"
+disconnect = "接続を解除"
+disconnect_failed = "Google Driveの接続を解除できませんでした"
+disconnected = "Google Driveの接続を解除しました"
+drive_files = "Driveのファイル"
+finish_in_browser = "ブラウザでGoogle Driveの接続を完了してから、ここに戻って更新してください。"
+not_connected = "未接続"
+opening = "開いています..."
+refresh = "更新"
+refreshing = "更新中..."
+remaining = "残り"
+set_active_failed = "使用するストレージプロバイダを更新できませんでした"
+storage = "ストレージ"
+test = "テスト"
+test_failed = "Google Driveの接続テストに失敗しました"
+testing = "テスト中..."
+trash = "ゴミ箱"
+updated = "{time}に更新"
+use_drive = "Google Driveを使う"
+use_s3 = "S3を使う"
+used = "{usage}使用"
+used_of = "{limit}中{usage}使用"
+waiting = "待機中..."
+working = "Google Driveの接続は正常です"
+working_for = "{email}のGoogle Drive接続は正常です"
+
+[settings.automations]
+action_no_effect = "このアクションは選択したトリガーでは効果がありません。"
+add_action = "アクションを追加"
+add_condition = "条件を追加"
+auto_name_empty = "{trigger}のオートメーション"
+browse = "参照"
+check_compatibility = "互換性を確認"
+compatibility_checked = "互換性を確認しました：このオートメーションはまだChangluでは実行されません。保存したルールはChanglu CLIで引き続き使えます。アクションは実行されていません。"
+condition_never_matches = "この条件は選択したトリガーでは一致しません。"
+copy_link = "リンクをクリップボードにコピー"
+dangerous = "Changlu CLIでは、このオートメーションはあなたの権限でコマンドを実行したりネットワークリクエストを送信したりします。信頼できる値だけを使ってください。"
+delete = "削除"
+description = "ルールはChanglu CLIと共有されます。Changluはこれらのルールを保存しますが、オートメーションはまだ実行しません。"
+empty_description = "下のテンプレートを選べばワンクリックで始められます。一から自分で作ることもできます。"
+empty_title = "オートメーションはまだありません"
+enabled = "有効"
+match_all = "すべて一致"
+match_any = "いずれか一致"
+name = "名前"
+new = "新しいオートメーション"
+no_presets = "プリセットがまだありません。先にエディタで作成してください。"
+only_if = "実行する条件"
+open_in_browser = "ブラウザで開く"
+retry_save = "保存を再試行"
+run_through_shell = "シェル経由で実行"
+save_failed = "オートメーションを保存できませんでした。変更は保存されていません。"
+start_from_scratch = "一から作成"
+summary_empty = "{trigger} → アクションはまだありません"
+templates_description = "ワンクリックで既製のオートメーションを追加できます。後から自由に調整できます。"
+templates_title = "テンプレート"
+then = "実行する内容"
+title = "オートメーション"
+when = "実行するタイミング"
+
+[settings.automations.status]
+disabled_saved = "無効 · 保存済み"
+disabled_unsaved = "無効 · 未保存"
+enabled_saved = "有効 · 保存済み"
+enabled_unsaved = "有効 · 未保存"
+
+[settings.automations.field]
+arguments = "引数（スペース区切り）"
+body = "本文"
+body_template = "本文テンプレート（任意）"
+compression = "圧縮"
+destination = "保存先フォルダ（任意、空欄 = プロジェクトフォルダ）"
+filename = "ファイル名テンプレート（任意）"
+folder = "フォルダ"
+format = "形式"
+frame_rate = "フレームレート"
+method = "メソッド"
+organization = "組織ID（任意）"
+preset = "プリセット"
+program = "プログラム"
+resolution = "解像度"
+source = "ソース"
+title = "タイトル"
+url = "URL"
+
+[settings.automations.placeholder]
+organization_id = "組織ID"
+project_folder = "プロジェクトフォルダ"
+window_title = "例：Slack"
+
+[settings.automations.clipboard]
+original = "元のキャプチャ"
+rendered = "編集済み / レンダリング済み"
+
+[settings.automations.target]
+area = "範囲"
+display = "ディスプレイ"
+window = "ウィンドウ"
+
+[settings.automations.compression]
+maximum = "最高"
+potato = "最低"
+social = "SNS"
+web = "Web"
+
+[settings.automations.trigger.screenshot_taken]
+label = "スクリーンショットを撮ったとき"
+noun = "スクリーンショット"
+phrase = "スクリーンショット撮影"
+runs = "スクリーンショットを撮るたびに実行されます。"
+
+[settings.automations.trigger.studio_finished]
+label = "Studio録画が終了したとき"
+noun = "Studio録画"
+phrase = "Studio録画の終了"
+runs = "Studio録画が終了するたびに実行されます。"
+
+[settings.automations.trigger.instant_finished]
+label = "Instant録画が終了したとき"
+noun = "Instant録画"
+phrase = "Instant録画の終了"
+runs = "Instant録画が終了するたびに実行されます。"
+
+[settings.automations.trigger.recording_started]
+label = "録画を開始したとき"
+noun = "録画開始"
+phrase = "録画の開始"
+runs = "録画を開始するたびに実行されます。"
+
+[settings.automations.trigger.upload_completed]
+label = "アップロードが完了したとき"
+noun = "アップロード"
+phrase = "アップロードの完了"
+runs = "アップロードが完了するたびに実行されます。"
+
+[settings.automations.trigger.video_imported]
+label = "動画を読み込んだとき"
+noun = "読み込み"
+phrase = "動画の読み込み"
+runs = "動画を読み込むたびに実行されます。"
+
+[settings.automations.trigger.recording_deleted]
+label = "録画を削除したとき"
+noun = "削除"
+phrase = "録画の削除"
+runs = "録画を削除するたびに実行されます。"
+
+[settings.automations.action.copy_to_clipboard]
+label = "クリップボードにコピー"
+noun = "クリップボード"
+short = "クリップボードにコピー"
+
+[settings.automations.action.save_to_location]
+label = "指定の場所に保存"
+noun = "フォルダ"
+short = "フォルダに保存"
+
+[settings.automations.action.export]
+label = "プロファイルで書き出し"
+noun = "書き出し"
+short = "書き出し"
+
+[settings.automations.action.upload]
+label = "アップロードしてリンクをコピー"
+noun = "アップロード"
+short = "アップロードしてリンクをコピー"
+
+[settings.automations.action.reveal]
+label = "ファイルマネージャで表示"
+noun = "表示"
+short = "ファイルマネージャで表示"
+
+[settings.automations.action.open_file]
+label = "ファイルを開く"
+noun = "開く"
+short = "ファイルを開く"
+
+[settings.automations.action.ocr]
+label = "文字認識（OCR）してクリップボードへ"
+noun = "テキスト"
+short = "文字をコピー（OCR）"
+
+[settings.automations.action.notify]
+label = "通知を表示"
+noun = "通知"
+short = "通知"
+
+[settings.automations.action.open_editor]
+label = "エディタを開く"
+noun = "エディタ"
+short = "エディタを開く"
+
+[settings.automations.action.skip_editor]
+label = "エディタを省略（ヘッドレス）"
+noun = "エディタ省略"
+short = "エディタを省略"
+
+[settings.automations.action.apply_preset]
+label = "エディタのプリセットを適用"
+noun = "プリセット"
+short = "プリセットを適用"
+
+[settings.automations.action.run_command]
+label = "コマンドを実行"
+noun = "コマンド"
+short = "コマンドを実行"
+
+[settings.automations.action.webhook]
+label = "Webhookを送信"
+noun = "Webhook"
+short = "Webhookを送信"
+
+[settings.automations.action.delete_local_files]
+label = "ローカルファイルを削除"
+noun = "削除"
+short = "ローカルファイルを削除"
+
+[settings.automations.condition]
+capture_target = "キャプチャ対象が次と一致"
+duration_at_least = "長さが次以上（秒）"
+duration_at_most = "長さが次以下（秒）"
+organization = "組織が次と一致"
+recording_mode = "録画モードが次と一致"
+window_title = "ウィンドウタイトルに次を含む"
+
+[settings.automations.template.export_studio]
+description = "Studio録画が終わった瞬間にMP4を書き出します。"
+name = "録画終了時に自動で書き出す"
+
+[main]
+delete_recording_confirm = "この録画を削除してもよろしいですか？"
+delete_screenshot_confirm = "このスクリーンショットを削除してもよろしいですか？"
+import_video = "動画を読み込む…"
+
+[main.clean_capture]
+title = "余計なものを映さずに録画"
+
+[main.clip]
+add_to_project = "現在のプロジェクトに追加"
+record_new = "新しいクリップを録画"
+
+[main.studio_layout]
+editor_layout = "レイアウト"
+framing = "カメラの画角"
+framing_fill = "全面"
+framing_relaxed = "ゆったり"
+framing_fit = "フルフレーム"
+at_playhead = "再生ヘッド位置のシーンに適用"
+side_by_side = "並べて表示"
+round = "円形"
+square = "正方形"
+source = "元の比率"
+heading = "動画レイアウト"
+pip = "ピクチャ・イン・ピクチャ"
+screen_left = "左に画面"
+camera_left = "左にカメラ"
+
+[main.device]
+camera = "カメラ"
+fallback_camera = "カメラ"
+heading = "カメラとマイクを選択"
+microphone = "マイク"
+no_camera = "カメラなし"
+no_cameras = "カメラが見つかりません"
+no_matching_cameras = "一致するカメラはありません"
+no_matching_microphones = "一致するマイクはありません"
+no_microphone = "マイクなし"
+no_microphones = "マイクが見つかりません"
+system_audio = "システム音声"
+
+[main.device.access]
+allow_access = "アクセスを許可"
+camera_denied = "Changluはカメラを使用できません。システム設定でオンにしてください。"
+camera_needed = "Changluがカメラを使用するには許可が必要です。"
+microphone_denied = "Changluはマイクを使用できません。システム設定でオンにしてください。"
+microphone_needed = "Changluがマイクを使用するには許可が必要です。"
+open_system_settings = "システム設定を開く"
+turn_on_in_settings = "設定でオンにする"
+
+[main.device.format]
+apply_failed = "デバイスのフォーマットを適用できませんでした：{error}"
+applying = "フォーマットを適用中..."
+available = "利用可能：{format}"
+camera_changed = "カメラが変更されたか、接続が切れました。フォーマット設定を開き直してください。"
+channels = { other = "{count}チャンネル" }
+current = "現在：{format}"
+default = "デフォルト"
+loading = "フォーマットを読み込み中..."
+mono = "モノラル"
+preferred = "優先するフォーマット"
+save_failed = "デバイスの優先フォーマットを保存できませんでした。もう一度お試しください。"
+stereo = "ステレオ"
+
+[main.device.pill]
+allow = "許可"
+allow_in_settings = "設定で許可"
+asking = "確認中…"
+not_connected = "未接続"
+off = "オフ"
+on = "オン"
+
+[main.error]
+camera_only_needs_camera = "カメラのみの録画にはカメラを選択する必要があります。"
+camera_unavailable = "選択したカメラを使用できません。接続し直すか、別のカメラを選択してください。"
+copy = "エラーをコピー"
+devices_not_ready = "録画デバイスの準備ができていません。レコーダーを開いてもう一度お試しください。"
+microphone_unavailable = "選択したマイク「{name}」を使用できません。接続し直すか、別のマイクを選択してください。"
+title = "問題が発生しました"
+
+[main.header]
+changelog = "変更履歴"
+help = "ヘルプとツアー"
+recordings = "録画"
+screenshots = "スクリーンショット"
+settings = "設定"
+teleprompter = "テレプロンプター"
+
+[main.library]
+clips = { other = "{count}クリップ" }
+copy_screenshot_failed = "スクリーンショットをコピーできませんでした"
+import_recordings = "読み込む"
+import_screenshots = "画像を読み込む"
+importing = "読み込み中"
+no_matching_recordings = "一致する録画はありません"
+no_matching_screenshots = "一致するスクリーンショットはありません"
+no_recordings = "録画はまだありません"
+no_screenshots = "スクリーンショットはまだありません"
+recordings_description = "画面録画はここに表示されます。録画を始めてみましょう！"
+screenshots_description = "スクリーンショットはここに表示されます。スクリーンショットを撮ってみましょう！"
+view_all_recordings = "すべての録画を表示"
+view_all_screenshots = "すべてのスクリーンショットを表示"
+
+[main.mic_warning]
+body = "この録画には声が入りません。マイクを選択するか、マイクなしで続けてください。"
+dont_show_again = "今後表示しない"
+record_without = "マイクなしで録画"
+save_failed = "設定を保存できませんでした。もう一度試すか、チェックを外したままにしてください。"
+title = "マイクが検出されません"
+
+[main.mode]
+info_tooltip = "録画モードについて"
+
+[main.mode.header]
+instant = "Instantモード"
+screenshot = "スクリーンショットモード"
+studio = "Studioモード"
+
+[main.mode.hover]
+instant = "Instantモード"
+instant_description = "レンダリング不要。録画しながらアップロードするので、停止した瞬間にリンクを共有できます。"
+quality_settings = "画質設定"
+screenshot = "スクリーンショットモード"
+screenshot_description = "静止画を撮影して注釈を付けます。"
+studio = "Studioモード"
+studio_description = "コンピュータに保存し、停止するとエディタが開きます。録画品質は設定で選択できます。"
+
+[main.mode.info]
+current = "使用中"
+title = "録画モード"
+
+[main.mode.name]
+instant = "Instant"
+screenshot = "スクリーンショット"
+studio = "Studio"
+
+[main.plan]
+commercial = "商用"
+personal = "個人"
+
+[main.recording]
+cancel = "録画をキャンセル"
+paused_notice = "録画を一時停止しました。再開前にChangluは非表示になります。"
+resume = "再開"
+starting = "開始しています..."
+starts_in = "{remaining}秒後に録画を開始します"
+stop = "録画を停止"
+stopping = "停止しています..."
+
+[main.recovery]
+discard = "破棄"
+duration_minutes = "約{minutes}分"
+duration_minutes_seconds = "約{minutes}分{seconds}秒"
+duration_seconds = "約{seconds}秒"
+recover = "復元"
+segments = { other = "{count}セグメント" }
+segments_with_duration = { other = "{count}セグメント · {duration}" }
+title = "未完了の録画"
+
+[main.recovery.error]
+nothing_saved = "この録画が停止する前に保存されたビデオがないため、復元できるものはありません。ファイルは引き続き {path} にあります。"
+rebuild_failed = "Changlu はこの録画を再構築できませんでした ({error})。何も削除されていません。元のファイルは {path} にあります。"
+storage = "この録画を復元するための空き容量が不足しています ({error})。空き容量を確保してから、もう一度「復元」を押してください。何も削除されていません。ファイルは {path} にあります。"
+
+[main.storage]
+blocked = "録画用ドライブの空き容量は{available} GBしかありません。録画する前に、512 MB以上の空きを確保してください。"
+can_start = "録画用ドライブの空き容量は{available} GBしかありません。容量が足りなくなるとChangluは録画を保存して自動的に停止します。"
+check_failed = "録画用ストレージを確認できませんでした：{error}"
+record_anyway = "このまま録画"
+title = "空き容量が不足しています"
+
+[main.target]
+area = "範囲"
+camera_only = "カメラのみ"
+choose_display = "ディスプレイを選択"
+choose_window = "ウィンドウを選択"
+display = "ディスプレイ"
+heading = "キャプチャするソースを選択"
+no_displays = "ディスプレイが見つかりません"
+no_matching_displays = "一致するディスプレイはありません"
+no_matching_windows = "一致するウィンドウはありません"
+no_windows = "ウィンドウが見つかりません"
+window = "ウィンドウ"
+
+[controls]
+disk_full_resume = "再開するための空き容量が足りません。空きを確保してもう一度試すか、停止を押して保存してください。"
+low_storage = "空き容量が不足しています。録画を保存するため、Changluはまもなく停止します。"
+paused_for_sleep = "Mac がスリープしたため、録画を一時停止しました。準備ができたら再開するか、「停止」を押して保存してください。"
+
+[controls.confirm]
+delete = "削除"
+delete_message = "録画を削除してもよろしいですか？"
+delete_title = "削除の確認"
+restart = "やり直す"
+restart_message = "録画をやり直してもよろしいですか？現在の録画は破棄されます。"
+restart_title = "やり直しの確認"
+
+[controls.pause]
+pause = "録画を一時停止"
+pausing = "録画を一時停止しています…"
+resume = "録画を再開"
+resuming = "録画を再開しています…"
+unconfirmed = "キャプチャの状態を確認できません。停止を使ってください。"
+
+[controls.stop]
+error = "エラー"
+paused = "一時停止"
+pausing = "休止中…"
+resuming = "再開中…"
+saving = "保存中…"
+starting = "開始中"
+
+[controls.marker]
+add = "マーカーを追加"
+
+[camera]
+waiting_title = "カメラへのアクセスを待っています"
+
+[camera.effects]
+blur_message = "カメラはぼかされていません。"
+blur_title = "背景ぼかしを使用できません"
+both_message = "カメラはぼかしも反転もされていません。"
+both_title = "カメラエフェクトを使用できません"
+mirror_message = "カメラのプレビューは反転されていません。"
+mirror_title = "反転を使用できません"
+skin_smoothing_message = "カメラのプレビューには美肌が適用されていません。"
+skin_smoothing_title = "美肌を使用できません"
+
+[camera.issue]
+access_message = "クリックして、システム設定でChangluにカメラの使用を許可してください。"
+access_title = "カメラへのアクセスが必要です"
+generic = "選択したカメラを起動できませんでした。別のカメラを選ぶか、このカメラを接続し直してください。"
+invalid_format = "このカメラから使用可能なキャプチャフォーマットを取得できませんでした。"
+not_found = "このカメラは使用できなくなりました。接続されていて、システムの権限で許可されているか確認してください。"
+start_failed = "システムがこのカメラを起動できませんでした。使用できないか、ほかのアプリで使用中の可能性があります。"
+timeout = "このカメラから映像が届きませんでした。閉じている、接続が切れている、覆われている、またはほかのアプリで使用中の可能性があります。"
+unavailable_title = "カメラを使用できません"
+
+[camera.blur]
+light = "弱"
+heavy = "強"
+cutout = "切り抜き"
+
+[onboarding.customize]
+footer = "これらはすべて、いつでも設定で変更できます"
+subtitle = "キーボードショートカットから保存先まで、すべてをカスタマイズ。Changluはあなたの作業スタイルに合わせます。"
+title = "Changluを自分仕様に"
+
+[onboarding.customize.preferences]
+description = "FPS、画質、カウントダウン、カーソルエフェクトなど"
+title = "録画の設定"
+
+[onboarding.customize.shortcuts]
+title = "キーボードショートカット"
+description = "録画の開始・一時停止・停止を行うグローバルショートカット"
+
+[onboarding.demo]
+background = "背景"
+copied = "コピーしました！"
+copied_to_clipboard = "クリップボードにコピーしました"
+copy = "コピー"
+editor = "Changluエディタ"
+export = "書き出す"
+export_complete = "書き出しが完了しました！"
+exporting = "書き出し中..."
+save = "保存"
+start_recording = "録画を開始"
+stopped = "停止"
+style = "スタイル"
+link_ready = "Macに保存しました"
+
+[onboarding.demo.steps]
+beautify = "仕上げる"
+edit = "編集"
+record = "録画"
+select_area = "範囲を選択"
+stop = "停止"
+share_link = "書き出し"
+
+[onboarding.error]
+save_progress = "進行状況を保存できませんでした。もう一度お試しください。"
+save_sound = "サウンドの設定を保存できませんでした。"
+
+[onboarding.faq]
+subtitle = "使い始めるために知っておきたいことをまとめました。"
+title = "よくある質問"
+source = "GitHubでソースを見る ↗"
+
+[onboarding.faq.free]
+answer = "はい。無料のオープンソース（AGPL-3.0）で、アカウントも有料プランもありません。"
+question = "Changluは無料ですか？"
+
+[onboarding.faq.sharing]
+question = "書き出すには？"
+answer = "エディタからMP4またはGIFを書き出すか、クリップボードにコピーして、どこへでも送信できます。"
+
+[onboarding.faq.shortcuts]
+answer = "いつでも「設定」→「ショートカット」から、すべてのキーボードショートカットをカスタマイズできます。"
+question = "ショートカットはあとで変更できますか？"
+
+[onboarding.faq.storage]
+question = "録画はどこに保存されますか？"
+answer = "録画はこのMacに保存され、ローカルモデルもこのMacで動作します。クラウド認識やAI処理を有効にすると、関連する内容が選択したサービスに送信されます。素材の検索にはインターネットを使用します。録画の保存先は「設定 → 一般」で変更できます。"
+
+[onboarding.modes.instant]
+description = "録画しながらアップロードします。録画を止めればすぐに共有リンクが手に入り、待つ必要はありません。"
+feature_1 = "すぐに使える共有リンク"
+feature_2 = "バックグラウンドでアップロード"
+feature_3 = "AIによる文字起こしと要約"
+feature_4 = "ブラウザで再生"
+tagline = "数秒で録画して共有"
+title = "Instantモード"
+
+[onboarding.modes.screenshot]
+description = "ひとつのショートカットでスクリーンショットを撮影し、注釈やきれいな背景を加えて、すぐに共有またはコピーできます。"
+feature_1 = "ショートカットですぐ撮影"
+feature_2 = "注釈と描画ツール"
+feature_3 = "きれいな背景"
+feature_4 = "コピー、保存、共有"
+tagline = "撮ってすぐに美しく"
+title = "スクリーンショットモード"
+
+[onboarding.modes.studio]
+description = "フル画質でローカルに録画し、内蔵エディタで背景、余白、カーソルエフェクトなどを追加できます。"
+feature_1 = "フル画質のローカル録画"
+feature_2 = "内蔵エディタとエフェクト"
+feature_3 = "カスタム背景と余白"
+feature_4 = "MP4 や GIF をワンクリックで書き出し"
+tagline = "録ったらそのまま書き出し"
+title = "録画・編集・書き出し"
+
+[onboarding.nav]
+back = "←  戻る"
+continue_to_cap = "Changluへ進む"
+keyboard_hint = "Enter ↵ を押すか、← → キーで移動"
+next = "続ける"
+permissions_needed = "続けるには必要な権限を許可してください"
+relaunch = "Changluを再起動"
+skip = "ツアーをスキップ"
+start = "Changluを使い始める"
+
+[onboarding.welcome]
+click_or_press = "ここをクリックするか、次のキーを押す："
+get_started = "はじめる"
+space_key = "スペース"
+tagline = "Macに残る、美しい画面録画。"
+
+[menu.update]
+badge_progress = "v{version} · {percent}%"
+badge_version = "v{version}"
+check = "アップデートを確認"
+download = "アップデートをダウンロード…"
+checking = "アップデートを確認中…"
+downloading = "アップデートをダウンロード中…"
+restart = "再起動してアップデート…"
+
+[settings.general.updates.download_policy]
+auto = "自動"
+description = "Changluがアップデートを自動でダウンロードするか選択します。"
+label = "アップデートのダウンロード"
+manual = "事前に確認"
+never = "しない"
+
+[auth]
+sign_in_failed = "サインインに失敗しました"
+
+[diagnostics]
+already_running = "診断はすでに実行中です。"
+mode_both = "両方"
+
+[diagnostics.error]
+create_folder = "診断フォルダを作成できませんでした：{error}"
+exited = "セルフテストが終了しました：{status}"
+no_output = "セルフテストから出力が得られませんでした"
+serialize = "レポートをシリアライズできませんでした：{error}"
+start_failed = "{program}を起動できませんでした：{error}"
+upload_logs = "ログをアップロードできませんでした：{error}"
+upload_status = "アップロードに失敗しました。ステータス：{status}"
+wait_failed = "セルフテストの終了を待てませんでした：{error}"
+write_failed = "{path}に書き込めませんでした：{error}"
+
+[diagnostics.stage]
+analyzing = "録画を分析中..."
+analyzing_instant = "Instant録画を分析中..."
+analyzing_studio = "Studio録画を分析中..."
+cancelling = "キャンセル中..."
+collecting = "システム情報を収集中..."
+done = "同期テストを仕上げ中..."
+exporting = "録画を書き出し中..."
+exporting_instant = "Instant録画を書き出し中..."
+exporting_studio = "Studio録画を書き出し中..."
+finalizing = "録画を仕上げ中..."
+finalizing_instant = "Instant録画を仕上げ中..."
+finalizing_studio = "Studio録画を仕上げ中..."
+pattern = "テストパターンを再生中..."
+pattern_instant = "テストパターンを再生中（Instant）..."
+pattern_studio = "テストパターンを再生中（Studio）..."
+preparing = "テストを準備中..."
+preparing_instant = "Instantテストを準備中..."
+preparing_studio = "Studioテストを準備中..."
+recording = "テストを録画中..."
+recording_instant = "Instantテストを録画中..."
+recording_studio = "Studioテストを録画中..."
+starting = "診断を開始中..."
+
+[dialog]
+no_microphone_body = "この録画にはあなたの声は入りません。"
+open_recording_failed = "この録画を開けませんでした：{error}"
+
+[dialog.capture]
+approve_shortcut = "録画用のショートカットを承認するか、Changluの停止トレイアイコンが表示されたらそれをクリックしてください。録画はまだ始まっていません。"
+area_unavailable = "選択した範囲が変更されたか、使用できなくなりました。もう一度選択してください。"
+camera_needs_x11 = "LinuxでInstantのカメラオーバーレイを使うにはX11デスクトップが必要です"
+camera_notice = "Changluはカメラのプレビューと録画コントロールを非表示にします。選択したカメラは、個別に編集できるトラックとして録画され続けます。"
+camera_notice_instant = "Changluはプレビューとコントロールを非表示にします。選択したカメラは、選んだ形とエフェクトでプレビューの位置に表示されます。プレビュー全体をキャプチャ範囲内に収めてください。Changluを開くと、コントロールを表示する前にこのInstant録画が停止します。"
+camera_outside_area = "Instant録画を始める前に、カメラのプレビュー全体をキャプチャ範囲内に移動してください"
+camera_preview_closed = "Instant録画の前に、選択したカメラのプレビューを開いてください"
+cleanup_incomplete = "録画のクリーンアップが完了していません：{error}。新しい録画は開始できません。"
+devices_changed = "選択したデバイスが変更されました。新しい録画の入力を確認するため、もう一度開始してください。"
+devices_changed_before_start = "録画の開始前に選択したデバイスが変更されました。入力を確認するため、もう一度開始してください。"
+shortcut_conflict = "Ctrl+Shift+F9はChangluの別の操作に割り当てられています。録画の前にそのショートカットを変更してください。"
+shortcut_description = "このChanglu録画を開始または停止"
+shortcut_hint = "{shortcut}を押して離すと開始します。同じショートカットで停止できます。この一時的なショートカットは設定を変更しません。"
+tray_stop_hint = "Changluの停止トレイアイコンをクリックすると開始します。同じアイコンをもう一度クリックすると停止します。このコントロールを使うまで録画は始まりません。"
+window_unavailable = "選択したウィンドウは使用できなくなりました。もう一度選択してください。"
+
+[dialog.clipboard]
+copy_file = "ファイルをクリップボードにコピーできませんでした：{error}"
+copy_file_failed = "ファイルをクリップボードにコピーできませんでした"
+copy_image = "画像をクリップボードにコピーできませんでした：{error}"
+copy_image_failed = "画像をクリップボードにコピーできませんでした"
+not_a_file = "クリップボードにコピーできるのはファイルだけです"
+unavailable = "クリップボードを使用できません"
+unavailable_error = "クリップボードを使用できません：{error}"
+
+[dialog.delete_recording]
+already_deleting = "この録画はすでに削除中です。"
+close_failed = "エディタを閉じられませんでした：{error}"
+editor_changed = "削除の確認中にエディタが変更されました。録画は削除されていません。"
+editor_closed = "エディタはすでに閉じられています。録画は削除されていません。"
+failed = "録画を削除できませんでした：{error}"
+failed_title = "録画を削除できませんでした"
+finishing_body = "Changluは録画のクリーンアップが終わるのを待ってから、この削除を完了します。"
+finishing_title = "削除はまだ完了していません"
+in_use = "この録画はまだ使用中です。アップロードを完了またはキャンセルしてから、もう一度お試しください：{error}"
+outside_library = "この録画は録画ライブラリの外にあります。ファイルは変更されていません。"
+recording_active = "このプロジェクトを削除する前に、録画を終了またはキャンセルしてください。"
+retained_title = "録画は残されています"
+
+[dialog.file]
+audio_filter = "音声"
+busy = "ファイルダイアログがすでに開いています。完了するかキャンセルしてから、もう一度お試しください。"
+export_filter = "書き出し"
+failed = "ファイルダイアログを完了できませんでした：{error}"
+images_filter = "画像"
+unavailable_title = "ファイルダイアログを使用できません"
+unconfirmed = "Changluはファイルダイアログが閉じたことを確認できませんでした。残っているファイルダイアログを閉じ、Changluを再起動してからもう一度お試しください。"
+
+[dialog.mode_select]
+instant = "リンクですぐに共有。録画しながらアップロードします。"
+screenshot = "スクリーンショットを撮ってすぐに注釈を付けられます。"
+studio = "あとで編集するための最高画質のローカル録画です。"
+subtitle = "画面のキャプチャ方法を選んでください"
+title = "録画モードを選択"
+
+[dialog.storage]
+stopped_kept = "ストレージが不足しているため録画を停止しました。録画ファイルは残されています。空き容量を確保してから、下で録画を復元してください。"
+stopped_saved = "ストレージが不足しているため録画を停止しました。録画は保存されています。"
+stopping = "ストレージが不足しています。録画を停止して保存しています…"
+
+[dialog.teleprompter]
+hidden = "このウィンドウはChangluの録画に映りません"
+paused = "録画に合わせてスクロールを一時停止中"
+placeholder = "台本を貼り付けるか入力してください…"
+words_per_minute = "{wpm}語/分"
+
+[import]
+error_title = "読み込みエラー"
+image_failed = "画像を読み込めませんでした：{error}"
+unsupported = "サポートされていないメディアファイルです。"
+video_failed = "動画を読み込めませんでした：{error}"
+
+[import.filter]
+image = "画像ファイル"
+media = "メディアファイル"
+video = "動画ファイル"
+
+[import.progress]
+analyzing = "動画ファイルを分析中..."
+complete = "読み込みが完了しました！"
+converting = "動画を変換中... {percent}%"
+image = "画像を読み込み中..."
+metadata = "プロジェクトのメタデータを作成中..."
+starting = "変換を開始しています..."
+
+[overlay]
+display_fallback = "ディスプレイ{id}"
+countdown_title = "録画のカウントダウン"
+countdown_body = "「録画を開始」を押してから、数秒待って録画を始めます。"
+
+[overlay.area]
+split_ratio = "5:4 · 分割向け"
+draw = "範囲を描く"
+free_ratio = "自由"
+hint = "クリックしてドラッグし、範囲を選択"
+minimum_size = "最小サイズは{width} x {height}です"
+too_small = "{width} x {height}は小さすぎます"
+more_ratios_title = "その他のアスペクト比"
+more_ratios_body = "範囲を4:3、9:16、21:9などの比率に固定します。"
+reset_title = "選択範囲をリセット"
+reset_body = "範囲を消去して、新しく描き直せるようにします。"
+fill_title = "ディスプレイ全体に広げる"
+fill_body = "比率を保ったまま、範囲をディスプレイ全体に広げます。"
+fit_window_hint = "またはウィンドウをクリックして、範囲をそのウィンドウに合わせます"
+drag_to_move = "ドラッグして移動"
+locked = "ロック中"
+lock_title = "範囲をロック"
+lock_body = "この範囲を次回のために保持し、誤ってドラッグしても変わらないようにします。"
+lock_needs_area = "先に範囲を描いてから、ロックしてください。"
+unlock_title = "範囲のロックを解除"
+unlock_body = "範囲を再び移動、サイズ変更、描き直しできるようにします。"
+locked_title = "範囲はロックされています"
+locked_body = "クリックしてロックを解除すると、移動、サイズ変更、描き直しができます。"
+
+[overlay.camera_only]
+description = "カメラとマイクだけで録画します"
+select_camera = "カメラを選択してください"
+
+[overlay.device]
+camera_allow = "カメラへのアクセスを許可…"
+camera_turn_on = "設定でカメラへのアクセスをオンにする…"
+microphone_allow = "マイクへのアクセスを許可…"
+microphone_turn_on = "設定でマイクへのアクセスをオンにする…"
+
+[overlay.start]
+start_recording = "録画を開始"
+
+[overlay.window]
+size_title = "ウィンドウサイズを変更"
+size_body = "録画の前に、ウィンドウを特定の比率や正確なサイズに変更します。"
+size_needs_accessibility_title = "サイズ変更にはアクセシビリティが必要です"
+size_needs_accessibility_body = "ほかのアプリのウィンドウサイズを変更するには、システム設定でChangluのアクセシビリティをオンにしてください。"
+size_unavailable_title = "サイズ変更は使用できません"
+size_unavailable_body = "Waylandでは、アプリがほかのアプリのウィンドウサイズを変更できません。"
+focus_title = "フォーカスモード"
+focus_on = "このウィンドウだけを録画します"
+focus_off = "画面の範囲を録画します"
+focus_enable = "フォーカスモードをオンにする"
+focus_disable = "フォーカスモードをオフにする"
+focus_body = "このウィンドウ内の内容だけを録画します。ほかのウィンドウ（手前にあるものも含む）や画面のほかの部分は動画に映りません。"
+focus_body_instant_camera = "カメラ使用時のInstantは、カメラ映像を含めるために画面の範囲を録画します。重なった別のウィンドウやフローティングパネルも含まれます。"
+center_title = "画面の中央に配置"
+center_description = "選んだときにウィンドウを画面の中央に移動します"
+
+region_body = "画面のこの固定範囲を録画します。重なった別のウィンドウやフローティングパネルも含まれます。"
+
+[permission.guide]
+accessibility_body = "上の「アクセシビリティ」のリストにドロップし、スイッチがオンになっていることを確認してください。"
+screen_body = "上の「画面収録とシステムオーディオ録音」のリストにドロップし、スイッチがオンになっていることを確認してください。"
+title = "Changluをリストにドラッグ"
+
+[permission.name]
+accessibility = "アクセシビリティ"
+camera = "カメラ"
+microphone = "マイク"
+screen_recording = "画面収録"
+
+[permission.onboarding]
+open_settings_again = "システム設定をもう一度開く"
+skip = "今はスキップ"
+switch_on_title = "システム設定でChangluをオンにする"
+
+[permission.onboarding.accessibility]
+allow = "アクセシビリティを許可"
+body = "アクセシビリティを許可すると、ChangluがこのMac上だけでクリックとカーソルを把握し、自動ズームがどこを映すべきかわかるようになります。"
+done_body = "自動ズームがクリックを追えるようになりました。"
+done_title = "アクセシビリティはオンです"
+title = "Changluがカーソルを追えるようにする"
+
+[permission.onboarding.all_set]
+body = "Changluに必要なものはすべてそろいました。次は、できることをざっと見てみましょう。"
+regained = "ありがとうございます。Changluで再び録画できます。"
+title = "準備完了です"
+
+[permission.onboarding.camera]
+allow = "カメラを許可"
+body = "録画の隅に自分を映せます。必要なければスキップしてください。"
+done_body = "どの録画にもカメラを追加できます。"
+done_title = "カメラはオンです"
+title = "Changluがあなたを映せるようにする"
+
+[permission.onboarding.checklist]
+lede = "最初にmacOSがいくつかの許可を求めます。1分ほどで終わります。"
+regained_lede = "システム設定でオフにされた項目があります。録画を続けるにはオンに戻してください。"
+regained_title = "Changluの権限をもう一度オンにしてください"
+title = "Changluの準備をしましょう"
+
+[permission.onboarding.hint]
+drag_into_list = "システム設定の下にあるパネルからChangluをリストにドラッグしてください。すでにリストにある場合は、オンにするだけです。"
+find_in_list = "リストでChangluを見つけてオンにしてください。macOSから先に確認された場合は、「システム設定を開く」を選んでください。"
+no_prompt = "確認ダイアログが表示されませんか？システム設定でChangluをオンにしてください。"
+open_settings = "システム設定を開き、リストでChangluを見つけてオンにしてください。"
+turned_off = "以前オフにしたため、システム設定でChangluをオンにしてください。今はスキップすることもできます。"
+
+[permission.onboarding.microphone]
+allow = "マイクを許可"
+body = "録画に声を入れられます。スキップして後でオンにすることもできます。"
+done_body = "録画に声を入れられるようになりました。"
+done_title = "マイクはオンです"
+title = "Changluがあなたの声を聞けるようにする"
+
+[permission.onboarding.relaunch]
+body = "Changluを再起動するとmacOSが画面収録をオンにします。この画面から続けられます。"
+button = "再起動"
+hint = "オンにしたのにまだ待機中ですか？Changluを再起動すると反映されます。"
+later = "macOSはChangluの再起動後にこれを反映します。ここでの設定が終わってから再起動できます。"
+title = "再起動すれば準備完了です"
+
+[permission.onboarding.screen]
+allow = "画面収録を許可"
+body = "画面収録を許可すると、Changluがディスプレイ、ウィンドウ、システムオーディオをキャプチャできます。"
+done_body = "Changluで画面をキャプチャできるようになりました。"
+done_title = "画面収録はオンです"
+title = "Changluが画面を見られるようにする"
+
+[permission.onboarding.status]
+allowed = "許可済み"
+off = "システム設定でオフ"
+optional = "任意"
+required = "必須"
+skipped = "今はスキップ"
+
+[permission.onboarding.waiting]
+prompt = "macOSの確認ダイアログで「許可」を選択"
+system_settings = "システム設定を待っています"
+
+[screenshot_editor]
+loading_preview = "プレビューを読み込み中..."
+zoom_in = "拡大"
+zoom_out = "縮小"
+
+[screenshot_editor.annotation]
+default_text = "テキスト"
+done = "完了"
+fill = "塗りつぶし"
+intensity = "強さ"
+mask_style = "スタイル"
+pixelate = "モザイク"
+stroke = "線"
+transparent = "透明"
+
+[screenshot_editor.aspect]
+auto = "自動"
+classic = "クラシック ⋅4:3"
+square = "正方形 ⋅1:1"
+tall = "縦長 ⋅3:4"
+vertical = "縦 ⋅9:16"
+wide = "ワイド ⋅16:9"
+
+[screenshot_editor.background]
+animated_gradient = "スクリーンショットではアニメーショングラデーションは静止画として描画されます。置き換えるには別の背景を選んでください。"
+blur_title = "背景のぼかし"
+choose_image = "クリックして選択するか、画像をドラッグ＆ドロップ"
+color = "カラー"
+gradient = "グラデーション"
+image = "画像"
+image_files = "画像"
+image_title = "背景画像"
+wallpaper = "壁紙"
+
+[screenshot_editor.corner]
+rounded = "角丸"
+squircle = "スクワークル"
+style = "角のスタイル"
+
+[screenshot_editor.crop]
+full = "全体"
+loading_frame = "フレームを読み込み中…"
+position = "位置"
+
+[screenshot_editor.error]
+encode = "スクリーンショットの書き出しをエンコードできませんでした：{error}"
+load_meta = "スクリーンショットのメタデータを読み込めませんでした：{error}"
+load_metadata = "スクリーンショットのメタデータを読み込めませんでした：{error}"
+no_image = "{path}にPNGが見つかりません"
+not_screenshot = "スクリーンショットのバンドルではありません"
+open_image = "画像を開けませんでした：{error}"
+renderer_failed = "GPUレンダラーを起動できませんでした：{error}"
+renderer_not_running = "スクリーンショットのレンダラーが動作していません"
+renderer_stopped = "書き出しが終わる前にレンダラーが停止しました"
+save_project = "プロジェクトの保存中にエラーが発生しました：{error}"
+serialize = "スクリーンショットの設定をシリアライズできませんでした：{error}"
+sign_in_to_share = "ブラウザでChangluにサインインしてから、もう一度共有してください"
+too_large = "画像サイズが上限を超えています：{width}x{height}"
+upgrade_required = "この機能を使うにはプランのアップグレードが必要です"
+upload_task = "アップロード処理に失敗しました：{error}"
+
+[screenshot_editor.header]
+aspect_ratio = "アスペクト比"
+copy = "クリップボードにコピー"
+crop_image = "画像を切り抜く"
+more_actions = "その他の操作"
+
+[screenshot_editor.layers]
+empty = "レイヤーはまだありません"
+empty_hint = "上のツールで注釈を追加できます"
+reorder_hint = "ドラッグで並べ替え • 上 = 最前面"
+title = "レイヤー"
+
+[screenshot_editor.menu]
+delete = "削除"
+open_folder = "フォルダを開く"
+
+[screenshot_editor.share]
+create_link = "共有リンクを作成"
+preparing = "アップロードを準備中"
+rendering = "スクリーンショットを描画中"
+uploading = "スクリーンショットをアップロード中"
+
+[screenshot_editor.style]
+advanced_shadow = "影の詳細設定"
+background = "背景"
+blur = "ぼかし"
+border = "枠線"
+color = "色"
+corner_rounding = "角の丸み"
+opacity = "不透明度"
+padding = "余白"
+rounding = "角の丸み"
+shadow = "影"
+size_label = "サイズ"
+width = "幅"
+
+[screenshot_editor.toast]
+copied = "スクリーンショットをクリップボードにコピーしました！"
+link_copied = "共有リンクをクリップボードにコピーしました"
+saved = "スクリーンショットを保存しました！"
+
+[screenshot_editor.tool]
+arrow = "矢印"
+circle = "円"
+draw = "描画"
+mask = "マスク"
+rectangle = "四角形"
+select = "選択"
+text_label = "テキスト"
+
+[transcription.download]
+complete = "ダウンロード完了"
+failed = "ダウンロードに失敗しました：{error}"
+file_progress = "{file}をダウンロード中：{percent}%"
+preparing = "モデルのダウンロードを準備中"
+progress = "モデルをダウンロード中：{percent}%"
+
+[transcription.error]
+no_speech = "音声が検出されませんでした。録画のマイク音声またはシステム音声に、聞き取れる声が含まれているか確認してください。"
+intel_mac = "ParakeetモデルはIntel搭載のMacでは使えません。代わりにWhisperモデルを使ってください"
+model_load = "字幕モデルを読み込めませんでした。もう一度ダウンロードしてください"
+model_missing = "字幕モデルが見つかりません。先にダウンロードしてください"
+no_audio = "動画ファイルに音声がありません"
+unsupported_language = "「推奨」モデルと「高精度」モデルは英語とその他24のヨーロッパ言語のみ文字起こしできます。この言語の字幕を作るには「小」または「中」モデルをダウンロードしてください"
+
+[upload.status]
+failed = "アップロードに対応が必要です"
+paused = "アップロードを一時停止中"
+prepared = "アップロードの準備完了"
+processing = "アップロードを処理中"
+retrying = "アップロードを再試行します"
+sign_in = "サインインしてアップロードを再試行"
+uploaded = "アップロード済み"
+uploading = "アップロード中"
+
+[editor.audio.library]
+audition_failed = "試聴できません。音声ファイルと出力デバイスを確認して、もう一度お試しください。"
+bundled_title = "内蔵の音楽"
+add_title = "音声を追加"
+change_title = "音声を変更"
+done = "完了"
+import = "ファイルを読み込む"
+placement_playhead = "再生ヘッド"
+placement_start = "先頭"
+metadata_loading = "曲の長さを読み込み中…"
+metadata_failed = "曲の長さを読み込めませんでした。もう一度お試しください。"
+retry_metadata = "曲の長さを再読み込み"
+source_changed = "音楽ファイルが更新されました。もう一度選択してください。"
+source_conflict = "音楽を安全に保存できませんでした。プロジェクトのファイルを確認して再試行してください。"
+timing_changed = "動画のタイミングが変更されました。追加位置をもう一度選択してください。"
+
+[editor.color]
+camera_title = "映像スタイル"
+apply_to_cursor = "カーソルにも適用"
+fine_tune = "色を微調整"
+title = "色補正"
+
+[editor.color.preset.cinematic]
+description = "ティールの影とオレンジのハイライトに軽い粒子"
+name = "シネマティック"
+
+[editor.color.preset.dreamy]
+description = "黒を持ち上げた柔らかく軽やかなパステル"
+name = "ドリーミー"
+
+[editor.color.preset.frost]
+description = "落ち着いた色のクールで澄んだトーン"
+name = "フロスト"
+
+[editor.color.preset.golden]
+description = "暖かいゴールデンアワーの光"
+name = "ゴールデン"
+
+[editor.color.preset.midnight]
+description = "落ち着いた色合いの暗くムーディーなティール"
+name = "ミッドナイト"
+
+[editor.color.preset.noir]
+description = "強い粒子のハイコントラストな白黒"
+name = "ノワール"
+
+[editor.color.preset.none]
+description = "元の色のまま、補正なし"
+name = "なし"
+
+[editor.color.preset.vintage]
+description = "柔らかいコントラストの色あせた暖かいフィルム調"
+name = "ヴィンテージ"
+
+[editor.color.preset.vivid]
+description = "彩度とコントラストを力強く強調"
+name = "ビビッド"
+
+[editor.color.slider]
+contrast = "コントラスト"
+exposure = "露出"
+fade = "フェード"
+grain = "粒子"
+saturation = "彩度"
+split_tone = "スプリットトーン"
+strength = "強さ"
+temperature = "色温度"
+tint = "色合い"
+vignette = "周辺減光"
+
+[editor.crop]
+aspect_ratio = "アスペクト比"
+center = "中央"
+dimensions = "サイズ"
+editing_style = "スタイル{number}のみを編集中"
+editing_style_override = "スタイル{number}のみを編集中 · 保存すると背景の上書きがオンになります"
+free = "自由"
+full = "全体"
+hint = "ドラッグで移動 · 矢印キーで微調整 · {key}を押したままでスナップを無効化"
+loading_frame = "フレームを読み込み中…"
+position = "位置"
+preview = "プレビュー"
+rendering_preview = "プレビューを描画中…"
+snap_to_ratios = "比率にスナップ"
+style_changed = "切り抜き中にこのスタイルが変更されました。キャンセルして切り抜きを開き直してください。"
+title = "切り抜き"
+
+[editor.panel]
+duration = "長さ"
+edge_in = "イン"
+edge_out = "アウト"
+enabled = "有効"
+fade_duration = "フェードの長さ"
+flip_horizontally = "左右反転"
+flip_vertically = "上下反転"
+name = "名前"
+opacity = "不透明度"
+
+[editor.panel.audio]
+change = "変更"
+fade_in = "フェードイン"
+fade_out = "フェードアウト"
+fallback_name = "音声"
+volume = "音量"
+
+[editor.panel.camera3d]
+already_still = "すでに静止ショットです"
+amount = "量"
+angles = "アングル"
+auto_scene = "自動シーン"
+auto_scene_tooltip = "トラック上のすべての3Dショットを作り直します"
+bokeh = "ボケ"
+camera = "カメラ"
+depth_blur = "被写界深度ぼかし"
+distance = "距離"
+drag_to_orbit = "ドラッグで回転"
+ease_in = "イーズイン"
+ease_out = "イーズアウト"
+end_same_as_start = "終了 · 開始と同じ"
+fine_tune = "微調整"
+focus = "フォーカス"
+header = "3Dショット · {look} · {duration}秒"
+hold_opening = "ショット全体で開始時のポーズを保持"
+lens = "レンズ"
+look_title = "ルック"
+motion_style = "動きのスタイル"
+moves = "動き"
+nothing_to_swap = "静止ショットでは入れ替えるものがありません"
+play_shot = "再生"
+play_shot_tooltip = "このショットを再生"
+pose_end = "終了 · {time}"
+pose_start = "開始 · {time}"
+reset_camera = "カメラをリセット"
+roll = "ロール"
+rotate_x = "回転X"
+rotate_y = "回転Y"
+shift_x = "シフトX"
+shift_y = "シフトY"
+shots = { other = "{count}ショット" }
+still_shot = "静止ショット"
+swap = "開始と終了を入れ替える"
+timing_advanced = "タイミングと詳細"
+timing_summary = "{easing} · レンズ{fov}"
+
+[editor.panel.camera3d.blur]
+angle = "角度"
+falloff = "減衰"
+focus_size = "焦点サイズ"
+focus_x = "焦点X"
+focus_y = "焦点Y"
+position = "位置"
+scan = "スキャン"
+strength = "強さ"
+
+[editor.panel.camera3d.easing]
+ease_in = "イーズイン"
+ease_out = "イーズアウト"
+linear = "リニア"
+smooth = "スムーズ"
+
+[editor.panel.camera3d.focus_mode]
+directional = "方向"
+radial = "放射"
+tilt_shift = "ティルトシフト"
+
+[editor.panel.camera3d.look]
+center = "中央"
+close_up = "クローズアップ"
+drift_down = "ゆっくり下降"
+glide_across = "横に滑る"
+low_angle = "ローアングル"
+perspective = "パース"
+pull_back = "引き"
+rising_sweep = "上昇スイープ"
+slide_by = "スライド"
+spotlight = "スポットライト"
+tilt_away = "傾けながら離れる"
+top_down = "真上から"
+unfold = "展開"
+
+[editor.panel.camera3d.sequence]
+product_tour = "製品ツアー"
+punch_in = "パンチイン"
+showcase = "ショーケース"
+
+[editor.panel.camera3d.shot]
+custom = "カスタムの動き"
+still = "静止ショット"
+
+[editor.panel.caption]
+
+[editor.panel.font]
+system_mono = "システムMono"
+system_sans = "システムSans"
+system_serif = "システムSerif"
+
+[editor.panel.font_weight]
+black = "ブラック"
+bold = "太字"
+custom = "カスタム（{weight}）"
+extra_bold = "極太"
+light = "細字"
+medium = "中字"
+regular = "標準"
+semibold = "やや太字"
+
+[editor.panel.image]
+center = "中央へ"
+lock_aspect = "アスペクト比を固定"
+missing = "画像ファイルが見つかりません。置き換えると、タイミングと変形を保ったままこのセグメントを復元できます。"
+replace = "画像を置き換え"
+rotation = "回転"
+rounding = "角丸"
+
+[editor.panel.keyboard]
+
+[editor.panel.keyframes]
+add = "キーフレームを追加"
+clear = "キーフレームを消去"
+hint_empty = "キーフレームを追加して再生ヘッドを動かし、調整すると、その間が自動でアニメーションします。"
+hold = "停止"
+linear = "等速"
+next = "次のキーフレーム"
+previous = "前のキーフレーム"
+remove = "キーフレームを削除"
+select_layer = "画像、テキスト、図形、マスク、音楽クリップのいずれかを選択してキーフレームを追加"
+smooth = "スムーズ"
+title = "キーフレーム"
+transition = "動き"
+
+[editor.panel.mask]
+blur = "ぼかし"
+highlight = "強調"
+outside_darkness = "外側の暗さ"
+pixel_size = "ピクセルサイズ"
+pixelate = "モザイク"
+
+[editor.panel.scene]
+fit_screen = "画面全体を表示"
+camera_first = "カメラを先頭に"
+camera_layout = "カメラのレイアウト"
+camera_position = "カメラの位置"
+camera_zoom = "カメラのズーム"
+screen_position = "画面の位置"
+screen_zoom = "画面のズーム"
+transition = "トランジション"
+
+[editor.panel.scene.description]
+camera_only = "カメラの映像のみを表示"
+default = "画面とカメラの両方を表示"
+floating = "画面とカメラが角丸のカードとして背景の上に並んで浮かびます"
+hide_camera = "画面の録画のみを表示"
+split_screen = "画面とカメラを横に並べて表示（縦向きでは自動で縦に並びます）"
+
+[editor.panel.scene.mode]
+camera_only = "カメラのみ"
+default = "デフォルト"
+floating = "フローティング"
+hide_camera = "カメラを非表示"
+split_screen = "分割画面"
+
+[editor.panel.style]
+camera_only_background = "カメラのみの背景"
+camera_only_help = "カメラのみのシーンを使ってください。余白を付けるとカメラの周りに背景が見えます。"
+camera_only_padding = "カメラのみの余白"
+crop_height = "高さ"
+crop_left = "左"
+crop_title = "画面の切り抜き（元のピクセル）"
+crop_top = "上"
+crop_width = "幅"
+edit_background = "背景とフレームを編集"
+edit_camera = "カメラを編集"
+edit_cursor = "カーソルを編集"
+help = "グループをオンにすると、この区間だけの設定を使えます。"
+reset_crop = "切り抜きをリセット"
+edit = "編集"
+
+[editor.panel.style_presets]
+apply = "適用"
+create = "保存"
+create_title = "スタイルプリセットを保存"
+custom = "カスタムスタイル"
+default_badge = "デフォルト"
+delete = "削除"
+delete_confirm = "「{name}」を削除しますか？このスタイルをすでに使っている項目はそのまま残ります。"
+delete_title = "スタイルプリセットを削除"
+empty = "保存済みのプリセットはまだありません"
+empty_help = "スタイルを保存すると、どのプロジェクトでも再利用できます。"
+font_missing = "{font}はこのコンピュータにインストールされていないため、代わりに{fallback}を使用します。"
+move_down = "下へ移動"
+move_up = "上へ移動"
+remove_default = "デフォルトを解除"
+rename = "名前を変更"
+rename_title = "スタイルプリセット名を変更"
+save = "スタイルをプリセットとして保存"
+save_failed = "プリセットを保存できませんでした。Changluが設定ファイルに書き込めません。"
+set_default = "デフォルトに設定"
+tooltip = "スタイルプリセット"
+update = "現在のスタイルで更新"
+
+[editor.panel.style_presets.captions]
+default_name = "マイ字幕スタイル"
+use_for_new = "新しい字幕に使用"
+used_for_new = "新しい字幕はこのスタイルを使用"
+
+[editor.panel.style_presets.mask]
+applied_all = "すべてのマスクに適用しました（{number}）"
+apply_all = "すべてのマスクに適用（{number}）"
+default_name = "マイマスクスタイル"
+use_for_new = "新しいマスクに使用"
+used_for_new = "新しいマスクはこのスタイルを使用"
+
+[editor.panel.style_presets.shape]
+applied_all = "すべての図形に適用しました（{number}）"
+apply_all = "すべての図形に適用（{number}）"
+default_name = "マイ図形スタイル"
+use_for_new = "新しい図形に使用"
+used_for_new = "新しい図形はこのスタイルを使用"
+
+[editor.panel.style_presets.style]
+applied_all = "すべてのスタイルセグメントに適用しました（{number}）"
+apply_all = "すべてのスタイルセグメントに適用（{number}）"
+default_name = "マイスタイル"
+use_for_new = "新しいスタイルセグメントに使用"
+used_for_new = "新しいスタイルセグメントはこのスタイルを使用"
+
+[editor.panel.style_presets.text_segment]
+applied_all = "すべてのテキストセグメントに適用しました（{number}）"
+apply_all = "すべてのテキストセグメントに適用（{number}）"
+default_name = "マイテキストスタイル"
+use_for_new = "新しいテキストに使用"
+used_for_new = "新しいテキストはこのスタイルを使用"
+
+[editor.panel.text_animation]
+bounce = "バウンス"
+fade = "フェード"
+letters = "文字ごと"
+none = "なし"
+pop = "ポップ"
+slide_down = "下へスライド"
+slide_left = "左へスライド"
+slide_right = "右へスライド"
+slide_up = "上へスライド"
+tracking = "字間"
+typewriter = "タイプライター"
+wipe = "ワイプ"
+words = "単語ごと"
+zoom = "ズーム"
+
+[editor.panel.text_background]
+box_shape = "ボックス"
+highlight = "ハイライト"
+none = "なし"
+pill = "ピル"
+
+[editor.panel.text_layout]
+fullscreen = "全画面"
+overlay = "オーバーレイ"
+
+[editor.panel.text_preset.group]
+all = "すべて"
+callouts = "コールアウト"
+code = "コード"
+lower_thirds = "テロップ"
+statements = "ステートメント"
+titles = "タイトル"
+
+[editor.panel.text_preset.name]
+caption = "キャプション"
+cinematic = "シネマティック"
+code = "コード"
+gradient = "グラデーション"
+headline = "見出し"
+highlight = "ハイライト"
+kicker = "キッカー"
+label = "ラベル"
+lower_third = "テロップ"
+name_tag = "名札"
+neon = "ネオン"
+quote = "引用"
+stat = "大きな数字"
+sticker = "ステッカー"
+title = "タイトル"
+typewriter = "タイプライター"
+
+[editor.panel.text_preset.sample]
+caption = "Changluで録画"
+cinematic = "第一章"
+gradient = "美しいテキスト"
+headline = "もっと速くリリース"
+highlight = "大事なところ"
+kicker = "新機能"
+label = "プロのヒント"
+name_tag = "Richie · 創業者"
+neon = "グローアップ"
+quote = "「軽やかに感じさせて」"
+sticker = "ドーン！"
+title = "Changluのご紹介"
+typewriter = "タイプ中…"
+
+[editor.panel.text_segment]
+default_content = "テキストを入力"
+basic = "基本"
+alignment = "配置"
+more_typography = "その他の文字設定"
+italic = "斜体"
+uppercase = "すべて大文字"
+animation = "アニメーション"
+background = "背景"
+color = "色"
+font = "フォント"
+font_size = "サイズ"
+fullscreen_help = "テキストの表示中は動画を一時停止し、その後止めた位置から再開します。"
+glow = "グロー"
+gradient = "グラデーション"
+layout = "レイアウト"
+letter_spacing = "字間"
+line_height = "行の高さ"
+look = "見た目"
+outline = "アウトライン"
+screen_transition = "画面の切り替え"
+shadow = "影"
+style = "スタイル"
+
+[editor.panel.timing]
+end = "終了"
+start = "開始"
+title = "タイミング"
+to = "〜"
+
+[editor.panel.zoom]
+amount = "ズーム量"
+auto = "自動"
+auto_help = "自動ズームは画面上のカーソルを追いかけます。"
+auto_locked = "自動モードにはカーソルのキャプチャが必要です。「設定 → 一般」で「カーソルの個別キャプチャ（Studio）」をオンにしてください。"
+how_it_works = "仕組み"
+manual = "手動"
+manual_help = "手動ズームは下で選んだ位置に固定されます。"
+mixed = "混在"
+mode = "ズームモード"
+positions_mixed = "セグメントごとにズーム位置が異なります。ドラッグするとすべて同じ位置に移動します。"
+title = "ズーム{number}"
+
+[editor.sidebar]
+desktop_import_failed = "デスクトップの壁紙を読み込めませんでした"
+importing_image = "画像を読み込み中…"
+
+[editor.sidebar.animated_gradient]
+add_colour = "色を追加"
+colours = "色"
+delete = "削除"
+delete_failed = "このグラデーションを削除できませんでした。もう一度お試しください。"
+fine_tune = "微調整"
+limit_reached = { other = "保存できるグラデーションは{count}個までです。追加するには1つ削除してください。" }
+motion = "動き"
+name_placeholder = "このグラデーションの名前"
+name_required = "このグラデーションの名前を入力してください。"
+presets = "プリセット"
+randomize = "ランダム"
+remember_failed = "アニメーショングラデーションの設定を保存できませんでした。"
+remove_colour = "色を削除"
+reset_tooltip = "微調整をリセット"
+save_failed = "このグラデーションを保存できませんでした。もう一度お試しください。"
+save_tooltip = "現在のグラデーションを保存"
+saved = "保存済み"
+still = "静止"
+
+[editor.sidebar.animated_gradient.control]
+contrast = "コントラスト"
+curvature = "曲率"
+detail = "ディテール"
+direction = "方向"
+exposure = "露出"
+flow_scale = "流れの大きさ"
+flow_strength = "流れの強さ"
+grain_amount = "粒子の量"
+grain_size = "粒子の大きさ"
+highlights = "ハイライト"
+motion_speed = "動きの速さ"
+relief = "起伏"
+ripple_size = "波紋の大きさ"
+shading = "陰影"
+vibrance = "自然な彩度"
+
+[editor.sidebar.animated_gradient.group]
+animation = "アニメーション"
+colour = "色"
+flow = "流れ"
+lighting = "ライティング"
+texture = "テクスチャ"
+
+[editor.sidebar.background]
+title = "背景"
+
+[editor.sidebar.border]
+color = "枠線の色"
+opacity = "枠線の不透明度"
+title = "枠線"
+width = "枠線の太さ"
+
+[editor.sidebar.corner]
+rounded = "角丸"
+squircle = "スクワークル"
+title = "角のスタイル"
+
+[editor.sidebar.cursor]
+circle = "円"
+click_ripple = "クリックの波紋"
+color = "色"
+default = "デフォルト"
+description_circle = "すべてのカーソルを円に置き換えます。"
+description_default = "録画時のカーソルの形と見た目をそのまま使います。"
+description_macos = "従来のmacOSの見た目です。カスタムカーソルは録画時の形のままです。"
+description_tahoe = "macOS Tahoeの見た目です。カスタムカーソルは録画時の形のままです。"
+description_windows = "Windowsの見た目です。カスタムカーソルは録画時の形のままです。"
+duration = "長さ"
+recorded_tooltip = "このカーソルで録画されました"
+ripple_size = "サイズ"
+strength = "強さ"
+
+[editor.sidebar.desktop]
+import = "デスクトップの背景を読み込む"
+importing = "読み込み中..."
+prompt = "デスクトップの壁紙を使う"
+reimport = "再読み込み"
+
+[editor.sidebar.gradient]
+angle = "角度"
+from = "開始"
+grain_scale = "粒子の大きさ"
+noise = "ノイズ"
+to = "終了"
+
+[editor.sidebar.image]
+prompt = "クリックして選択するか、画像をドラッグ＆ドロップ"
+
+[editor.sidebar.layout]
+background_blur = "背景のぼかし"
+custom_position = "カスタムの画面位置（キャンバスでドラッグ）"
+motion_blur = "モーションブラー"
+padding = "余白"
+rounded_corners = "角丸"
+
+[editor.sidebar.notch]
+description = "録画の上にMacBookのノッチを描きます。ノッチのあるMacで録画した場合はその寸法を使います。それ以外の場合は下のサイズから始めて、合うように調整してください。"
+height = "ノッチの高さ"
+position = "ノッチの位置"
+title = "MacBookのノッチ"
+width = "ノッチの幅"
+
+[editor.sidebar.shadow]
+advanced = "影の詳細設定"
+blur = "ぼかし"
+opacity = "不透明度"
+shadow_size = "サイズ"
+title = "影"
+
+[editor.sidebar.source]
+animated = "アニメ"
+color = "色"
+desktop = "デスクトップ"
+gradient = "グラデ"
+image = "画像"
+none = "なし"
+wallpaper = "壁紙"
+
+[editor.sidebar.style_group]
+back = "スタイルに戻る"
+background = "背景とフレーム"
+camera = "カメラ"
+cursor = "カーソル"
+editing_note = "このセグメントのみを編集しています。全体設定は変わりません。"
+title = "スタイル{number} · {group}"
+
+[editor.sidebar.tab]
+frame_background = "背景"
+no_camera = "この録画にカメラ映像はありません。"
+audio = "音声"
+background = "画面"
+camera = "カメラ"
+captions = "字幕"
+cursor = "カーソル"
+
+[editor.sidebar.wallpaper_theme]
+blue = "ブルー"
+cities = "都市"
+dark = "ダーク"
+orange = "オレンジ"
+purple = "パープル"
+
+[editor.canvas]
+edit_text = "キャンバスで編集"
+camera = "カメラ"
+camera_follows_zoom = "カメラのサイズはズームに合わせて変わります。ドラッグで移動できます"
+captions = "字幕"
+caption_hint = "クリックで編集、ドラッグで移動"
+caption_translation = "訳文"
+edit_zoom = "ズームを編集"
+image = "画像"
+mask = "マスク"
+screen = "画面"
+screen_locked = "ズームが有効な間は画面が固定されます"
+shape = "図形"
+text_item = "テキスト"
+
+[editor.clips]
+append_error = "クリップを追加できませんでした：{message}"
+append_error_title = "録画エラー"
+back = "エディタに戻る"
+cancel_import = "読み込みをキャンセル"
+cap_filter = "Changlu録画"
+clip = "クリップ{number}"
+empty_description = "クリップを録画するか読み込むと、ここに表示されます。"
+empty_title = "クリップはまだありません"
+import = "読み込む"
+import_error = "クリップを読み込めませんでした：{message}"
+import_error_title = "読み込みエラー"
+import_existing = "既存の録画"
+import_mp4 = "MP4動画…"
+importing_progress = "読み込み中 {percent}%"
+mp4_filter = "MP4動画"
+prepare_controls_failed = "録画コントロールを準備できませんでした：{error}"
+record_new = "新しいクリップを録画"
+save_before_recording_failed = "録画前に現在のプロジェクトを保存できませんでした：{error}"
+split = "分割{number}"
+title = "クリップ"
+title_cards = "オープニングとエンディング"
+
+[editor.clips.error]
+cancelled = "読み込みをキャンセルしました"
+cannot_decode = "動画{path}をデコードできません：{error}"
+in_use = "この録画の使用中は読み込めません：{error}"
+instant_source = "Instant録画はまだプロジェクトに読み込めません"
+instant_target = "Instantモードの録画は編集できません"
+into_itself = "録画をそれ自体に読み込むことはできません"
+missing_video = "動画ファイルがありません：{path}"
+no_duration = "読み込んだ動画に有効な長さがありません"
+not_a_project = "Changluのプロジェクトフォルダを選択してください"
+source_empty = "読み込み元のChangluプロジェクトに録画セグメントがありません"
+source_failed = "読み込み元のChangluプロジェクトでエラーが発生しました：{error}"
+source_recording = "読み込み元のChangluプロジェクトはまだ録画中です"
+source_unimportable = "読み込み元のChangluプロジェクトに読み込める録画セグメントがありません"
+unfinished_target = "クリップを読み込む前に、この録画を完了するか復元してください"
+unsupported_video = "対応していない動画ファイルです：{path}"
+
+[editor.export]
+review_settings = "設定を確認して再試行"
+save_dialog_failed = "保存先を選択できませんでした：{error}。もう一度試すか、クリップボードに書き出してください。"
+back = "エディタに戻る"
+existing_link_description = "再アップロードすると、このリンクの動画が最新の編集内容に置き換わります。リンクを知っている全員に更新版が表示されます。"
+existing_link_title = "既存のリンクを更新"
+failed = "書き出しに失敗しました"
+fps = "{fps} FPS"
+frames = { other = "{rendered} / {count}フレーム" }
+generating_preview = "プレビューを生成中…"
+link_unavailable_cursor = "カーソルのみの書き出しは、ファイルかクリップボードにのみ保存できます。"
+link_unavailable_transparent = "透過の書き出しは、ファイルかクリップボードにのみ保存できます。"
+organization = "組織"
+preview = "プレビュー"
+preview_info = "動画からレンダリングしたフレームです。設定を調整すると、最終的な書き出しの品質を確認できます。"
+preview_unavailable = "プレビューを表示できません"
+reupload = "再アップロード"
+reupload_tooltip = "最新の編集内容を同じリンクにアップロード"
+reupload_transparent = "共有リンクには透過のない背景が必要です"
+sign_in_required = "録画を共有するにはサインインが必要です"
+task_failed = "書き出し処理に失敗しました"
+title = "書き出し"
+upgrade_message = "この機能を使うにはプランのアップグレードが必要です"
+upgrade_title = "アップグレードが必要です"
+upload_failed = "録画をアップロードできませんでした"
+
+[editor.export.advanced]
+bits_per_pixel = "ピクセルあたりのビット数"
+cursor_only = "カーソルのみを書き出す"
+cursor_only_description = "カーソルの動きとクリックはそのままに、透過背景で書き出します"
+custom_bitrate = "カスタムビットレートを使用中"
+force_ffmpeg = "FFmpegデコーダを強制"
+force_ffmpeg_description = "ハードウェアデコーダを使わない（自動フォールバック有効）"
+title = "詳細設定"
+transparent_mov = "透過MOVとして書き出します。ファイルサイズは大きくなりますが、合成や編集に最適です。"
+
+[editor.export.cta]
+cancel_sign_in = "サインインをキャンセル"
+clipboard = "クリップボードに書き出す"
+create_link = "共有リンクを作成"
+file = "ファイルに書き出す"
+reupload = "同じリンクに再アップロード"
+sign_in = "サインインして共有"
+
+[editor.export.destination]
+clipboard = "クリップボード"
+file = "ファイル"
+link = "共有リンク"
+
+[editor.export.done]
+show_in_folder = "フォルダに表示"
+copy_link = "リンクをコピー"
+link_copied = "リンクをコピーしました"
+open_file = "ファイルを開く"
+open_link = "リンクを開く"
+retry_copy = "コピーを再試行"
+reuploaded = "最新の編集内容が同じリンクで利用できます"
+uploaded = "録画のアップロードが完了しました"
+
+[editor.export.estimate]
+gigabytes = "約{value} GB"
+gigabytes_range = "約{lower}～{upper} GB"
+hours = "約{value}時間"
+hours_range = "約{lower}～{upper}時間"
+megabytes = "約{value} MB"
+megabytes_range = "約{lower}～{upper} MB"
+minutes = "約{value}分"
+minutes_range = "約{lower}～{upper}分"
+seconds = "約{value}秒"
+seconds_range = "約{lower}～{upper}秒"
+under_megabyte = "1 MB未満"
+under_second = "1秒未満"
+
+[editor.export.optimize]
+description = "ソフトウェアで再エンコードし、ファイルを大幅に小さくします（低速）"
+title = "ファイルサイズを最適化"
+
+[editor.export.phase]
+clipboard_failed = "書き出しは完了しましたが、クリップボードへのコピーに失敗しました"
+complete = "書き出しが完了しました"
+copied = "クリップボードにコピーしました"
+copying_to_clipboard = "クリップボードにコピー中"
+rendering_cursor = "カーソルトラックをレンダリング中"
+rendering_gif = "GIFをレンダリング中"
+rendering_video = "動画をレンダリング中"
+reupload_complete = "再アップロードが完了しました"
+reuploading = "リンクに再アップロード中"
+saving_to_file = "ファイルに保存中"
+starting = "書き出しを準備中"
+upload_complete = "アップロードが完了しました"
+uploading = "共有リンクを作成中"
+
+[editor.export.quality]
+larger = "大きいファイル"
+maximum = "最高"
+potato = "最低"
+smaller = "小さいファイル"
+social = "SNS"
+web = "Web"
+
+[editor.export.resources]
+proceed = "このまま続行"
+title = "書き出しのリソースを確認"
+
+[editor.export.section]
+destination = "書き出し先"
+format = "形式"
+frame_rate = "フレームレート"
+quality = "品質"
+resolution = "解像度"
+
+[editor.export.stats]
+calculating = "計算中…"
+duration = "長さ"
+estimated_size = "推定サイズ"
+export_time = "書き出し時間"
+output = "出力"
+output_value = "{width}×{height} · {fps} fps"
+refining_size = "サイズを精査中…"
+refining_time = "時間を精査中…"
+unavailable = "利用不可"
+
+[editor.export.turbo]
+title = "ターボ書き出し"
+description = "すべてのCPUコアとGPUを使って、はるかに高速に書き出します"
+warning = "書き出しが終わるまで、CPUとGPUをすべて使い、メモリも数倍多く消費します。ほかのアプリの動作が遅くなったり、コンピュータが熱くなってファンの音が大きくなったりすることがあります。"
+
+[editor.modal]
+cancel_export = "書き出しをキャンセル"
+cancel_export_message = "書き出しをキャンセルしてもよろしいですか？"
+cancel_export_title = "書き出しをキャンセルしますか？"
+keep_exporting = "書き出しを続ける"
+recording_retained = "録画を保持しました"
+
+[editor.tabs.audio]
+isolation_balanced = "バランス"
+isolation_balanced_description = "自然な声の質感を保ちながら、よりはっきり分離します。"
+isolation_light = "弱"
+isolation_light_description = "元の声や部屋の響きをより多く残します。"
+isolation_strong = "強"
+isolation_strong_description = "騒がしい場所向けに強く分離します。声の質感が変わることがあります。"
+mic_volume = "マイクの音量"
+mute = "音声を再生"
+stereo_mode = "マイクのステレオモード"
+studio_sound_description = "背景ノイズを抑え、声の音量を整えます。"
+studio_sound_save_failed = "Studio Soundのデフォルトを保存できませんでした"
+system_volume = "システム音声の音量"
+use_for_new = "新しい録画で使用"
+
+[editor.tabs.audio.stereo]
+mono_left = "モノラル（左）"
+mono_right = "モノラル（右）"
+stereo = "ステレオ"
+
+[editor.tabs.camera]
+advanced_shadow = "影の詳細設定"
+background = "背景"
+corner_style = "角のスタイル"
+custom_position = "カスタム位置（キャンバス上でドラッグ）"
+keep_size_during_zoom = "ズーム中も元のサイズを保つ"
+mirror = "カメラを反転"
+position = "位置"
+reset = "リセット"
+rounded_corners = "角の丸み"
+shadow = "影"
+shadow_blur = "ぼかし"
+shadow_opacity = "不透明度"
+shape_label = "カメラの縦横比"
+skin_smoothing = "美肌"
+size_during_zoom = "ズーム中のサイズ"
+size_label = "サイズ"
+
+[editor.tabs.camera.blur]
+heavy = "強いぼかし"
+light = "弱いぼかし"
+off = "オフ"
+remove = "背景を削除"
+
+[editor.tabs.camera.shape]
+circle = "円形"
+source = "元の比率"
+square = "正方形 1:1"
+
+[editor.tabs.camera.framing]
+wide = "横長 16:9"
+standard = "標準 4:3"
+portrait = "縦長 3:4"
+vertical = "縦長 9:16"
+more = "その他の比率…"
+back = "‹ よく使う比率"
+custom = "カスタム比率"
+adjust = "構図を調整"
+horizontal = "左右の構図"
+vertical_position = "上下の構図"
+crop_hint = "キャンバスでプレビュー。切り抜かれた方向のみ構図が変わります。"
+width = "幅"
+height = "高さ"
+invalid = "1〜100 の整数を入力してください。比率は 1:4〜4:1 です。"
+done = "完了"
+apply = "適用"
+
+[editor.tabs.captions]
+outline_color = "縁取りの色"
+shadow_color = "影の色"
+edit_style = "字幕スタイルを編集"
+style_live_note = "変更はこの動画にすぐ反映されます。再利用するにはプリセットとして保存してください。"
+translation_gap = "二言語の間隔"
+bottom_margin = "下部の余白"
+adjust_bottom_margin = "調整…"
+spacing_scale_note = "間隔は1080pのピクセル単位で、動画のサイズに合わせて変わります。"
+source_style = "原文"
+translation_style = "翻訳"
+active_word_highlight = "話している単語をハイライト"
+animation_section = "アニメーション"
+animation_style = "アニメーションのスタイル"
+background_color = "背景色"
+background_opacity = "背景の不透明度"
+background_settings = "背景の設定"
+delete = "削除"
+deleting = "削除中..."
+download = "{model}モデルをダウンロード"
+download_note = "システムへのダウンロードは1回だけです。字幕はすべてローカルに保存されます。"
+downloading = "{model}をダウンロード中... {percent}%"
+fade_duration = "フェード時間"
+font_family = "フォント"
+font_settings = "フォントの設定"
+font_weight = "フォントの太さ"
+generate = "字幕を生成"
+generate_failed = "字幕を生成できませんでした：{reason}"
+generating = "生成中..."
+highlight_color = "ハイライトの色"
+highlight_note = "これはChangluの字幕機能の最初のバージョンです。話している単語のハイライトは、状況によって不正確になる場合があります。修正に取り組んでおり、今後のバージョンで公開する予定です。"
+highlight_style = "ハイライトのスタイル"
+horizontal_position = "水平位置"
+keep_open = "モデルのダウンロード中はChangluを開いたままにしてください。エディタを再読み込みしても自動的に再接続されます。"
+language_label = "言語"
+model_downloaded = "{model}モデルをダウンロード済み"
+model_label = "モデル"
+position = "字幕の位置"
+refining_word_timings = "単語のタイミングを調整中…"
+reset_position = "位置をリセット"
+size_label = "サイズ"
+style = "スタイル"
+text_color = "テキストの色"
+uppercase = "大文字"
+vertical_position = "垂直位置"
+outline_width = "縁取りの太さ"
+shadow_opacity = "影の濃さ"
+shadow_size = "影の広がり"
+more_styles = "その他のスタイル"
+preview_original = "清晰表达每一步"
+preview_translation = "Make every step clear"
+outline = "縁取り"
+shadow = "影"
+show_background = "背景"
+find_replace = "検索と置換"
+manage_models = "モデルを管理…"
+cloud_ready = "APIキーはキーチェーンに保存されています"
+cloud_settings = "設定"
+cloud_setup = "クラウド認識を設定"
+
+[editor.tabs.captions.animation]
+bounce = "バウンス"
+none = "なし"
+pop = "ポップ"
+
+[editor.tabs.captions.highlight]
+color = "色"
+pill = "ピル"
+
+[editor.tabs.captions.language]
+ar = "アラビア語"
+auto = "自動検出"
+bn = "ベンガル語"
+de = "ドイツ語"
+en = "英語"
+es = "スペイン語"
+fa = "ペルシア語"
+fr = "フランス語"
+gu = "グジャラート語"
+he = "ヘブライ語"
+hi = "ヒンディー語"
+it = "イタリア語"
+ja = "日本語"
+ko = "韓国語"
+mr = "マラーティー語"
+nl = "オランダ語"
+pa = "パンジャブ語"
+pl = "ポーランド語"
+pt = "ポルトガル語"
+ru = "ロシア語"
+sk = "スロバキア語"
+ta = "タミル語"
+te = "テルグ語"
+tr = "トルコ語"
+ur = "ウルドゥー語"
+zh = "中国語"
+
+[editor.tabs.captions.model]
+medium = "中"
+medium_description = "低速だがより正確"
+small = "小"
+small_description = "ダウンロードサイズが最小"
+qwen = "Qwen3-ASR 0.6B"
+qwen_description = "中国語ナレーション向け · ローカルで実行"
+
+[editor.tabs.captions.preset]
+screen_recording = "画面収録"
+screen_recording_description = "Noto Sans SC と Inter に細い縁取り"
+tech_tutorial = "技術チュートリアル"
+tech_tutorial_description = "Sarasa Gothic SC と Montserrat にくっきりした縁取り"
+documentary = "ドキュメンタリー"
+documentary_description = "Noto Serif SC と Source Serif 4 に細い縁取り"
+dark_background = "柔らかな黒背景"
+light_background = "すっきりした白背景"
+classic = "やわらかな黒背景"
+classic_description = "白い文字と半透明の黒背景"
+highlight = "ハイライト"
+highlight_description = "太字の大文字で、話している単語の後ろにピルを表示。"
+karaoke = "カラオケ"
+karaoke_description = "発話に合わせて単語が光ります。"
+minimal = "ミニマル"
+minimal_description = "背景なしの控えめな縁取りテキスト。"
+pop = "ポップ"
+pop_description = "鮮やかなアクセントで飛び出す遊び心のある大文字。"
+white_outline = "白 · 黒縁取り"
+black_outline = "黒 · 白縁取り"
+
+[editor.tabs.corner]
+rounded = "角丸"
+squircle = "スクワークル"
+
+[editor.tabs.cursor]
+friction = "摩擦"
+hide_when_idle = "操作がないときは非表示"
+inactivity_delay = "非表示までの時間"
+mass = "質量"
+movement_style = "カーソルの動きのスタイル"
+show = "カーソルを表示"
+size_label = "サイズ"
+smooth_movement = "なめらかな動き"
+style_label = "カーソルのスタイル"
+svg_cursors = "高品質なSVGカーソル"
+tension = "張力"
+tilt = "傾き"
+
+[editor.tabs.cursor.style]
+fast = "速い"
+fast_description = "きびきびと、ぴったり追従"
+mellow = "穏やか"
+mellow_description = "バランスの取れた自然な動き"
+slow = "遅い"
+slow_description = "長く漂うような動き"
+smooth = "なめらか"
+smooth_description = "柔らかく浮遊するような動き"
+
+[editor.tabs.keyboard]
+animation = "アニメーション"
+background_color = "背景色"
+background_opacity = "背景の不透明度"
+background_settings = "背景の設定"
+behavior = "動作"
+changed_during_generation = "生成中にタイムラインまたはキーボードの設定が変更されました。もう一度お試しください。"
+fade_duration = "フェード時間"
+font_family = "フォント"
+font_settings = "フォントの設定"
+font_weight = "フォントの太さ"
+generating = "キーボードセグメントを生成中..."
+grouping_threshold = "グループ化のしきい値"
+linger_duration = "表示を残す時間"
+load_failed = "録画データを読み込めませんでした：{error}"
+no_presses = "記録されたキー入力が見つかりませんでした。"
+position = "位置"
+regenerate = "キーボードセグメントを再生成"
+show_modifiers = "修飾キーを表示"
+show_special_keys = "特殊キーを表示"
+size_label = "サイズ"
+text_color = "テキストの色"
+timeline_unavailable = "プロジェクトのタイムラインを利用できません。"
+timeline_unreadable = "プロジェクトのタイムラインを読み込めませんでした。"
+uppercase = "大文字"
+
+[editor.tabs.position]
+bottom_center = "下中央"
+bottom_left = "左下"
+bottom_right = "右下"
+manual = "手動"
+top_center = "上中央"
+top_left = "左上"
+top_right = "右上"
+
+[editor.tabs.sync]
+auto_description = "Changluは音声を動画と同期させるため、これらのオフセットを自動で計算しました。まだずれて聞こえる場合は調整してください。"
+auto_synced = "自動同期済み"
+camera = "カメラのオフセット"
+clip = "クリップ{number}"
+description = "音声やカメラが画面録画とずれる場合は、ソースのオフセットを微調整してください。"
+microphone = "マイクのオフセット"
+system_audio = "システム音声のオフセット"
+title = "同期"
+
+[editor.tabs.weight]
+bold = "太字"
+medium = "中"
+normal = "標準"
+
+[editor.tabs.font]
+source_han_serif = "Source Han Serif"
+songgu_hei = "SongGu Hei"
+songgu_rounded = "SongGu Rounded"
+sarasa_gothic = "Sarasa Gothic"
+gensen_rounded_tw = "GenSen Rounded · 繁体字中国語"
+inter = "Inter"
+montserrat = "Montserrat"
+source_serif = "Source Serif 4"
+system_sans_serif = "システムSans-Serif"
+system_serif = "システムSerif"
+system_monospace = "システムMonospace"
+lxgw_wenkai = "LXGW WenKai"
+smiley_sans = "Smiley Sans"
+source_han_sans = "Source Han Sans"
+
+[editor.shape]
+stroke = "線"
+width = "太さ"
+fill = "塗り"
+fill_opacity = "塗りの不透明度"
+corner_radius = "角の丸み"
+arrowhead = "矢じり"
+number = "番号"
+look = "外観"
+shadow = "影"
+animation = "アニメーション"
+draw = "図形を描く"
+toolbar = "図形"
+draw_hint = "プレビュー上をドラッグして描きます。クリックすると配置します。"
+decrease = "減らす"
+increase = "増やす"
+
+[editor.shape.kinds]
+arrow = "矢印"
+line = "線"
+rectangle = "四角形"
+ellipse = "楕円"
+highlight = "ハイライト"
+badge = "ステップ"
+
+[editor.shape.heads]
+filled = "塗り"
+open = "線のみ"
+double = "両端"
+
+[editor.shape.animations]
+none = "なし"
+fade = "フェード"
+scale = "拡大"
+draw = "描画"
+
+[editor.timeline]
+add_shot = "ショットを追加"
+add_shot_with_look = "ショットを追加 · {look} · {seconds}秒"
+paused = "一時停止中"
+title = "タイムライン"
+
+[editor.timeline.empty]
+record_audio = "クリックして録音"
+add_scene = "シーンを追加"
+captions = "字幕なし"
+keyboard = "キーボードイベントなし"
+scene = "画面とカメラのレイアウトを切り替えます"
+
+[editor.timeline.picker]
+audio = "BGMを追加するか、自分の音声を読み込みます。"
+caption = "録画を自動で文字起こしし、画面上の字幕にします。"
+clip = "録画した画面の映像です。"
+image = "録画に画像を追加します。"
+keyboard = "入力中のキー操作を画面に表示します。"
+mask = "画面のプライベートな部分をぼかすか黒く塗りつぶします。"
+scene = "画面とカメラのレイアウトを切り替えます。"
+scene_unavailable = "シーンを使うにはカメラ付きで録画してください。"
+shape = "録画の上に矢印、枠、円、ハイライトを描きます。"
+style = "背景、カメラ、カーソルの設定を時間に合わせて変更します。"
+text_overlay = "キャンバスにカスタムのテキストやタイトルを重ねます。"
+three_d = "シーンを3Dの遠近感で傾けます。"
+zoom = "動きに合わせたなめらかなズームイン。"
+
+[editor.timeline.remove]
+audio = "音声トラックを削除します。"
+captions = "字幕トラックを削除します。"
+clip = "クリップトラックを削除します。"
+image = "画像トラックを削除します。"
+keyboard = "キーボードトラックを削除します。"
+mask = "マスクトラックを削除します。"
+scene = "シーントラックを削除します。"
+shape = "図形トラックを削除します。"
+style = "スタイルトラックを削除します。"
+text_track = "テキストトラックを削除します。"
+three_d = "3Dトラックを削除します。"
+zoom = "ズームトラックを削除します。"
+
+[editor.timeline.scene]
+camera_only = "カメラのみ"
+default = "デフォルト"
+floating = "フローティング"
+hide_camera = "カメラを非表示"
+split_screen = "分割画面"
+
+[editor.timeline.segment]
+audio = "音声"
+automatic_zoom = "自動ズーム"
+caption = "字幕"
+clip = "クリップ"
+cursor_hidden = "カーソル非表示"
+highlight = "強調"
+label = "ラベル"
+manual_zoom = "手動ズーム"
+muted = "ミュート"
+numbered_clip = "クリップ{number}"
+sensitive = "機密"
+
+[editor.timeline.track]
+audio = "音声"
+captions = "字幕"
+clip = "クリップ"
+image = "画像"
+keyboard = "キーボード"
+layer = "レイヤー"
+mask = "マスク"
+scene = "シーン"
+shape = "図形"
+style = "スタイル"
+text_track = "テキスト"
+video = "動画"
+zoom = "ズーム"
+
+[editor.transcript]
+back_to_captions = "字幕に戻る"
+cleanup = "クリーンアップ"
+cleanup_tooltip = "フィラーを削除し、間を短くします"
+delete_matches = "すべて削除"
+delete_matches_tooltip = "一致した箇所をすべて動画からカットします"
+empty_description = "このコンピュータで録画を文字起こしすると、テキストを編集して動画を編集できます。"
+empty_title = "文字起こしはまだありません"
+hint = "単語をクリックするとその位置に移動します。単語を選択して削除キーを押すと、動画からカットされます。"
+next_match = "次の一致"
+no_audio = "この録画には文字起こしできる音声がありません。"
+previous_match = "前の一致"
+restore_blocked = "この部分はタイムラインでカットされています。取り消すか、クリップの端をドラッグして戻してください。"
+restore_hint = { other = "クリックして{count}語を復元" }
+restore_transition = "復元するには、このカットの隣のトランジションを削除してください。"
+search = "検索"
+search_count = "{current}/{total}"
+search_none = "一致なし"
+search_placeholder = "文字起こしを検索"
+seconds = "{value}秒"
+selection = { other = "{count}語を選択中、{seconds}秒" }
+selection_cut = { other = "カット済みの{count}語を選択中。削除キーを押すと復元します。" }
+skipped_hold = { other = "全画面テキストがフレームを保持しているため、{count}件のカットをスキップしました" }
+skipped_last_clip = "最後のクリップはカットできません。"
+skipped_transition = { other = "トランジションに重なるため、{count}件のカットをスキップしました" }
+transcribe = "文字起こし"
+transcribing = "文字起こし中…"
+words = { other = "{count}語" }
+replace = "置換"
+replace_all = "すべて置換"
+replace_placeholder = "置換後のテキスト"
+replaced = "{count}件置換しました"
+
+[editor.transcript.fillers]
+discourse = "つなぎ言葉"
+false_start = "言い直し"
+hesitation = "言いよどみ"
+listen = "聞く"
+none = "このカテゴリにフィラーはありません"
+repetition = "繰り返し"
+title = "フィラー"
+action_cut = "カット"
+action_hide = "字幕を非表示"
+action_keep = "保持"
+apply_suggestions = "提案を適用"
+by_term = "単語ごとに調整"
+needs_review = "確認をおすすめ（{count}）"
+occurrences = { other = "{count}箇所" }
+shorter_by = "{value}秒短縮"
+suggestion_summary = "提案：カット {cut}、非表示 {hide}、保持 {keep}"
+term_suggestion = "提案：カット {cut}、非表示 {hide}、保持 {keep}"
+
+[editor.transcript.pauses]
+apply = "短くする"
+keep = "短縮後"
+longer_than = "次より長い間"
+none = "その長さの間はありません"
+summary = { other = "{count}か所、{seconds}秒短縮" }
+title = "間"
+
+[editor.window]
+audio_filter = "音声"
+audio_segment_changed = "この音声セグメントは変更されました。選択して、もう一度置き換えるファイルを選んでください。"
+crop = "切り抜き"
+crop_tooltip = "動画を切り抜く"
+no_room_for_3d_shot = "別の3Dショットを入れる余地がありません"
+redo = "やり直す"
+save_failed = "{path}を保存できませんでした。エディタを開いたまま、もう一度お試しください：{error}"
+undo = "取り消す"
+
+[editor.window.add_track]
+hide_3d = "3Dトラックを非表示にします。"
+more = "その他"
+
+[editor.window.aspect]
+auto = "自動"
+classic = "クラシック"
+classic_ratio = "クラシック ⋅4:3"
+square = "正方形"
+square_ratio = "正方形 ⋅1:1"
+tall = "縦長"
+tall_ratio = "縦長 ⋅3:4"
+tooltip = "アスペクト比"
+vertical = "縦"
+vertical_ratio = "縦 ⋅9:16"
+wide = "ワイド"
+wide_ratio = "ワイド ⋅16:9"
+
+[editor.window.audio_import]
+move_playhead = "音声を追加するには、タイムライン上の有効な位置を選んでください。"
+unreadable = "この音声ファイルを読み込めません。正常に再生できる音声ファイルを選んでください。"
+copy_failed = "音声ファイルをコピーできませんでした：{error}"
+directory_failed = "音声フォルダを作成できませんでした：{error}"
+no_extension = "音声ファイルに拡張子がありません"
+not_found = "音声ファイルが見つかりません：{path}"
+unsupported = "対応していない音声形式です：.{extension}"
+
+[editor.window.busy]
+clip_import = "この録画を閉じるか削除する前に、クリップの読み込みが終わるまでお待ちください。"
+export = "この録画を閉じるか削除する前に、書き出しまたはそのキャンセルが終わるまでお待ちください。"
+opening = "削除する前に、録画が開き終わるまでお待ちください。"
+save_before_delete_failed = "削除前に録画を保存できませんでした：{error}"
+
+[editor.window.camera3d_lane]
+add_shot = "+ ショットを追加"
+auto_scene = "自動シーン"
+how_many = "ショットはいくつ？"
+prompt = "録画に映画のような3Dショットを追加"
+
+[editor.window.clip_menu]
+more = "詳細設定"
+audio = "音声"
+delete = "クリップを削除"
+delete_only_clip = "唯一のクリップは削除できません"
+hide_cursor = "カーソルを非表示"
+hide_cursor_description = "このクリップの再生中はフェードアウトします"
+keep_pitch = "ピッチを保持"
+match_speed = "速度に合わせる"
+merge_next = "次のクリップと結合"
+merge_previous = "前のクリップと結合"
+mute = "ミュート"
+mute_clip = "クリップをミュート"
+mute_clip_description = "このクリップの音声を消します"
+rename = "クリップ名を変更"
+speed = "速度"
+split = "再生ヘッドで分割"
+split_hint = "再生ヘッドをこのクリップ内に移動してください"
+volume = "音量"
+transition_seconds = "{seconds}秒"
+
+[editor.window.clip_menu.merge_blocker]
+edge = "その側にクリップがありません"
+different_recording = "別の録画です"
+gap = "間の映像がカットされています"
+speed = "先にクリップの速度を揃えてください"
+
+[editor.window.frame]
+add_tooltip = "フレームを追加"
+browser = "ブラウザ"
+browser_description = "アドレスバー付きのブラウザ枠"
+button = "フレーム"
+dark = "ダーク"
+global = "グローバルフレーム · スタイルが背景を継承する箇所すべてに適用されます。"
+heading = "フレーム"
+light = "ライト"
+macbook_description = "録画を囲むノートパソコンのベゼル"
+macos_description = "信号ボタン付きのウィンドウ枠"
+none = "なし"
+none_description = "録画をそのまま表示"
+style_changed = "このスタイルは変更されました。フレームを閉じて開き直してください。"
+style_only = "スタイル{index}のみ · 全体設定は変わりません。"
+style_only_override = "スタイル{index}のみ · 編集すると背景の上書きが有効になります。"
+theme = "テーマ"
+title = "タイトル"
+url = "URL"
+window_title_placeholder = "ウィンドウタイトル"
+windows_description = "ウィンドウボタン付きのタイトルバー"
+
+[editor.window.header]
+delete_recording = "録画を削除"
+export = "書き出し"
+open_bundle = "録画バンドルを開く"
+presets = "プリセット"
+
+[editor.window.overlay]
+title_hint = "タイトルを追加（T）"
+redact = "目隠し"
+redact_hint = "範囲を選んで目隠し（R）"
+redact_draw = "ドラッグして範囲を覆います。Esc でキャンセル。"
+redact_range = "録画部分に再生ヘッドを移動してから範囲を選択してください。"
+pasted_image = "貼り付けた画像"
+paste_failed = "画像を貼り付けられませんでした。ファイルから読み込んでください。"
+
+[editor.window.image]
+changed = "置き換えを選んでいる間にこの画像が変更されました。選択してもう一度お試しください。"
+filter = "画像"
+recording_unavailable = "この画像の録画は利用できなくなりました。プロジェクトを開き直してください。"
+
+[editor.window.open]
+damaged = "この録画の動画トラックを開けませんでした。バンドルが破損しているようです。"
+failed = "この録画を開けませんでした"
+media_failed = "この録画のメディアを読み込めませんでした：{error}"
+meta_failed = "録画のメタデータを読み込めませんでした：{error}"
+no_segments = "録画にセグメントがありません。先に復元が必要な可能性があります。"
+not_found = "動画のパス{path}が見つかりません！"
+not_studio = "Studio以外の録画は編集できません"
+
+[editor.window.presets]
+apply = "適用"
+create = "作成"
+create_new = "新しいプリセットを作成"
+create_title = "プリセットを作成"
+default = "デフォルト"
+default_badge = "デフォルト"
+delete = "削除"
+delete_confirm = "「{name}」を削除してもよろしいですか？"
+delete_title = "プリセットを削除"
+name_placeholder = "プリセット名"
+none_saved = "保存済みのプリセットはありません"
+rename = "名前を変更"
+rename_title = "プリセット名を変更"
+save_settings = "設定をプリセットに保存"
+set_default = "デフォルトに設定"
+
+[editor.window.preview]
+full = "フル"
+half = "1/2"
+quarter = "1/4"
+
+[editor.window.text_menu]
+copy_style = "スタイルをコピー"
+copy_style_first = "先にスタイルをコピーしてください"
+delete_segment = "テキストセグメントを削除"
+delete_segments = "テキストセグメントを削除"
+paste_style = "スタイルをペースト"
+paste_style_all = "選択したすべてにスタイルをペースト"
+segments = { other = "{count}個のテキストセグメント" }
+untitled = "テキスト"
+
+[editor.window.title]
+invalid_length = "改行を含まない1〜100文字の名前を入力してください。"
+not_saved = "タイトルを保存できませんでした"
+not_saved_message = "{error}\n\nタイトルはエディタに残っています。もう一度保存してください。"
+read_failed = "{path}の録画タイトルを読み込めませんでした：{error}"
+save_failed = "{path}の録画タイトルを保存できませんでした：{error}"
+
+[editor.window.track]
+clear_all = "すべて消去"
+delete = "削除"
+
+[editor.window.track_menu]
+hide_row = "この行を非表示"
+mute_row = "この行をミュート"
+show_row = "この行を表示"
+unmute_row = "ミュート解除"
+add_music = "音楽を追加"
+audio_settings = "音量・フェード"
+caption_settings = "字幕の設定"
+mixed = "混在"
+more = "その他のオプション"
+remove_fillers = "間とフィラーを削除"
+
+[editor.window.transition]
+title = "トランジション"
+add = "トランジションを追加"
+duration = "長さ"
+remove = "トランジションを削除"
+cross_fade = "クロスディゾルブ"
+fade_through_black = "黒にフェード"
+fade_through_white = "白にフェード"
+push_left = "左へプッシュ"
+push_right = "右へプッシュ"
+push_up = "上へプッシュ"
+push_down = "下へプッシュ"
+wipe_left = "左へワイプ"
+wipe_right = "右へワイプ"
+wipe_up = "上へワイプ"
+wipe_down = "下へワイプ"
+zoom = "ズーム"
+
+[editor.window.transport]
+done_splitting = "分割を終了"
+play_pause = "動画を再生/一時停止"
+speed = "動画の速度"
+split = "分割"
+split_tooltip = "セグメントをクリックして分割します。Escで終了します。"
+zoom_in = "ズームイン"
+zoom_out = "ズームアウト"
+
+[editor.window.zoom_lane]
+generate = "生成"
+generating = "生成中…"
+no_clicks = "ズームするクリックが見つかりません。レーン上をドラッグして追加してください。"
+prompt = "ズームを自動で追加"
+
+[editor.markers]
+add = "マーカーを追加"
+button = { other = "マーカー{count}件" }
+default_name = "マーカー{number}"
+delete = "マーカーを削除"
+done = "完了"
+edit = "マーカーを編集"
+empty = "マーカーはまだありません。Mキーで再生ヘッドの位置にマーカーを付けるか、録画中に追加してください。"
+hidden = { other = "{count}件のマーカーはカットした部分にあります。" }
+next = "次のマーカー"
+previous = "前のマーカー"
+split = "マーカー位置でクリップを分割"
+stack = { other = "{count}件のマーカーが近接しています。クリックで表示します。" }
+title = "マーカー"
+
+[ui]
+coming_soon = "近日公開"
+
+[ui.selection]
+audio = { other = "{count}個の音声セグメントを選択中" }
+caption = { other = "{count}個の字幕セグメントを選択中" }
+delete = "削除"
+done = "完了"
+image = { other = "{count}個の画像セグメントを選択中" }
+keyboard = { other = "{count}個のキーボードセグメントを選択中" }
+mask = { other = "{count}個のマスクセグメントを選択中" }
+scene = { other = "{count}個のシーンセグメントを選択中" }
+segments = { other = "{count}個のセグメントを選択中" }
+select_all = "すべて選択"
+shape = { other = "{count}個の図形を選択中" }
+style = { other = "{count}個のスタイルセグメントを選択中" }
+text_segments = { other = "{count}個のテキストセグメントを選択中" }
+three_d = { other = "{count}個の3Dセグメントを選択中" }
+zoom = { other = "{count}個を選択中" }
+zoom_all = { other = "{count}個すべてを選択中" }
+zoom_some = { other = "{total}個中{count}個を選択中" }
+
+[dialog.quit]
+canceled = "終了をキャンセルしました：{error}。録画を完了または復元できるよう、Changluは開いたままになります。"
+files_kept = "これまでに録画した内容はすべて録画のフォルダに残ります。"
+keep_open = "Changlu を開いたままにする"
+pending = "録画の停止処理がまだ終わっていないため、終了をキャンセルしました。Changluは開いたままになります。「停止」が使えるようになったら停止してから、もう一度終了してください。"
+quit_anyway = "それでも終了"
+still_open = "Changluはまだ開いています"
+unconfirmed = "録画の停止を確認できなかったため、終了をキャンセルしました。Changluは開いたままになります。「停止」を使ってから、もう一度終了してください。"
+
+[dialog.update]
+disabled = "このバージョンでは更新が無効になっています。"
+exit_timed_out = "Changlu の終了に時間がかかりすぎました。現在のバージョンは引き続き使えます。後でもう一度アップデートしてください。"
+already_getting = "Changluはすでにバージョン{version}を準備しています。"
+available = "Changluのバージョン{version}が利用可能です。バックグラウンドでダウンロードし、インストールの準備ができたらお知らせします。"
+busy = "Changluをアップデートする前に、録画、書き出し、アップロード、読み込み、または文字起こしを完了してください。"
+busy_title = "Changluは処理中です"
+check_failed = "アップデートを確認できませんでした：{error}"
+download = "ダウンロード"
+download_failed = "バージョン{version}をダウンロードできませんでした：{error}"
+failed = "{message}\n\n最新バージョンはいつでもgithub.com/joeseesun/capwise/releasesからダウンロードできます。"
+install_failed = "バージョン{version}をインストールできませんでした：{error}"
+later = "後で"
+no_update = "Changluはすでに最新バージョンです。"
+no_update_title = "アップデートはありません"
+not_now = "今はしない"
+package_not_installed = "パッケージはインストールされませんでした。システムの確認を承認するか、github.com/joeseesun/capwise/releasesからインストールしてください。"
+ready = "Changlu {version}の準備ができました。アップデートを完了するにはChangluを再起動してください。"
+restart_now = "今すぐ再起動"
+title = "Changluをアップデート"
+
+[message.recording]
+task_failed = "録画タスクが失敗しました。"
+startup_failed = "録画を開始できませんでした"
+ended_unexpectedly = "録画が予期せず終了しました。"
+stop_task_failed_plain = "停止タスクが失敗しました。"
+stop_not_acknowledged = "キャプチャの停止が確認されませんでした"
+capture_state_timed_out = "キャプチャの状態の確認がタイムアウトしました"
+pause_not_acknowledged = "キャプチャが要求された一時停止状態を確認しませんでした"
+cleanup_unconfirmed_files_kept = "キャプチャの後処理を確認できません。ローカルファイルは保持されています。Ctrl+Shift+F9で停止をやり直してください。"
+cleanup_unconfirmed_retry = "キャプチャの後処理を確認できません。停止をやり直してください。"
+discard_not_acknowledged = "Studioの録画を破棄する際、キャプチャの停止が確認されませんでした。ローカルの録画は保持されています"
+window_still_resizing = "ウィンドウのサイズ変更がまだ終わっていません。もう一度開始してください。"
+startup_cancelled = "録画の開始がキャンセルされました。ローカルファイルは保持されています"
+instant_cleanup_unconfirmed = "Instantのキャプチャの後処理を確認できません。ローカルファイルは保持されています"
+finalization_no_result = "録画の仕上げが結果を返さずに終了しました。ファイルは保持されています。"
+stopped_metadata_unsaved = "キャプチャは停止しましたが、停止時のメタデータを保存できませんでした。ローカルファイルは保持されています"
+discard_stop_unconfirmed = "Studioの録画を破棄する際、キャプチャの停止を確認できません。ローカルファイルは保持されています"
+discard_unconfirmed = "Studioの破棄を確認できません。ローカルファイルは保持されています"
+crashed_before_capture = "この録画で何もキャプチャされないうちにChangluが終了しました。"
+capture_state_failed = "キャプチャの状態を確認できませんでした：{error}"
+completion_task_failed = "録画の完了処理が失敗しました：{error}"
+stop_task_failed = "停止タスクが失敗しました：{error}"
+control_task_failed = "キャプチャの制御タスクが失敗しました：{error}"
+restart_hide_failed = "やり直し時にChangluのウィンドウを非表示にできませんでした：{error}"
+discard_task_failed = "Studioの破棄タスクが失敗しました：{error}。後処理を確認できません"
+cancel_task_failed = "キャンセルタスクが失敗しました：{error}。後処理を確認できません。停止をやり直してください。"
+then_cleanup_unconfirmed_shortcut = "{error}。キャプチャの後処理を確認できません。Ctrl+Shift+F9で停止をやり直してください。"
+then_cleanup_unconfirmed_control = "{error}。キャプチャの後処理を確認できません。録画の停止コントロールでやり直してください。"
+then_shutdown_unconfirmed = "{error}。Studioの終了を確認できません。録画とファイルは保持されています。"
+then_use_stop_if_unsafe = "{error}。録画を安全に続けられない場合は、停止を使ってください。"
+then_use_stop_control = "{error}。録画を止めるには、録画の停止コントロールを使ってください。"
+then_discard_stopped = "{error}。破棄/やり直しを中止しました。ローカルの録画は保持されています"
+then_files_preserved = "{error}。失敗した録画のファイルは保持されています。"
+then_cleanup_retry = "{error}。後処理を確認できません。停止をやり直してください。"
+low_storage_preserved = "ストレージの空き容量が不足しています。録画ファイルは{path}に保持されています。空き容量を確保してから、Changluで録画を復元してください。"
+
+[message.permission]
+unavailable = "{permission}へのアクセスを利用できません。「システム設定」>「プライバシーとセキュリティ」>「{permission}」でChangluを許可してから、デバイスをもう一度選択してください。"
+
+[message.upload]
+offline = "オフライン"
+authentication_expired = "認証の有効期限が切れました"
+no_audio_intent_review = "この古い録画には音声の設定が保存されていません。再試行する前に確認してください"
+legacy_no_account = "この古いアップロードにはアカウントと音声の設定が保存されていません。ローカルの録画は保持されています。"
+verification_timed_out = "クラウドでの確認がタイムアウトしました。ローカルの録画は保持されています"
+verification_failed_retry = "クラウドでの確認に失敗しました。保存された録画をもう一度アップロードします"
+must_save_first = "アップロードを再開するには、先に録画をローカルに保存する必要があります"
+sign_in_original = "再試行するには、録画したときのアカウントとサーバーにサインインしてください"
+sign_in_again = "この録画をアップロードするには、もう一度サインインしてください"
+needs_upgrade = "Instant録画には上位プランが必要です"
+changed_during = "アップロード中にローカルの録画が変更されました"
+changed_after = "アップロード後にローカルの録画が変更されました。録画は保持されています"
+already_queued = "この録画はすでにアップロード待ちです"
+paused = "アップロードを一時停止しました。ローカルの録画は保持されています"
+worker_failed = "アップロード処理が失敗しました。ローカルの録画は保持されています"
+empty = "保存された録画は空です"
+no_resumable_state = "この録画には再開できるアップロード状態がありません"
+verification_failed = "録画の確認に失敗しました：{status}"
+
+[message.cli]
+binary_missing = "{path}に同梱のCLIが見つかりません"
+[settings.general.recording.auto_captions]
+label = "録画後に字幕を生成"
+description = "ダウンロード済みのローカルモデルで新しい録画の字幕を準備します。モデルのダウンロードや音声のアップロードは自動では行いません。"
+
+[editor.tabs.captions.auto_draft]
+snapshot_unloaded = "字幕のコピーはありますが、このプロジェクトには字幕が読み込まれていません。字幕を再生成するか、現在の字幕で書き出してください。"
+status_unreadable = "自動字幕の状態にアクセスできません。プロジェクトフォルダの権限を確認するか、現在の字幕で書き出してください。"
+status_invalid = "自動字幕の状態を読み取れませんでした。既存の字幕は保持されています。現在の字幕を使用するか、再生成してください。"
+queued = "ローカルで字幕の下書きを準備中…"
+needs_model = "自動字幕にはローカルモデルが必要です。下でQwen、Whisper Small、Mediumのいずれかを選んでダウンロードし、ローカル字幕の生成を再試行してください。"
+running = "{model}でローカル字幕を生成中です。そのまま編集を続けられます。"
+interrupted = "字幕の生成が中断されました。ローカル字幕の生成を再試行してください。"
+retry = "ローカル字幕を再生成"
+skip = "このプロジェクトの自動字幕をスキップ"
+skip_failed = "自動字幕をスキップする選択を保存できませんでした。この認識結果は適用されません。再試行：{error}"
+
+[editor.translation]
+custom_language = "言語を指定…"
+custom_language_hint = "例：カナダのフランス語、広東語"
+invalid_language = "翻訳先の言語を80文字以内で入力してください。"
+review_title = "翻訳を確認"
+source_label = "原文"
+translation_label = "訳文"
+title = "2言語字幕"
+disclosure = "設定済みの言語モデルで字幕のテキストを翻訳します。音声と動画はこのデバイスに残ります。"
+auto_updating = "編集した字幕の翻訳を更新中…"
+auto_failed = "翻訳を更新できませんでした。「翻訳」タブから再試行できます。"
+retry_updates = "更新を再試行"
+running = "翻訳中…"
+setup = "翻訳サービスを設定"
+translate = "字幕を翻訳"
+resume = "翻訳を続ける"
+target_complete = "翻訳完了"
+original = "原文"
+translated = "訳文"
+bilingual = "2言語"
+save = "翻訳を保存"
+missing = "翻訳を追加"
+export = "書き出し"
+invalid_reply = "翻訳結果が不完全、または無効でした。字幕は変更していません。翻訳を再試行してください。"
+changed = "翻訳中に字幕が変更されました。編集内容は保持されています。もう一度翻訳してください。"
+preserved_other_languages = "他の言語の既存の翻訳は保持されます。自動英語翻訳は欠落または古い項目のみを補います。1つの言語を全体で使用するには、対象言語を選択して手動で翻訳してください。"
+target_language = "翻訳先"
+display = "表示"
+service = "翻訳サービス：{name}"
+no_captions = "翻訳する前に字幕を生成してください。"
+no_translation = "訳文のみ、または原文と訳文を表示するには、先に字幕を翻訳してください。"
+partial = "{translated}/{total}件の字幕を翻訳しました。未翻訳の字幕は元のテキストを表示します。"
+edit = "翻訳を編集"
+previous = "前へ"
+next = "次へ"
+empty_translation = "翻訳を入力するか、キャンセルして保存済みのテキストを保持してください。"
+cancel = "キャンセル"
+progress = "{total}件中{completed}件の字幕を翻訳しました"
+review = "翻訳を確認 · {translated}/{total}"
+
+[settings.workflow]
+delete_description = "このプリセットは完全に削除されます。既存の録画は変更されません。"
+delete_title = "「{name}」を削除しますか？"
+title = "録画後の処理プリセット"
+description = "新しい録画にのみ適用します。プリセットを編集するか、複製して独自の設定を作成できます。AI処理にはモデルの準備が必要です。音声強調やカメラの美肌補正を明示的に無効にした場合は、その選択を優先します。"
+enabled = "録画後にプリセットを適用"
+selected = "デフォルトのプリセット"
+name = "プリセット名"
+rename = "名前を保存"
+speed = "動画の速度"
+speed_note = "タイムラインに適用し、プレビューと書き出しの速度を揃えます。声の高さは変わりません。"
+review = "AIで字幕を校正"
+bilingual = "字幕を自動で翻訳"
+language = "翻訳先の言語"
+voice = "音声を強調"
+beauty = "カメラの美肌補正（最大）"
+beauty_note = "カメラトラックのみ処理します。画面収録の内容は変わりません。"
+duplicate = "複製して新規プリセットを作成"
+delete = "現在のプリセットを削除"
+copy_name = "{name} · コピー {number}"
+
+[dialog.teleprompter.assist]
+done = "原稿を読む"
+restart = "最初から読み直す"
+write = "AIで原稿を作成"
+privacy = "選択したモデルには下のテーマだけを送信します。現在の原稿はこのデバイスに残ります。生成した下書きは、使用する前に編集してください。"
+topic = "テーマ、対象者、長さ（例：1分間の録画チュートリアル）"
+draft_hint = "生成した下書きがここに表示され、編集できます"
+script = "原稿の全文を作成"
+outline = "話す内容の要点を作成"
+model_missing = "先に設定で原稿作成用のモデルを設定してください"
+settings = "モデルの設定"
+use_draft = "下書きを使用"
+cancel = "キャンセル"
+restore = "前の原稿に戻す"
+invalid_result = "モデルから空、または長すぎる下書きが返されました。もう一度お試しください（最大20,000文字）。"
+save_failed = "原稿を保存できませんでした：設定ファイルを読み書きできません。このウィンドウを開いたまま再試行してください。"
+retry_save = "保存を再試行"
+draft_busy = "生成中です。完了すると編集できます。"
+
+[editor.export.resource_detail]
+export_drive = "書き出し先のディスク"
+recording_drive = "録画先のディスク"
+system_drive = "システムディスク"
+disk_warning = "{drive}の空き容量は残り {free} GiB です。"
+disk_estimate = "一時ファイルを含め、この書き出しには約 {estimate} GiB が必要になる場合があります。"
+memory_critical = "システムのメモリ圧力が深刻な状態です。ほかのアプリを閉じてから書き出してください。"
+warning_footer = "リソースが不足すると書き出しに失敗する場合があります。書き出し中も監視し、深刻な不足が続く場合は停止します。"
+disk_stop = "{drive}の空き容量が残り {free} GiB のため、書き出しを停止しました。空き容量を増やして再試行してください。元の録画は保持されています。"
+memory_stop = "深刻なメモリ圧力が続いたため、書き出しを停止しました。ほかのアプリを閉じるか解像度を下げて再試行してください。元の録画は保持されています。"
+
+[editor.cover_controls]
+lock = "ロック"
+unlock = "ロック解除"
+custom = "カスタム文字スタイル"
+font_size = "文字サイズ"
+text_color = "文字色"
+stroke_width = "縁取りの太さ"
+stroke_color = "縁取りの色"
+font = "フォント"
+background = "文字の背景"
+background_color = "背景色"
+opacity = "背景の不透明度"
+apply = "適用"
+
+[editor.title_cards]
+export_cover = "表紙をPNGで書き出す"
+export_image = "画像をPNGで書き出す"
+exporting = "PNGを書き出し中…"
+export_cancel = "書き出しをキャンセル"
+export_size = "PNG · {dimensions} ピクセル · プロジェクトの縦横比を維持"
+export_saved = "{dimensions} のPNGを保存しました：{path}"
+export_protected = "別の保存先を選んでください。プロジェクトの素材は上書きできません。"
+export_target_changed = "選択したファイルが変更されました。保存先をもう一度選んでください。"
+export_invalid_path = "拡張子が .png の通常のファイルパスを選んでください。"
+export_invalid_card = "このカードには書き出せるフレームがありません。"
+intro = "オープニング表紙"
+outro = "エンディング"
+duration = "表示時間"
+seconds = "秒"
+background = "背景"
+solid = "単色"
+image = "画像を読み込む"
+remove = "カードを削除"
+default_intro = "タイトルを入力"
+default_outro = "ご視聴ありがとうございました"
+changed = "カードが変更されました。画像を選び直してください。"
+dedicated_controls = "時間の変更や削除はカードのパネルで行ってください。カードは移動、分割、直接複製できません。"
+content_before_intro = "表紙を短くする前に、重なった要素を表紙の範囲外に移動してください。"
+missing_footage = "カードを作成する前に録画を追加してください。"
+invalid_duration = "表示時間は0.1〜30秒にしてください。"
+duplicate_card = "各プロジェクトには表紙とエンディングを1つずつ追加できます。"
+invalid_timeline = "この編集で時間が無効になります。以前の状態を保持しました。"
+unsupported_template = "このテンプレートを編集するにはアプリを更新してください。"
+invalid_content = "文字数と背景色（#RRGGBB）を確認し、もう一度お試しください。"
+
+[editor.assets]
+retry_in = "{seconds} 秒後に再試行できます"
+preview_loading = "プレビューを読み込み中…"
+preview_failed = "プレビューを読み込めませんでした"
+preview_unavailable = "プレビューはありません"
+retry_preview = "プレビューを再試行"
+cache_error = "素材検索キャッシュを読み取りまたは更新できません。キャッシュフォルダーのアクセス権を確認して、もう一度お試しください。"
+drop_at = "{time}にドロップ · Escでキャンセル"
+drop_checking = "音声の長さを確認中。配置はドロップ時に検証されます"
+drop_invalid = "対応するトラックに十分な空きスペースを選択してください"
+title = "アセット"
+project = "プロジェクトのクリップ"
+local = "ローカルアセット"
+online = "オンラインアセット"
+image = "画像"
+video = "動画"
+busy = "別のアセットを追加する前に、現在の読み込みを完了またはキャンセルしてください。"
+move_playhead = "素材を追加するには、タイムライン上の有効な位置を選んでください。"
+settings = "設定"
+setup_hint = "UnsplashまたはPixabayを接続して画像や動画を検索・追加します。キーはこのMacのキーチェーンに保存されます。"
+setup = "ストックメディアを設定"
+search = "検索"
+search_placeholder = "山、コーヒー、都市…を検索"
+search_hint = "キーワードを入力して画像や動画を検索します。"
+searching = "検索中…"
+no_results = "アセットが見つかりません。別のキーワードを試してください。"
+previous = "前へ"
+next = "次へ"
+add_image = "オーバーレイを追加 · {time}"
+append_video = "動画クリップを末尾に追加"
+preparing = "メディアを準備中…"
+downloading = "ダウンロード中"
+cancel = "キャンセル"
+retry = "再試行"
+credentials = "ストックメディアのキーが欠落しているか無効です。設定で更新してください。"
+rate_limit = "プロバイダのリクエスト上限に達しました。後で再試行してください。"
+too_large = "より小さいサイズを選択してください（画像は最大64 MB、動画は最大128 MB）。"
+tracking_failed = "ダウンロードは完了しましたが、提供元への利用通知に失敗しました。読み込みを完了するには再試行してください。"
+metadata_error = "素材の出典記録が見つからないか、破損しています。クレジット表記を保持するため、もう一度追加してください。"
+network_error = "ストックメディアサービスに接続できません。接続を確認して再試行してください。"
+invalid_media = "プロバイダが利用できないアセットを返しました。再試行するか別のものを選択してください。"
+project_changed = "プロジェクトまたはタイムラインが変更されました。アセットをもう一度追加してください。"
+missing_media = "このメディアファイルは移動または削除されました。もう一度読み込んでください。"
+
+[editor.title_card_library]
+title = "マイオープニング・エンディング"
+hint = "この端末に保存して、他のプロジェクトでも使えます。適用後の変更は取り消せます。"
+save_current = "このカードをテンプレートに保存"
+save_intro = "オープニングをテンプレートに保存"
+save_outro = "エンディングをテンプレートに保存"
+name_placeholder = "テンプレート名"
+save = "保存"
+cancel = "キャンセル"
+loading = "テンプレートを読み込み中…"
+saving = "テンプレートを保存中…"
+renaming = "名前を変更中…"
+removing = "テンプレートを削除中…"
+applying = "テンプレートを準備中…"
+saved = "テンプレートを保存しました。"
+renamed = "名前を変更しました。"
+removed = "テンプレートを削除しました。既存のプロジェクトは変わりません。"
+applied = "テンプレートを適用しました。この変更は取り消せます。"
+cancelled = "キャンセルしました。プロジェクトは変わっていません。"
+empty = "保存済みのイントロ・アウトロのテンプレートはまだありません。"
+details = "{duration} 秒 · {title}"
+use_intro = "先頭に使用"
+use_outro = "末尾に使用"
+replace_intro = "先頭を置換"
+replace_outro = "末尾を置換"
+rename = "名前を変更"
+remove = "テンプレートを削除"
+remove_confirm = "「{name}」を削除しますか？ 使用済みのプロジェクトにはコピーが残ります。"
+refresh = "一覧を更新"
+project_changed = "プロジェクトが変更されました。テンプレートを選び直してください。"
+invalid_name = "1～64 文字で入力してください。先頭のピリオド、改行、/、\\、:、? などは使えません。"
+failed = "操作を完了できませんでした：{error}"
+unreadable = "このテンプレートを読み込めません：{error}。削除して保存し直すことができます。"
+unreadable_name = "読み込めないテンプレート"
+
+[editor.voiceover]
+retry_save = "保存を再試行"
+follow_picture = "映像に合わせて録音"
+audio_only = "音声のみ"
+selected_clip = "選択範囲"
+from_playhead = "再生ヘッドから"
+muted_picture = "再生音はミュート"
+get_ready = "録音準備"
+starting_picture = "映像を再生中…"
+start_synced = "ナレーションを録音"
+finish_take = "録音を停止"
+retake = "録り直す"
+picture_stopped = "映像の再生が中断しました。録音済みの部分を確認するか、録り直してください。"
+replace_title = "ナレーションを録り直す"
+input_level = "入力レベル"
+level_low = "話して確認してください。低い場合はマイクに近づくか、システムの入力音量を上げてください。"
+level_good = "適切なレベルです。距離を一定に保ってください。"
+level_high = "音割れに近づいています。入力音量を下げてください。"
+input_settings = "システムの入力音量を調整"
+review_hint = "試聴してからタイムラインに追加します。元の録音は保持されます。"
+normalize = "録音音量を調整"
+add_to_timeline = "タイムラインに追加"
+audition_take = "この録音を試聴"
+title = "ナレーションを録音"
+hint = "録音前にマイクの入力レベルを確認してください。長い録音ではタイムラインが延長されます。"
+position = "開始 {time} · 音声トラック {track}"
+move_playhead = "ナレーションを録音するには、タイムライン上の有効な位置を選んでください。"
+choose_microphone = "マイクを選択"
+microphone_unavailable = "マイクの準備ができていません。デバイスを選び直してお試しください。"
+microphone_changed = "選択したマイクが変わりました。デバイスを確認して、もう一度開始してください。"
+ready = "録音の準備完了"
+preparing = "マイクを準備中…"
+recording = "録音中"
+paused = "一時停止中"
+saving = "録音を保存中…"
+recovering = "録音を復元中…"
+save_pending = "録音済み — 追加する前に試聴"
+added = "音声トラックに追加しました"
+stopped = "録音を停止しました"
+recording_ended = "録音が終了しました。保存された部分は下から復元できます。"
+wait_hint = "録音を完了してファイルを確認しています。しばらくお待ちください。"
+start = "録音を開始"
+pause = "一時停止"
+resume = "再開"
+finish = "停止して確認"
+discard = "この録音を破棄"
+play_here = "録音位置から再生"
+stop_playback = "再生を停止"
+cancel_title = "このナレーションを破棄しますか？"
+cancel_message = "録音を停止し、今回の録音ファイルを削除します。プロジェクト内の既存の音声は保持されます。"
+keep_recording = "録音を保持"
+busy = "先に現在のナレーションを完了するか、破棄してください。"
+asset_name = "ナレーション {time}"
+recover_count = "未完了の録音（{count}）"
+unknown_take = "認識できない録音"
+take_active = "録音が続いています"
+take_missing = "音声ファイルがありません"
+take_invalid = "録音情報が無効です"
+take_cancelled = "キャンセル済み"
+recover = "復元して追加"
+take_empty = "マイクから音声を受信していません"
+
+[settings.automations.template.reveal_recording]
+description = "Studio録画の終了時にFinderで録画を表示します。"
+name = "完了した録画を表示"
+
+[settings.about]
+tagline = "Macに残る、美しい画面録画。"
+report_issue = "問題を報告"
+guide = "ユーザーガイド"
+source = "ソースコード"
+wechat_title = "WeChatでフォロー"
+wechat_hint = "「向阳乔木推荐看」で検索"
+reward_title = "コーヒーをごちそうする"
+link_blog = "ブログ"
+link_picks = "おすすめ"
+reward_hint = "WeChatでスキャン"
+privacy = "録画はこのMacに保存され、ローカルモデルもこのMacで動作します。クラウド認識やAI処理を有効にすると、関連する内容が選択したサービスに送信されます。素材の検索にはインターネットを使用します。"
+license = "© {year} 向阳乔木 · AGPL-3.0 · Capをベースに開発"
+advanced = "詳細設定を表示"
+advanced_hint = "CLI ページと、「一般」の追加の録画オプションを表示します。"
+advanced_recording = "その他の録画オプション"
+advanced_recording_hint = "ほとんどの録画に適した既定値です。必要な場合だけ変更してください。"
+
+[settings.ai]
+account_note = "ブラウザでログインすると {name} のプランで使えます。API キーは不要です。"
+advanced = "詳細設定"
+authorize = "ログインして取得"
+check = "テスト"
+cloud_description = "音声はサービスにアップロードされ、利用量に応じて課金されます。APIキーはキーチェーンに保存されます。"
+cloud_setup = "未設定 · 下のクラウド認識で API キーを入力してください"
+cloud_tag = "クラウド"
+cloud_title = "クラウド認識"
+common_models = "モデル"
+configure = "設定"
+default_cloud_note = "音声をアップロード · 利用量に応じて課金"
+default_label = "デフォルト"
+default_local_note = "ローカルで実行 · 音声はこのコンピュータに留まります"
+default_tag = "デフォルト"
+delete = "削除"
+disk_total = "合計 {size}"
+disk_used = "{size} 使用"
+download = "ダウンロード"
+downloaded = "ダウンロード済み"
+downloading = "ダウンロード中 {percent}%"
+edit = "編集"
+field_account = "アカウント"
+field_address = "アドレス"
+field_key = "APIキー"
+field_model = "モデル"
+get_key = "APIキーを取得"
+group_account = "アカウント"
+group_provider = "プロバイダ"
+group_relay = "中継サービス"
+key_optional = "ローカルサービスでは通常不要です"
+key_placeholder = "APIキーを貼り付け"
+key_saved = "保存済み {tail} · 空欄のままにすると保持されます"
+key_unverified = "キー未確認"
+llm_add = "プロバイダを追加…"
+llm_default = "デフォルトモデル"
+llm_description = "字幕の校正、翻訳、テレプロンプターの原稿作成に共通のデフォルトモデルを使用します。"
+llm_empty = "大規模言語モデルがまだありません。"
+llm_title = "テキストモデル"
+local_description = "初回ダウンロード後、このコンピュータで実行します。QwenはAppleシリコン搭載Macに対応しています。その他のデバイスではWhisperを選択してください。"
+local_tag = "ローカル"
+local_title = "ローカルモデル"
+model_placeholder = "モデル名"
+needs_download = "初回のみダウンロード（{size}）、その後はオフラインで使えます"
+not_set = "未設定"
+not_signed_in = "未ログイン"
+ready = "準備完了"
+ready_ms = "準備完了 · {ms} ms"
+recognizer_description = "字幕は既定でこの方法を使います。ローカルの Qwen がおすすめです：無料・オフラインで、中国語ナレーションに強いです。録画後の自動字幕はダウンロード済みのローカルモデルのみを使います。"
+recognizer_title = "字幕"
+recommended = "推奨"
+remove = "削除"
+retired_name = "旧 Parakeet モデル"
+retired_note = "現在は使われていません。削除できます · {size} 使用"
+save = "保存"
+save_settings_failed = "サービスのアドレスとモデルを保存できませんでした。もう一度お試しください。"
+saving = "確認して保存中…"
+sign_in_again = "再ログイン"
+sign_in_with = "{name} でログイン"
+sign_out = "ログアウト"
+signed_in = "ログイン済み"
+signed_in_as = "{account} でログイン中"
+signing_in = "ブラウザでログインを完了してください…"
+test = "接続テスト"
+test_failed = "接続に失敗しました"
+test_passed = "接続成功 · {ms} ms"
+testing = "テスト中…"
+
+[settings.review]
+title = "AI字幕最適化"
+enabled = "字幕生成後に校正する"
+description = "デフォルトの言語モデルで明らかな認識ミスを修正し、意味のないつなぎ言葉を非表示にします。送信するのは字幕のテキストだけで、音声は変更しません。既存プロジェクトでは、校正を選択した場合のみ実行します。"
+edit_rules = "校正の指示を編集"
+save = "指示を保存"
+restore = "デフォルトの指示に戻す"
+saved = "保存しました"
+save_failed = "保存できませんでした。指示は1〜12,000文字である必要があります。"
+
+[settings.stock]
+title = "ストックメディア"
+description = "写真・動画ソースを接続します。キーはこのMacのシステムキーチェーンに保存されます。キーを保存してもオンラインアクセスは検証されません。"
+unsplash_description = "写真 · Unsplash Access Keyを使用"
+pixabay_description = "写真と動画"
+configured = "設定済み"
+not_configured = "未設定"
+configure = "キーを設定"
+edit = "変更"
+unsplash_placeholder = "Unsplash Access Keyを貼り付け"
+pixabay_placeholder = "Pixabay APIキーを貼り付け"
+save = "キーを保存"
+remove = "キーを削除"
+get_key = "キーを取得"
+saved = "システムキーチェーンに保存しました。オンラインアクセスはまだテストされていません。"
+removed = "キーをこのデバイスから削除しました。"
+invalid_key = "完全なAPIキーを入力してください（8〜512文字のASCII文字、スペースや改行なし）。"
+save_failed = "キーを保存できませんでした。システムキーチェーンへのアクセスを確認して再試行してください。"
+remove_failed = "キーを削除できませんでした。システムキーチェーンへのアクセスを確認して再試行してください。"
+
+[onboarding.customize.captions]
+description = "Mac上で無料・オフラインのQwen3-ASR、またはDoubaoなどのクラウドサービス"
+title = "AI字幕"
+
+[onboarding.faq.captions]
+answer = "エディタの字幕タブから生成できます。デフォルトではQwen3-ASRがMac上で無料で実行され、音声は外部に送信されません。Doubaoなどのクラウドサービスは設定 → AIモデルで設定できます。"
+question = "字幕はどのように作成されますか？"
+
+[transcription]
+qwen_missing_server = "このChangluにはllama-serverヘルパーが含まれていません。Changluを再インストールしてください。"
+qwen_name = "Qwen3-ASR（ローカル）"
+qwen_not_installed = "先に設定 → AIモデルでQwen3-ASRをダウンロードしてください。"
+
+[editor.panel.audio_ducking]
+title = "話している間は音楽を下げる"
+description = "マイクの音声中はこのクリップを12 dB下げ、その後スムーズに音量を戻します。"
+no_microphone = "この録画にはマイクトラックがありません。音楽のダッキングには録音されたマイク音声が必要です。"
+microphone_muted = "マイクがミュートされています。マイク音声を有効にするまで、このクリップは現在の音量を維持します。"
+
+[editor.export.captions]
+current_note_idle = "現在保存されている字幕を書き出します。未完了の字幕処理は今回の動画には含まれません。"
+waiting = "書き出し前に字幕を準備しています"
+needs_attention = "字幕の確認が必要です"
+recognizing = "音声を文字起こし中…"
+aligning = "字幕のタイミングを調整中…"
+reviewing = "字幕を校正中…"
+translating = "字幕を翻訳中…"
+current = "現在の字幕で書き出す"
+current_note = "現在保存されている字幕で書き出します。字幕の処理はバックグラウンドで続行されます。"
+cancel_wait = "待機をキャンセル"
+check = "字幕を確認"
+setup_required = "字幕を待つ前に録画の設定を完了してください。"
+not_started = "字幕の処理が開始されませんでした。設定を確認するか、現在のバージョンを書き出してください。"
+project_changed = "書き出しの準備中にプロジェクトが変更されました。最新バージョンを使用するには、もう一度書き出しを開始してください。"
+
+[editor.review]
+action = "AI字幕最適化"
+running = "字幕を最適化中…"
+proofreading = "字幕を校正中 · {completed}/{total} 行"
+reflow = "字幕の改行を調整中 · {completed}/{total} バッチ"
+saving = "字幕を保存中…"
+request_timeout = "AI による字幕の校正がタイムアウトしました。元の字幕は保存されています。もう一度お試しください。"
+cancel = "キャンセル"
+hidden = "字幕から非表示"
+invalid = "校正結果が検証に合格しなかったため、元の字幕を保持しました。再試行してください。"
+changed = "字幕または翻訳が変更されたため、編集内容を守るために自動処理を一時停止しました。必要に応じて再度校正してください。"
+setup = "字幕を校正するには、設定で言語モデルを設定してください。"
+interrupted = "前回の字幕校正が中断されました。続けるには再度校正してください。"
+waiting_save = "字幕がまだ保存されていません。処理を続行するには保存を再試行してください。"
+retry_processing = "再試行して続行"
+translation_failed = "英語字幕が完了しませんでした。既存の翻訳を保持したまま続行するには再試行してください。"
+recovery_notice = "既存の字幕は保持されました。自動処理を続行できませんでした。"
+record_missing = "前回の字幕タスクが見つかりません。"
+record_damaged = "前回の字幕タスクに無効なデータが含まれています。"
+record_unreadable = "字幕の状態を読み取れません：{error}"
+retain_current = "現在の字幕を保持"
+retain_note = "今回の自動処理を終了します。後から手動で字幕を校正・翻訳できます。"
+recheck = "再確認"
+summary = "AI が {count} か所を修正しました（下に表示）"
+next = "次へ"
+revert = "元に戻す"
+clean = "AI による修正箇所はありません"
+settled = "AI の修正はすべて確認済みです"
+
+[editor.setup]
+notice = "録画は保存されました。自動準備は完了していません。"
+retry = "準備を続行"
+keep = "現在の編集を保持"
+keep_note = "この録画の自動準備を終了します。手動で編集できます。"
+changed = "この録画は変更されました。現在の編集は保持され、自動設定は再適用されませんでした。"
+unsupported = "保存された準備タスクを安全に読み取れません。"
+not_persisted = "再起動後の復元用に準備を保存できませんでした：{error}"
+cleanup_failed = "準備の復元状態を更新できませんでした。もう一度お試しください。"
+
+[brand]
+name = "Changlu"
+alt_name = "畅录"
+
+[asr]
+auth_failed = "{service}がAPIキーを拒否しました。キーと、そのキーでサービスが有効になっているかを確認してください。"
+connection_failed = "{service}に接続できませんでした：{detail}"
+failed = "{service}が失敗しました（{code}）：{detail}"
+invalid_key = "APIキーにスペースが含まれています。"
+keychain_failed = "キーをキーチェーンに保存できませんでした"
+no_key = "先に設定 → AIモデルで{service}を設定してください。"
+quota = "{service}のクォータを使い切ったか、アカウントが未払いです：{detail}"
+unreadable = "{service}がChangluで読み取れない応答を返しました。"
+
+[ai]
+fewer_speech_services = "音声サービスを少なく表示"
+more_speech_services = "その他の音声サービス（{count}）"
+discovery_fetch = "モデルを取得"
+discovery_choices = "取得したモデル"
+discovery_loading = "モデル名を取得中…"
+discovery_found = "{count}件のモデル名を取得しました。1つ選択するか入力した名前を保持してください。利用可否は保存時に確認されます。"
+discovery_empty = "一致するモデルが返されませんでした。モデル名を直接入力することもできます。"
+discovery_unsupported = "このアドレスは自動モデル検出に対応していません。代わりにモデル名を入力してください。"
+discovery_missing_key = "モデルを取得する前にAPIキーを入力してください。"
+discovery_authentication = "サービスがAPIキーまたはアクセス権限を拒否しました。キーを確認するか、モデル名を入力してください。"
+discovery_http = "モデル一覧のリクエストに失敗しました（HTTP {status}）。モデル名を直接入力することもできます。"
+discovery_connection = "モデルサービスに接続できませんでした。アドレスを確認するか再試行してください。手動入力も可能です。"
+discovery_timeout = "モデルの取得がタイムアウトしました。再試行するかモデル名を入力してください。"
+discovery_response = "サービスが読み取れないモデル一覧を返しました。代わりにモデル名を入力してください。"
+discovery_limit = "モデル一覧が対応サイズを超えました。代わりにモデル名を入力してください。"
+address_invalid = "アドレスにはhttpsを使用してください。このコンピュータ上のサービスに限りhttpも使用できます。"
+model_missing = "モデル名を選択または入力してください。"
+oauth_failed = "ログインに失敗しました（{status}）：{detail}"
+oauth_network = "ログインサービスに接続できません：{detail}"
+oauth_cancelled = "ログインをキャンセルしました。"
+oauth_timeout = "ログインがタイムアウトしました。もう一度お試しください。"
+oauth_done = "ログインしました。Changlu に戻れます。"
+oauth_port_busy = "このMacのポート {port} は使用中です。ログイン中の他のアプリ（Codex CLI など）を閉じてから再試行してください。"
+oauth_state = "ログイン結果がこのリクエストと一致しません。もう一度お試しください。"
+oauth_incomplete = "ログインが完了しませんでした。"
+oauth_no_plan = "この ChatGPT アカウントはまだ API でプランを利用できません。Codex でログインしてください。"
+oauth_expired = "{name} のログインが期限切れです。設定で再ログインしてください。"
+
+[ai.asr.doubao]
+name = "Doubao Speech"
+note = "単語タイミング付きのクラウド認識。音声はアップロードされ、サービスの料金が発生します。"
+
+[ai.asr.siliconflow]
+name = "SiliconFlow"
+note = "Qwen3-ASR、SenseVoiceなどのクラウド音声モデルから選択できます。"
+
+[ai.asr.glm]
+name = "Zhipu GLM"
+note = "長い録画は短い区間に分割され、字幕として結合されます。"
+
+[ai.asr.stepfun]
+name = "StepFun"
+note = "アップロードした録画をStep ASRで文字起こしします。プロバイダの料金が発生します。"
+
+[ai.asr.mimo]
+name = "Xiaomi MiMo"
+note = "広東語、呉語、閩南語、四川語に対応します。"
+
+[ai.asr.groq]
+name = "Groq（Whisper）"
+note = "文単位のタイミングを返します。ここではまだテストされていません。"
+
+[ai.asr.openai]
+name = "OpenAI"
+note = "whisper-1は文単位のタイミングを返します。ここではまだテストされていません。"
+
+[ai.asr.local_server]
+name = "ローカルサーバ（OpenAI互換）"
+note = "mlx-qwen3-asrなど、このMac上で実行する認識サーバ。音声は外部に送信されません。"
+
+[ai.asr.custom]
+name = "カスタム（OpenAI互換）"
+note = "/audio/transcriptionsを持つ任意のサービス。"
+
+[ai.llm]
+doubao = "Doubao（Ark）"
+hunyuan = "Tencent Hunyuan"
+mimo = "Xiaomi MiMo"
+qianfan = "Baidu Qianfan"
+qwen = "Qwen"
+siliconflow = "SiliconFlow"
+stepfun = "StepFun"
+tokendance = "Tokendance"
+zhipu = "Zhipu GLM"
+
+[settings.cover]
+title = "AIカバー画像（任意）"
+description = "設定した画像プロバイダーで背景を生成します。タイトルはこのMacで編集できます。画像専用のキーを設定してください。テキストや音声のキーは自動流用しません。設定の保存だけでは画像を生成しません。"
+not_configured = "未設定"
+model = "画像モデルID"
+key = "API Key"
+key_hint = "空欄で保存済みの画像キーを維持"
+invalid_model = "有効な画像モデルIDを入力してください。"
+saved = "保存しました。画像は生成していません。"
+save_failed = "保存できませんでした。画像キーを確認して再試行してください。"
+removed = "画像設定を削除しました"
+remove = "設定を削除"
+fetch_models = "モデル名を取得"
+models_found = "取得した画像モデルを選ぶかIDを入力してください。一覧への表示は生成の動作確認ではありません。"
+models_empty = "画像モデルが返されませんでした。モデルまたはエンドポイントIDを手入力できます。"
+models_failed = "モデル名を取得できませんでした。画像キーを確認するかIDを手入力してください。"
+
+provider_ark = "Doubao · 火山方舟"
+provider_custom = "カスタム（OpenAI 互換）"
+provider = "プロバイダー"
+address = "API URL"
+auth_failed = "認証に失敗しました。API キーとプロバイダー、URL の組み合わせを確認してください。"
+permission_failed = "このキーにはアクセス権限がありません。"
+network_failed = "接続できません。API URL とネットワークを確認してください。"
+listing_unavailable = "この接続先はモデル一覧に対応していません。ID を手動入力してください。"
+rate_limited = "リクエストが多すぎます。後でもう一度お試しください。"
+invalid_address = "有効な HTTPS URL を入力してください。ローカルでは HTTP も使用できます。"
+choose_model = "モデルを取得して選択、または手動入力"
+choose_from_list = "一覧から選択"
+edit_model = "モデル ID を編集"
+
+[editor.cover]
+model_not_activated = "この画像モデルはアカウントで有効化されていません。Volcengine Ark コンソールで有効化するか、有効なモデルを選択してください。"
+open = "AIで背景を生成"
+configure = "設定 → AIモデルでAIカバー画像を設定してください。"
+description_hint = "背景、色、雰囲気を説明してください。タイトルはローカルで追加します。"
+description_required = "背景の説明を入力してください（8,000バイトまで）。"
+generating = "生成中…"
+asset_name = "AI生成背景"
+authentication = "設定で画像APIキーとサービスの利用権限を確認してください。"
+changed = "プロジェクトまたはカードが変わりました。現在のカード用に再生成してください。"
+unsupported_size = "このキャンバスサイズは画像モデルに対応していません。"
+timeout = "要求がタイムアウトしました。再生成すると新しい生成要求を送信します。"
+rate_limited = "画像サービスが混雑しています。時間を置いて再生成してください。"
+http_error = "画像サービスがHTTP {status}を返しました。設定を確認して再試行してください。"
+rejected = "要求が拒否されました。説明を変更するかモデルを確認してください。"
+network_error = "画像サービスに接続できません。ネットワークを確認してください。"
+invalid_image = "返された画像を検証できませんでした。背景は適用していません。"
+save_failed = "背景を保存できませんでした。生成画像は保持されています。適用または保存を再試行してください。"
+
+[dialog.teleprompter.follow]
+title = "音声追従"
+privacy = "音声追従中はマイク音声だけをDoubaoへ送信します。原稿はこのMacに残ります。Doubaoの契約に応じた料金がかかります。"
+connecting = "Doubaoに接続中…"
+listening = "音声に追従中"
+manual = "手動操作のため一時停止しました。音声の送信は停止しています。"
+recording_paused = "録画は一時停止中です。準備ができたら音声追従を再開してください。"
+muted = "マイクがミュートされています。解除してから続けてください。"
+microphone = "音声追従を始める前に録画ウィンドウでマイクを選択してください。"
+transition = "録画入力が変わりました。続けると再接続します。"
+key_missing = "設定でDoubao公式音声サービスを設定してください。"
+endpoint = "音声追従はDoubao公式音声サービスのみ使用します。設定でアドレスを確認してください。"
+permission = "Doubaoが接続を拒否しました。キーとストリーミング音声認識の利用権限を確認してください。"
+network = "接続が切れました。続けると再試行します。"
+audio_lag = "マイク音声の送信が遅れています。続けると再接続します。"
+service = "Doubaoがこのセッションを処理できませんでした。サービスを確認して再試行してください。"
+script = "先に原稿を追加してください。長すぎる段落には改行が必要な場合があります。"
+layout = "原稿のレイアウトを待っています。再試行してください。"
+settings = "設定を開く"
+choose_microphone = "マイクを選択"
+apple_privacy = "Apple のオンデバイス音声認識で朗読に合わせてスクロールします。クラウドアカウントは不要です。"
+apple_connecting = "Apple の音声認識を開始中…"
+apple_permission = "システム設定で Changlu の音声認識を許可してください。"
+apple_unavailable = "この言語または Mac ではオンデバイス音声認識を利用できません。"
+apple_interrupted = "音声認識が中断されました。再生ボタンを押してやり直してください。"
+apple_manual = "音声追従を一時停止しました。スペースキーで再開します。"
+waiting = "読み上げ待機中"
+pause_action = "一時停止"
+start_action = "音声追従を開始"
+scroll_action = "スクロールを開始"
+previous_sentence = "前の文"
+next_sentence = "次の文"
+use_steady = "等速スクロールに切り替え"
+
+[editor.workbench]
+captions_hidden = "字幕はプレビューと書き出しで非表示になっています。"
+content = "内容"
+translation = "翻訳"
+previous = "前へ"
+next = "次へ"
+back_audio = "音声に戻る"
+added_audio = "追加した音声"
+audio_empty = "上のボタンからナレーションを録音するか、音楽を追加できます。"
+adjust = "調整"
+recognize_again = "再認識"
+text_video_edit = "テキストで動画を編集"
+video_edit_hint = "ここでテキストを削除すると、対応する動画もカットされます。"
+caption_empty = "録画から字幕を生成して編集を始めましょう。"
+adjust_style = "スタイルを編集"
+original_audio = "元の録画音声"
+no_microphone = "この録画にはマイク音声がありません。"
+voice_enhance = "音声を強調"
+edit_all_captions = "すべての字幕を編集"
+caption_editor_hint = "字幕をクリックして編集できます。選択した文字は右クリックで削除できます。変更は字幕だけに適用されます。"
+delete_selected_text = "選択した文字を削除"
+caption_text_placeholder = "字幕テキストを入力"
+setup_ai = "AI 校正を設定"
+more_actions = "その他の操作"
+show_captions = "字幕を表示"
+my_styles = "マイスタイル"
+
+[settings.ai_tabs]
+narration = "音声合成"
+recognition = "字幕認識"
+content = "コンテンツ生成"
+cover = "カバー生成"
+
+[settings.teleprompter]
+launcher = "プロンプター"
+launcher_active = "テレプロンプターを表示中"
+scrolling = "スクロール"
+mode = "既定のモード"
+mode_help = "次回テレプロンプターを開くときに適用されます。"
+steady = "一定速度でスクロール"
+speed = "スクロール速度"
+speed_help = "一定速度モードで使います。読み上げ中も調整できます。"
+auto_start = "録画と同時に開始"
+auto_start_help = "テレプロンプターの準備ができていれば、カウントダウン後に開始します。"
+writing = "AI 原稿作成"
+writing_help = "設定済みのモデルから原稿作成に使うモデルを選びます。"
+model = "原稿作成モデル"
+use_content_model = "既定のコンテンツモデルを使用"
+model_unavailable_short = "モデルを利用できません"
+model_unavailable = "原稿作成モデルを利用できません。設定 → テレプロンプターで選び直してください。"
+narration = "音声読み上げ"
+narration_help = "macOS のシステム音声で原稿の冒頭、または短いサンプルを読み上げます。"
+narration_speed = "読み上げ速度"
+read_sample = "試聴"
+stop_reading = "停止"
+read_failed = "再生できませんでした。macOS の音声設定を確認してください。"
+save_failed = "テレプロンプターの設定を保存できませんでした。もう一度お試しください。"
+
+[settings.speech]
+checking = "保存済みの API キーを確認中…"
+disconnected = "API キーが保存されていません"
+recognition_key = "字幕認識の Doubao キーを使用中"
+dedicated_key = "音声合成専用のキーを使用中"
+recognition_permission = "認識用キーに合成の権限がない場合は、音声合成専用のキーを使ってください。"
+replace_key = "別の API キーを使用"
+default_model = "Doubao 音声合成 2.0"
+cloned_model = "Doubao 音声クローン 2.0"
+custom_voice = "カスタム音色"
+advanced = "詳細設定"
+title = "Doubao 音声合成"
+description = "CLI でナレーションを生成するときにこのモデルと音色を使います。API キーは macOS のキーチェーンに保存されます。"
+key = "Doubao 音声 API キー"
+key_hint = "Doubao 音声 API キーを貼り付け"
+model = "モデルリソース ID"
+voice_label = "音色"
+stop_preview = "停止"
+voice = "音色 ID"
+voice_list = "音色一覧"
+preview_failed = "豆包で試聴音声を生成できませんでした。再試行するか、別の音色を選んでください。"
+preview = "試聴"
+working = "処理中…"
+sample = "こんにちは。Changlu のナレーション音声のサンプルです。"
+preview_done = "試聴が完了しました。"
+saved = "保存しました。CLI でこのモデルと音色が使われます。"
+save_failed = "音声設定を保存できませんでした。もう一度お試しください。"
+key_required = "Doubao 音声 API キーを入力してください。"
+invalid_settings = "モデルリソース ID と音色 ID を確認してください。"
+play_failed = "試聴を再生できませんでした。音声出力を確認してください。"
+
+[settings.export_folder]
+save_failed = "書き出し先を保存できませんでした。もう一度お試しください。"
+title = "書き出し先フォルダ"
+description = "動画・字幕・カバーの既定の保存先です。書き出し時にも変更できます。"
+default_location = "システムの前回の保存先を使用"
+
+[editor.assistant]
+no_changes = "変更が必要な一致項目はありません。プロジェクトは変更されていません。"
+favorites = "お気に入り"
+custom_model = "カスタムモデル：{model}"
+skills = "スキル"
+skill_search = "ローカルスキルを検索…"
+skill_notice = "選択したスキルをモデルに送信し、その手順で変更をプレビューします。スクリプトは実行しません。"
+skill_none = "スキルなし"
+skill_import = "SKILL.md を読み込む"
+skill_loading = "スキルを読み込み中…"
+skill_empty = "一致するスキルがありません。SKILL.md を読み込めます。"
+skill_invalid = "有効な SKILL.md（64 KB 以下）を選択してください。"
+welcome = "What would you like to create?"
+copy_reply = "Copy response"
+details = "View details"
+edit_request = "Edit and retry"
+send_shortcut = "⌘ Enter to send"
+caption_edits = "Caption text changes"
+translate = "Translate captions"
+suggest_rewrite = "Rewrite captions"
+suggest_fillers = "Remove filler words"
+model_search = "Search models…"
+model_settings = "Model settings"
+model_empty = "No matching models"
+default_agent = "Agent default"
+new_chat = "新しい会話"
+working = "編集案を準備中…"
+suggest_cover = "カバーを作成"
+title = "AI アシスタント"
+notice = "リクエスト、タイムライン設定、最大 80 件の字幕を設定済みのテキストモデルに送信します。適用前に変更を確認できます。"
+placeholder = "編集内容やカバーのアイデアを入力…"
+configure = "設定でコンテンツ生成モデルを設定してください。"
+request_limit = "8,000 バイト以内で入力してください。"
+invalid = "未対応または無効な編集が含まれています。具体的に指定して再試行してください。"
+cut_blocked = "トランジション、タイトルカード、最後のクリップと競合します。別の範囲を選んでください。"
+failed = "リクエストに失敗しました。再試行してください。"
+changed = "プロジェクトが変更されました。新しい提案を生成してください。"
+applied = "変更を適用しました。「取り消す」で元に戻せます。"
+apply = "変更を適用"
+send = "送信"
+stop = "停止"
+duration = "長さ"
+cut = "クリップから削除"
+zoom = "ズームを追加"
+audio = "音量"
+camera = "カメラ"
+captions = "字幕"
+visible = "表示"
+hidden = "非表示"
+
+[settings.agents]
+models_no_matches = "一致するモデルがありません"
+search_models = "モデルを検索"
+content_default = "コンテンツの既定"
+prepare = "ダウンロードして接続"
+preparing = "アシスタントを準備中…"
+prepare_failed = "アシスタントを準備できませんでした。ネットワーク接続を確認して再試行してください。"
+use_for_content = "コンテンツ用モデルを選択"
+choose_model = "モデルを選択"
+show_unavailable = "利用できないアシスタントを表示"
+hide_unavailable = "利用できないアシスタントを隠す"
+title = "Local AI agents (ACP)"
+description = "インストール済みのアシスタントに接続するか、アダプターをダウンロードします。接続したモデルは字幕、翻訳、プロンプター原稿に使えます。"
+save_failed = "Could not save the agent."
+invalid_command = "Choose an executable using an absolute path. Arguments must be a JSON array of strings."
+launch_failed = "Could not start this agent. Check its installation and command."
+protocol_error = "This agent returned an unsupported ACP response. Check its adapter version."
+disconnected = "The agent disconnected before completing the request."
+login_required = "Sign in using this agent’s CLI, then reconnect."
+timeout = "The agent did not respond in time."
+cancelled = "The agent cancelled this request."
+empty_reply = "The agent returned no text."
+connect = "接続"
+refresh = "Refresh models"
+remove = "Disconnect"
+detect = "アシスタントを検出"
+not_found = "Not detected"
+connected = "Connected"
+custom = "カスタムアシスタントを追加"
+name = "Display name"
+command = "Executable path"
+args = "Arguments (JSON array)"
+connecting = "Connecting…"
+
+[camera.avatar]
+title = "アバター"
+camera = "カメラ"
+cat = "猫"
+bear = "クマ"
+fox = "キツネ"
+raven = "ワタリガラス"
+retro_robot = "レトロロボット"
+silver_presenter = "銀髪のプレゼンター"
+studio_live = "ミナ (2.5D)"
+cyber_neko = "サイバーネコ (2.5D)"
+sakura_live = "サクラ (2.5D)"
+kaito_live = "カイト (2.5D)"
+haru_live = "ハル (2.5D)"
+ren_live = "レン (2.5D)"
+copy_prompt = "AIアバター生成プロンプトをコピー"
+import_image = "AIアバター画像・パックを読み込む…"
+open_folder = "アバターフォルダを開く"
+prompt_copied = "プロンプトをコピーしました"
+importing = "2.5Dアバターを作成中…"
+imported = "インストール完了:"
+import_failed = "アバターを読み込めませんでした"
+import_dialog_prompt = "AI生成アバター画像（2x1シートまたは正面画像）またはパックフォルダを選択"
+manage_avatars = "アバターを管理…"
+
+[settings.avatars]
+studio_title = "AIでアバターを作成"
+studio_description = "プロンプトをGeminiやGPTなどに貼り付けて2×1表情シート（または正面画像）を生成し、ここで読み込むと2.5Dアバターになります。"
+show_prompt = "プロンプトを表示"
+hide_prompt = "プロンプトを隠す"
+custom_title = "カスタムアバター"
+custom_description = "このMacにインストールされている2.5Dアバターパックです。"
+custom_empty = "カスタムアバターはまだありません。上のプロンプトから画像を生成して読み込んでください。"
+builtin_title = "内蔵アバター"
+builtin_description = "カメラと内蔵2.5D・イラストアバターをいつでも切り替えられます。"
+active = "使用中"
+use_avatar = "使う"
+delete = "削除"
+confirm_delete = "削除を確認"
+cancel = "キャンセル"
+deleted = "アバターを削除しました:"
+delete_failed = "アバターを削除できませんでした"
+
+[editor.cover_templates]
+canvas_hint = "ドラッグで移動 · テキストをダブルクリックして編集"
+cover = "表紙"
+outro = "エンディング"
+workspace = "表紙"
+create_cover = "表紙を作成"
+create_outro = "エンディングを追加"
+intro_hint = "動画の冒頭をデザインします。PNG としても書き出せます。"
+outro_hint = "最後のクリップの後にエンディングを追加します。"
+preview_card = "キャンバスに表示"
+elements = "要素"
+
+[settings.general.app_icon]
+about_egg_unlocked = "隠しイースターエッグを発見しました。すべてのアプリアイコンが解放されました。"
+banner_apply = "今すぐ切替"
+banner_dismiss = "あとで"
+banner_unlocked_title = "新しいアイコンを解放：{name}"
+description = "Dock とメニューバーのアイコンを変更します。制作マイルストーンや隠し条件でアイコンを解放できます。"
+lens_rule_exports = "書き出し {done}/{total}"
+lens_rule_features = "AI 機能 {done}/{total}"
+lens_rule_minutes = "録画 {done}/{total} 分"
+owl_rule_exports = "{done}/{total} 件を書き出し"
+owl_rule_night = "または深夜 23:00–05:00 に出会う"
+owl_share_action = "紹介カードをコピーして解放"
+owl_share_copied = "カードをコピーしました · フクロウを解放"
+owl_share_copied_again = "カードをクリップボードにコピーしました"
+reason_director = "3 つのクリエイター実績をすべて達成しました"
+reason_easter_egg = "隠し条件により全アイコンを解放しました"
+reason_exports = "書き出しマイルストーンを達成しました"
+reason_night_owl = "ナイトオウル実績を達成しました"
+reason_share_card = "紹介カードのシェアありがとうございます"
+share_card_exports = "書き出し"
+share_card_minutes = "録画"
+status_active = "使用中"
+status_locked = "ロック中"
+status_unlocked = "解放済み"
+title = "アプリアイコン"
+
+[settings.general.app_icon.classic]
+subtitle = "標準ロゴ"
+title = "クラシック"
+
+[settings.general.app_icon.lens]
+subtitle = "ディレクターズカット"
+title = "オブシディアンレンズ"
+
+[settings.general.app_icon.owl]
+subtitle = "深夜の相棒"
+title = "ワイズオウル"
+
+[dialog.teleprompter.library]
+scripts = "原稿"
+untitled = "無題の原稿"
+title = "タイトル（任意）"
+search = "タイトルまたは本文を検索"
+new_script = "新規"
+empty = "該当する原稿はありません"
+blank = "本文がありません"
+duplicate = "複製"
+copy_title = "{title}（コピー）"
+delete = "削除"
+confirm = "削除すると元に戻せません"
+transparency = "透明度"

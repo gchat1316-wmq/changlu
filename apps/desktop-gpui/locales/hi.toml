@@ -1,0 +1,4200 @@
+[common]
+add = "जोड़ें"
+back = "वापस"
+cancel = "रद्द करें"
+choose_allow_prompt = "macOS प्रॉम्प्ट में “अनुमति दें” चुनें।"
+close = "बंद करें"
+copied = "कॉपी हो गया"
+dismiss = "बंद करें"
+go_back = "वापस जाएँ"
+loading = "लोड हो रहा है..."
+no = "नहीं"
+ok = "ठीक है"
+reset = "रीसेट करें"
+reset_to_default = "डिफ़ॉल्ट पर रीसेट करें"
+save = "सहेजें"
+search = "खोजें"
+yes = "हाँ"
+
+[menu.app]
+about = "Changlu परिचय"
+hide = "Changlu छिपाएँ"
+hide_others = "अन्य छिपाएँ"
+quit = "Changlu बंद करें"
+services = "सेवाएँ"
+settings = "सेटिंग्स…"
+
+[menu.about]
+licensed = "AGPL-3.0 के अंतर्गत लाइसेंस प्राप्त"
+website = "वेबसाइट"
+commit = "कमिट"
+
+[menu.file]
+open_prompt = ".cap प्रोजेक्ट खोलें"
+close_window = "विंडो बंद करें"
+title = "फ़ाइल"
+open_file = "फ़ाइल खोलें…"
+open_recent = "हालिया खोलें"
+import_media = "मीडिया इम्पोर्ट करें…"
+open_failed_title = "प्रोजेक्ट नहीं खुल सका"
+open_unsupported = "Changlu का .cap प्रोजेक्ट चुनें। मीडिया जोड़ने के लिए एडिटर के इम्पोर्ट विकल्पों का उपयोग करें।"
+open_missing = "यह प्रोजेक्ट अब इस स्थान पर नहीं है। उसका .cap फ़ोल्डर ढूँढकर फिर से खोलें।"
+open_unreadable = "यह प्रोजेक्ट पढ़ा नहीं जा सका। जाँचें कि .cap फ़ोल्डर पूरा है और आपको उसे खोलने की अनुमति है।"
+open_instant_missing = "इस रिकॉर्डिंग की स्थानीय वीडियो फ़ाइल नहीं मिली और कोई साझा संस्करण भी उपलब्ध नहीं है। बैकअप से रिकॉर्डिंग वापस लाएँ या कोई दूसरा प्रोजेक्ट खोलें।"
+open_dialog_failed = "फ़ाइल चयन विफल रहा। कृपया फिर से कोशिश करें।"
+
+[menu.edit]
+copy = "कॉपी"
+cut = "कट"
+paste = "पेस्ट"
+redo = "फिर करें"
+select_all = "सभी चुनें"
+title = "संपादन"
+undo = "पहले जैसा करें"
+
+[menu.view]
+enter_full_screen = "फ़ुल स्क्रीन में प्रवेश करें"
+title = "दृश्य"
+
+[menu.window]
+recorder = "रिकॉर्डिंग विंडो"
+close_window = "विंडो बंद करें"
+minimize = "मिनिमाइज़ करें"
+title = "विंडो"
+zoom = "ज़ूम करें"
+
+[menu.help]
+title = "सहायता"
+feedback = "फ़ीडबैक दें…"
+changelog = "चेंजलॉग"
+documentation = "दस्तावेज़ीकरण"
+
+[tray]
+import_media = "मीडिया इम्पोर्ट करें..."
+no_recent_items = "कोई हालिया आइटम नहीं"
+open_main_window = "मुख्य विंडो खोलें"
+previous = "हाल के आइटम"
+recording_mode = "रिकॉर्डिंग मोड"
+quit = "Changlu से बाहर निकलें"
+record_area = "क्षेत्र रिकॉर्ड करें"
+record_display = "डिस्प्ले रिकॉर्ड करें"
+record_window = "विंडो रिकॉर्ड करें"
+request_permissions = "अनुमतियाँ माँगें"
+screenshot_area = "क्षेत्र का स्क्रीनशॉट लें"
+screenshot_display = "डिस्प्ले का स्क्रीनशॉट लें"
+screenshot_window = "विंडो का स्क्रीनशॉट लें"
+select_mode = "मोड चुनें"
+settings = "सेटिंग्स"
+tooltip_recording = "Changlu - रिकॉर्डिंग रोकें"
+version = "Changlu v{version}"
+view_all_recordings = "सभी रिकॉर्डिंग देखें"
+
+[tray.mode]
+instant = "Instant"
+screenshot = "स्क्रीनशॉट"
+studio = "Studio"
+
+[settings.nav]
+avatars = "अवतार"
+automations = "ऑटोमेशन"
+changelog = "चेंजलॉग"
+cli = "CLI"
+experimental = "प्रायोगिक"
+feedback = "फ़ीडबैक"
+general = "सामान्य"
+integrations = "इंटीग्रेशन"
+license = "प्लान और लाइसेंस"
+quality = "रिकॉर्डिंग और निर्यात"
+recordings = "प्रोजेक्ट"
+screenshots = "स्क्रीनशॉट"
+shortcuts = "शॉर्टकट"
+transcription = "ट्रांसक्रिप्शन"
+about = "परचय"
+
+[settings.general.language]
+description = "वह भाषा चुनें जिसमें Changlu दिखाई दे।"
+label = "ऐप की भाषा"
+system_default = "सिस्टम डिफ़ॉल्ट ({language})"
+title = "भाषा"
+
+[settings.general.appearance]
+dark = "डार्क"
+description = "Changlu को अपने सिस्टम की थीम के अनुसार रखें या एक तय रूप चुनें।"
+light = "लाइट"
+system = "सिस्टम"
+title = "रूप"
+
+[settings.general.app]
+description = "चुनें कि Changlu आपके सिस्टम पर कैसे दिखे।"
+title = "ऐप"
+
+[settings.general.app.dock_icon]
+description = "कोई विंडो खुली न होने पर भी Changlu को Dock में रखें।"
+label = "Dock आइकन हमेशा दिखाएँ"
+
+[settings.general.app.notifications]
+description = "क्लिपबोर्ड पर कॉपी करने, फ़ाइलें सहेजने और अन्य कामों के लिए सूचनाएँ दिखाएँ। आपको अपने सिस्टम की सूचना सेटिंग्स में Changlu को अनुमति देनी पड़ सकती है।"
+label = "सिस्टम सूचनाएँ"
+
+[settings.general.recording]
+description = "रिकॉर्ड करते समय और रोकने के बाद का व्यवहार।"
+title = "रिकॉर्डिंग"
+
+[settings.general.recording.countdown]
+description = "रिकॉर्डिंग शुरू होने से पहले रुकें।"
+label = "काउंटडाउन"
+off = "बंद"
+seconds_10 = "10 सेकंड"
+seconds_3 = "3 सेकंड"
+seconds_5 = "5 सेकंड"
+
+[settings.general.recording.confirm_without_mic]
+description = "जब कोई माइक्रोफ़ोन चुना न हो या चुना गया माइक्रोफ़ोन उपलब्ध न हो, तब पुष्टि माँगें।"
+label = "बिना माइक्रोफ़ोन रिकॉर्ड करने से पहले पुष्टि करें"
+
+[settings.general.recording.studio_sound]
+description = "माइक्रोफ़ोन ऑडियो को अपने-आप साफ़ करें। आप एडिटर में किसी भी रिकॉर्डिंग के लिए इसे बंद कर सकते हैं।"
+label = "नई रिकॉर्डिंग में Studio Sound"
+
+[settings.general.recording.main_window_start]
+description = "रिकॉर्डिंग शुरू होने पर मुख्य विंडो के साथ क्या होता है।"
+label = "रिकॉर्डिंग शुरू होने पर मुख्य विंडो"
+
+[settings.general.recording.window_capture]
+description = "फ़ोकस मोड केवल चुनी हुई विंडो रिकॉर्ड करता है और उसके हिलने पर उसका अनुसरण करता है। बीच में रखना वैकल्पिक है। स्क्रीन क्षेत्र में ऊपर आने वाली दूसरी विंडो और तैरते पैनल भी रिकॉर्ड होते हैं। कैमरे के साथ Instant स्क्रीन क्षेत्र का उपयोग करता है।"
+label = "विंडो कैप्चर शैली"
+
+[settings.general.recording.post_deletion]
+description = "क्या रिकॉर्डिंग विंडो फिर से खुलनी चाहिए।"
+label = "रिकॉर्डिंग हटाने के बाद"
+
+[settings.general.recording.crash_recovery]
+description = "ऐसे हिस्सों में रिकॉर्ड करें जिन्हें क्रैश या बिजली जाने के बाद रिकवर किया जा सके। कैप्चर के दौरान फ़ाइलें थोड़ी बड़ी होती हैं।"
+label = "क्रैश के बाद रिकवर हो सकने वाली रिकॉर्डिंग"
+
+[settings.general.recording.custom_cursor]
+description = "कर्सर की स्थिति अलग से कैप्चर करें, ताकि आप एडिटर में उसका आकार और स्मूथिंग बदल सकें।"
+label = "कर्सर को अलग से कैप्चर करें (Studio)"
+
+[settings.general.recording.auto_zoom]
+description = "Studio रिकॉर्डिंग में माउस क्लिक के आसपास अपने-आप ज़ूम सेगमेंट जोड़ें।"
+label = "क्लिक पर ऑटो ज़ूम"
+
+[settings.general.recording.default_zoom]
+description = "नए बनाए गए और अपने-आप बने ज़ूम सेगमेंट का ज़ूम स्तर।"
+label = "डिफ़ॉल्ट ज़ूम स्तर"
+
+[settings.general.recording.capture_keyboard]
+description = "की प्रेस रिकॉर्ड करें, ताकि आप एडिटर में कीबोर्ड ओवरले जोड़ सकें।"
+label = "कीबोर्ड प्रेस कैप्चर करें"
+
+[settings.general.recording.notch_overlay]
+description = "जब चुने गए क्षेत्र में पूरा नॉच शामिल हो, तो नई स्क्रीन और क्षेत्र रिकॉर्डिंग में नॉच अपने-आप वापस जोड़ें। बाहरी डिस्प्ले, आंशिक क्षेत्र और विंडो रिकॉर्डिंग पर इसका असर नहीं पड़ता। हर रिकॉर्डिंग एडिटर में इसे बदल सकती है।"
+label = "स्क्रीन रिकॉर्डिंग पर MacBook का नॉच दिखाएँ"
+
+[settings.general.recording.max_fps]
+description = "स्क्रीन कैप्चर का अधिकतम फ़्रेम रेट।"
+description_high = "स्क्रीन कैप्चर का अधिकतम फ़्रेम रेट। ज़्यादा मान रखने पर कुछ सिस्टम पर फ़्रेम छूट सकते हैं या CPU का उपयोग बढ़ सकता है।"
+fps_120 = "120 FPS"
+fps_24 = "24 FPS"
+fps_25 = "25 FPS"
+fps_30 = "30 FPS"
+fps_60 = "60 FPS (सुझाया गया)"
+label = "अधिकतम कैप्चर फ़्रेम रेट"
+
+[settings.general.recording.marker_sound]
+description = "Studio रिकॉर्डिंग के दौरान मार्कर जोड़ने पर एक छोटी आवाज़ चलाता है। आपका माइक्रोफ़ोन या सिस्टम ऑडियो इसे रिकॉर्ड कर सकता है।"
+label = "मार्कर के लिए आवाज़ चलाएँ"
+
+[settings.general.storage]
+choose_folder = "फ़ोल्डर चुनें"
+default_location = "डिफ़ॉल्ट (Application Support)"
+description = "Changlu आपकी रिकॉर्डिंग कहाँ सहेजता है।"
+title = "स्टोरेज"
+
+[settings.general.project_name]
+available_placeholders = "उपलब्ध प्लेसहोल्डर"
+description = "नई रिकॉर्डिंग और एक्सपोर्ट की गई फ़ाइलों के लिए टेम्पलेट।"
+title = "डिफ़ॉल्ट प्रोजेक्ट नाम"
+
+[settings.general.project_name.placeholders]
+date_time = "तारीख और समय"
+date_values = "रिकॉर्डिंग की तारीख"
+mode_values = "\"studio\", \"instant\" या \"screenshot\""
+random = "रैंडम"
+random_values = "फ़ाइल नाम के लिए सुरक्षित 10 हेक्साडेसिमल अक्षर; 1–32 के लिए {{random:N}} का उपयोग करें।"
+recording_mode = "रिकॉर्डिंग मोड"
+recording_mode_values = "\"Studio\", \"Instant\" या \"Screenshot\""
+target = "लक्ष्य"
+target_kind_values = "\"Display\", \"Window\" या \"Area\""
+target_name_values = "मॉनिटर का नाम या विंडो का शीर्षक।"
+time_values = "रिकॉर्डिंग का समय"
+
+[settings.general.excluded_windows]
+description = "रिकॉर्डिंग में विंडो छिपाएँ।"
+empty = "अभी कोई विंडो बाहर नहीं रखी गई है।"
+missing_body = "कैमरा, सेटिंग्स या रिकॉर्डिंग विंडो स्क्रीन रिकॉर्डिंग में काले बॉक्स के रूप में दिख सकती हैं। छूटी हुई: {names}।"
+missing_title = "सुझाई गई Changlu विंडो बाहर नहीं रखी गई हैं"
+restore = "वापस लाएँ"
+title = "बाहर रखी गई विंडो"
+
+[settings.general.self_host]
+confirm_change = "क्या आप वाकई सर्वर URL को '{origin}' में बदलना चाहते हैं? आपको फिर से साइन इन करना होगा।"
+description = "इसे तभी बदलें जब आप Changlu Web का अपना इंस्टेंस चला रहे हों।"
+server_url = "Changlu सर्वर URL"
+title = "सेल्फ़-होस्ट"
+update = "अपडेट करें"
+
+[settings.general.privacy]
+title = "गोपनीयता"
+
+[settings.general.privacy.telemetry]
+description = "Changlu विश्वसनीयता बेहतर करने और गड़बड़ियाँ ठीक करने के लिए अनाम टेलीमेट्री का उपयोग करता है। हम रिकॉर्डिंग की सामग्री, विंडो के शीर्षक, फ़ाइल पाथ या निजी जानकारी कभी इकट्ठा नहीं करते।"
+label = "अनाम टेलीमेट्री साझा करें"
+[settings.prompt]
+ok = "ठीक है"
+
+[settings.sidebar]
+account = "खाता"
+cancel_sign_in = "साइन इन रद्द करें"
+check_for_updates = "अपडेट जाँचें"
+checking_for_updates = "अपडेट देखे जा रहे हैं…"
+click_to_sign_in = "साइन इन करने के लिए क्लिक करें"
+downloading = "v{version} डाउनलोड हो रहा है…"
+downloading_progress = "v{version} डाउनलोड हो रहा है… {percent}%"
+installing = "v{version} इंस्टॉल हो रहा है…"
+previous_versions = "पिछले वर्ज़न देखें"
+restart_to_update = "v{version} पर अपडेट करने के लिए रीस्टार्ट करें"
+sign_in = "साइन इन करें"
+sign_out = "साइन आउट करें"
+signed_in = "साइन इन है"
+
+[settings.recordings]
+delete_failed = "प्रोजेक्ट पूरी तरह हटाया नहीं जा सका। उसका फ़ोल्डर खोलकर फ़ाइलें जाँचें, फिर कोशिश करें। विवरण: {error}"
+corrupted_body = "रिकॉर्डिंग विफल रही, इसलिए एडिटर में इस फ़ाइल के साथ समस्याएँ हो सकती हैं! अगर फ़ाइल रिकवर करने में दिक्कत हो, तो कृपया सपोर्ट से संपर्क करें!"
+corrupted_title = "रिकॉर्डिंग शायद खराब हो गई है"
+delete = "हटाएँ"
+description = "रिकॉर्ड किए गए और आयात किए गए प्रोजेक्ट प्रबंधित करें।"
+edit = "एडिट करें"
+empty_library = "अभी कोई प्रोजेक्ट नहीं"
+failed = "रिकॉर्डिंग विफल रही"
+import = "इम्पोर्ट करें"
+in_progress = "रिकॉर्डिंग जारी है"
+load_more = "और लोड करें"
+open_bundle = "रिकॉर्डिंग बंडल खोलें"
+open_link = "लिंक खोलें"
+retry_upload = "फिर से अपलोड करें"
+show_all = "सभी दिखाएँ"
+title = "प्रोजेक्ट"
+
+[settings.recordings.empty]
+all = "अभी कोई प्रोजेक्ट नहीं"
+all_matching = "कोई मिलती-जुलती रिकॉर्डिंग नहीं"
+instant = "कोई Instant रिकॉर्डिंग नहीं"
+instant_matching = "कोई मिलती-जुलती Instant रिकॉर्डिंग नहीं"
+studio = "कोई Studio रिकॉर्डिंग नहीं"
+studio_matching = "कोई मिलती-जुलती Studio रिकॉर्डिंग नहीं"
+
+[settings.screenshots]
+save_failed = "स्क्रीनशॉट सहेजा नहीं जा सका। कोई दूसरा फ़ोल्डर चुनकर फिर कोशिश करें। विवरण: {error}"
+delete_failed = "स्क्रीनशॉट पूरी तरह हटाया नहीं जा सका। उसका फ़ोल्डर खोलकर फ़ाइलें जाँचें, फिर कोशिश करें। विवरण: {error}"
+copy = "क्लिपबोर्ड पर कॉपी करें"
+delete = "हटाएँ"
+description = "अपने स्क्रीनशॉट मैनेज करें और उन पर कार्रवाई करें।"
+empty = "कोई स्क्रीनशॉट नहीं"
+empty_library = "कोई स्क्रीनशॉट नहीं मिला"
+empty_matching = "कोई मिलता-जुलता स्क्रीनशॉट नहीं"
+import = "इमेज इम्पोर्ट करें"
+load_more = "और लोड करें"
+open_folder = "फ़ोल्डर खोलें"
+save_as = "इस रूप में सेव करें"
+title = "स्क्रीनशॉट"
+
+[settings.quality]
+save_failed = "आपकी रिकॉर्डिंग सेटिंग्स सेव नहीं हो सकीं। कृपया फिर से कोशिश करें।"
+
+[settings.quality.studio]
+balanced = "संतुलित"
+balanced_description = "उचित फ़ाइल साइज़ में साफ़ डिटेल। ज़्यादातर रिकॉर्डिंग के लिए सही।"
+compatibility = "छोटी फ़ाइलें"
+compatibility_description = "डिस्क स्पेस बचाता है। बारीक डिटेल थोड़ी धुंधली हो सकती है, ख़ासकर कैमरा में।"
+description = "एडिटिंग के लिए आपके कंप्यूटर पर सेव होती हैं। एक्सपोर्ट का साइज़ आप बाद में एडिटर में चुनते हैं।"
+recommended = "सुझाया गया"
+title = "Studio रिकॉर्डिंग"
+ultra = "अधिकतम डिटेल"
+ultra_description = "ज़्यादा एडिटिंग के लिए सबसे ज़्यादा डिटेल रखता है। सबसे ज़्यादा डिस्क स्पेस लेता है।"
+
+[settings.quality.instant]
+description = "रिकॉर्ड करते समय ही अपलोड होती है, इसलिए रोकते ही लिंक तैयार रहता है। सबसे अच्छी क्वालिटी के लिए Studio मोड इस्तेमाल करें: यह आपकी स्क्रीन की अधिकतम क्वालिटी में रिकॉर्ड करता है, और आप 4K तक एक्सपोर्ट कर सकते हैं।"
+free_plan = "फ़्री प्लान पर 720p। Changlu Pro 4K तक रिकॉर्ड करता है।"
+max_resolution = "अधिकतम रेज़ोल्यूशन"
+res_1080p = "व्यावहारिक अपलोड साइज़ पर साफ़ टेक्स्ट।"
+res_1440p = "बड़ी, हाई-रेज़ोल्यूशन स्क्रीन के लिए ज़्यादा डिटेल।"
+res_4k = "सबसे ज़्यादा डिटेल। तेज़ कनेक्शन पर सबसे अच्छा।"
+res_720p = "सबसे छोटे अपलोड, इसलिए लिंक सबसे जल्दी तैयार होते हैं।"
+title = "Instant रिकॉर्डिंग"
+
+[settings.options.studio_quality]
+balanced = "संतुलित"
+compatibility = "कम्पैटिबिलिटी"
+ultra = "अल्ट्रा"
+
+[settings.options.main_window_start]
+close = "बंद करें"
+minimise = "छोटा करें"
+
+[settings.options.window_capture]
+focused_window = "फ़ोकस की गई विंडो"
+screen_region = "स्क्रीन क्षेत्र"
+
+[settings.options.post_studio]
+do_nothing = "कुछ न करें"
+open_editor = "एडिटर खोलें"
+show_cap = "Changlu दिखाएँ"
+
+[settings.options.post_screenshot]
+copy = "क्लिपबोर्ड पर कॉपी करें"
+copy_and_open_editor = "कॉपी करके एडिटर खोलें"
+do_nothing = "कुछ न करें"
+open_editor = "एडिटर खोलें"
+
+[settings.options.post_deletion]
+do_nothing = "कुछ न करें"
+reopen = "रिकॉर्डर फिर से खोलें"
+
+[settings.options.preview_quality]
+full = "पूरा"
+half = "आधा"
+quarter = "एक-चौथाई"
+
+[settings.shortcuts]
+blocked_while_recording = "जब तक यह रिकॉर्डिंग अपनी स्टॉप कुंजी इस्तेमाल कर रही है, शॉर्टकट नहीं बदले जा सकते। पहले रिकॉर्डिंग रोकें।"
+cancelling_title = "रद्द करना"
+needs_modifier_macos = "⌘, ⌃ या ⌥ शामिल करें ताकि शॉर्टकट टाइपिंग में बाधा न बने।"
+needs_modifier_other = "Ctrl, Alt या Win शामिल करें ताकि शॉर्टकट टाइपिंग में बाधा न बने।"
+record_shortcut = "शॉर्टकट सेट करें"
+recording_description = "पहले Changlu खोले बिना रिकॉर्डिंग शुरू करें।"
+recording_hint = "जिन कीज़ का इस्तेमाल करना है उन्हें दबाएँ। Esc रद्द करता है, Delete इसे हटाता है।"
+recording_title = "रिकॉर्डिंग"
+saved = "सेव हो गया। किसी भी ऐप में {keys} दबाएँ और {effect}।"
+saved_moved = "सेव हो गया। किसी भी ऐप में {keys} दबाएँ और {effect}। “{shortcut}” से हटा दिया गया।"
+type_shortcut = "शॉर्टकट दबाएँ…"
+unavailable = "कोई दूसरा ऐप या सिस्टम पहले से यह शॉर्टकट इस्तेमाल कर रहा है। कोई दूसरा चुनने के लिए क्लिक करें।"
+unsupported_key = "यह कुंजी शॉर्टकट में इस्तेमाल नहीं हो सकती। कोई अक्षर, संख्या या F-कुंजी आज़माएँ।"
+while_recording_title = "रिकॉर्डिंग के दौरान"
+cancelling_description = "शरकट य Changlu मन बर आइकन स शर क गई रकरग पर लग हत ह।"
+
+[settings.shortcuts.after_studio]
+hint = "रोकने पर"
+title = "Studio रिकॉर्डिंग के बाद"
+
+[settings.shortcuts.on_cancel]
+hint = "Esc या पिकर बंद करना"
+title = "रद्द करने पर"
+
+[settings.shortcuts.outcome]
+cancel_show_cap = "Changlu दिखाएँ"
+cancel_show_cap_hint = "रिकॉर्डर पर वापस"
+cancel_stay_hidden = "छिपा रहे"
+cancel_stay_hidden_hint = "जब तक Changlu पहले से खुला न हो"
+saved_to_library = "लाइब्रेरी में सेव"
+studio_do_nothing = "कुछ न करें"
+studio_open_editor = "एडिटर खोलें"
+studio_open_editor_hint = "तुरंत एडिट करें"
+studio_show_cap = "Changlu दिखाएँ"
+studio_show_cap_hint = "रिकॉर्डर पर वापस"
+
+[settings.shortcuts.label]
+add_marker = "मार्कर जोड़ें"
+cycle_mode = "रिकॉर्डिंग मोड बदलें"
+fallback = "शॉर्टकट"
+open_picker = "रिकॉर्डिंग पिकर खोलें"
+pause = "पॉज़ या फिर से शुरू करें"
+record_area = "क्षेत्र रिकॉर्ड करें"
+record_display = "डिस्प्ले रिकॉर्ड करें"
+record_window = "विंडो रिकॉर्ड करें"
+restart = "रिकॉर्डिंग रीस्टार्ट करें"
+screenshot_area = "क्षेत्र का स्क्रीनशॉट लें"
+screenshot_display = "डिस्प्ले का स्क्रीनशॉट लें"
+screenshot_window = "विंडो का स्क्रीनशॉट लें"
+start_instant = "Instant रिकॉर्डिंग शुरू करें"
+start_studio = "Studio रिकॉर्डिंग शुरू करें"
+stop = "रिकॉर्डिंग रोकें"
+
+[settings.shortcuts.effect]
+add_marker = "Studio रिकॉर्डिंग में इस पल को मार्क करें"
+cycle_mode = "Studio, Instant और स्क्रीनशॉट मोड के बीच बदलें"
+instant_copy = "चुनी गई स्क्रीन या विंडो को Instant मोड में रिकॉर्ड करें, फिर रोकने पर शेयर लिंक कॉपी करें"
+instant_copy_and_open = "चुनी गई स्क्रीन या विंडो को Instant मोड में रिकॉर्ड करें, फिर रोकने पर शेयर लिंक कॉपी करके खोलें"
+open_picker = "Changlu खोलकर चुनें कि क्या रिकॉर्ड करना है"
+pause = "मौजूदा रिकॉर्डिंग पॉज़ करें या फिर से शुरू करें"
+picker_area_instant = "क्षेत्र चुनकर उसे Instant मोड में रिकॉर्ड करें"
+picker_area_screenshot = "क्षेत्र चुनकर उसका स्क्रीनशॉट लें"
+picker_area_studio = "क्षेत्र चुनकर उसे Studio मोड में रिकॉर्ड करें"
+picker_display_instant = "डिस्प्ले चुनकर उसे Instant मोड में रिकॉर्ड करें"
+picker_display_screenshot = "डिस्प्ले चुनकर उसका स्क्रीनशॉट लें"
+picker_display_studio = "डिस्प्ले चुनकर उसे Studio मोड में रिकॉर्ड करें"
+picker_window_instant = "विंडो चुनकर उसे Instant मोड में रिकॉर्ड करें"
+picker_window_screenshot = "विंडो चुनकर उसका स्क्रीनशॉट लें"
+picker_window_studio = "विंडो चुनकर उसे Studio मोड में रिकॉर्ड करें"
+restart = "मौजूदा टेक हटाकर फिर से शुरू करें"
+screenshot_area_copy = "क्षेत्र चुनकर स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें"
+screenshot_area_copy_and_open_editor = "क्षेत्र चुनकर स्क्रीनशॉट कॉपी करें और एडिटर खोलें"
+screenshot_area_open_editor = "क्षेत्र चुनकर स्क्रीनशॉट को एडिटर में खोलें"
+screenshot_area_save = "क्षेत्र चुनकर कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें"
+screenshot_display_copy = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें"
+screenshot_display_copy_and_open_editor = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट कॉपी करें और एडिटर खोलें"
+screenshot_display_open_editor = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट को एडिटर में खोलें"
+screenshot_display_save = "पॉइंटर वाला डिस्प्ले कैप्चर करके कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें"
+screenshot_window_copy = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें"
+screenshot_window_copy_and_open_editor = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट कॉपी करें और एडिटर खोलें"
+screenshot_window_open_editor = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट को एडिटर में खोलें"
+screenshot_window_save = "पॉइंटर के नीचे की विंडो कैप्चर करके कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें"
+stop = "मौजूदा रिकॉर्डिंग रोकें"
+studio = "चुनी गई स्क्रीन या विंडो को Studio मोड में रिकॉर्ड करें"
+studio_open_editor = "चुनी गई स्क्रीन या विंडो को Studio मोड में रिकॉर्ड करें, फिर रोकने पर एडिटर खोलें"
+
+[settings.shortcuts.sentence]
+add_marker = "Studio रिकॉर्डिंग में इस पल को मार्क करें।"
+cycle_mode = "Studio, Instant और स्क्रीनशॉट मोड के बीच बदलें।"
+instant_copy = "चुनी गई स्क्रीन या विंडो को Instant मोड में रिकॉर्ड करें, फिर रोकने पर शेयर लिंक कॉपी करें।"
+instant_copy_and_open = "चुनी गई स्क्रीन या विंडो को Instant मोड में रिकॉर्ड करें, फिर रोकने पर शेयर लिंक कॉपी करके खोलें।"
+open_picker = "Changlu खोलकर चुनें कि क्या रिकॉर्ड करना है।"
+pause = "मौजूदा रिकॉर्डिंग पॉज़ करें या फिर से शुरू करें।"
+picker_area_instant = "क्षेत्र चुनकर उसे Instant मोड में रिकॉर्ड करें।"
+picker_area_screenshot = "क्षेत्र चुनकर उसका स्क्रीनशॉट लें।"
+picker_area_studio = "क्षेत्र चुनकर उसे Studio मोड में रिकॉर्ड करें।"
+picker_display_instant = "डिस्प्ले चुनकर उसे Instant मोड में रिकॉर्ड करें।"
+picker_display_screenshot = "डिस्प्ले चुनकर उसका स्क्रीनशॉट लें।"
+picker_display_studio = "डिस्प्ले चुनकर उसे Studio मोड में रिकॉर्ड करें।"
+picker_window_instant = "विंडो चुनकर उसे Instant मोड में रिकॉर्ड करें।"
+picker_window_screenshot = "विंडो चुनकर उसका स्क्रीनशॉट लें।"
+picker_window_studio = "विंडो चुनकर उसे Studio मोड में रिकॉर्ड करें।"
+restart = "मौजूदा टेक हटाकर फिर से शुरू करें।"
+screenshot_area_copy = "क्षेत्र चुनकर स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें।"
+screenshot_area_copy_and_open_editor = "क्षेत्र चुनकर स्क्रीनशॉट कॉपी करें और एडिटर खोलें।"
+screenshot_area_open_editor = "क्षेत्र चुनकर स्क्रीनशॉट को एडिटर में खोलें।"
+screenshot_area_save = "क्षेत्र चुनकर कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें।"
+screenshot_display_copy = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें।"
+screenshot_display_copy_and_open_editor = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट कॉपी करें और एडिटर खोलें।"
+screenshot_display_open_editor = "पॉइंटर वाला डिस्प्ले कैप्चर करके स्क्रीनशॉट को एडिटर में खोलें।"
+screenshot_display_save = "पॉइंटर वाला डिस्प्ले कैप्चर करके कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें।"
+screenshot_window_copy = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट को क्लिपबोर्ड पर कॉपी करें।"
+screenshot_window_copy_and_open_editor = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट कॉपी करें और एडिटर खोलें।"
+screenshot_window_open_editor = "पॉइंटर के नीचे की विंडो कैप्चर करके स्क्रीनशॉट को एडिटर में खोलें।"
+screenshot_window_save = "पॉइंटर के नीचे की विंडो कैप्चर करके कुछ खोले बिना स्क्रीनशॉट को अपनी लाइब्रेरी में सेव करें।"
+stop = "मौजूदा रिकॉर्डिंग रोकें।"
+studio = "चुनी गई स्क्रीन या विंडो को Studio मोड में रिकॉर्ड करें।"
+studio_open_editor = "चुनी गई स्क्रीन या विंडो को Studio मोड में रिकॉर्ड करें, फिर रोकने पर एडिटर खोलें।"
+
+[settings.cli]
+command = "कमांड"
+copy = "कॉपी करें"
+description = "टर्मिनल, एजेंट, स्क्रिप्ट और लोकल ऑटोमेशन के लिए Changlu कमांड इंस्टॉल करें।"
+install = "CLI इंस्टॉल करें"
+installed = "इंस्टॉल है"
+installing = "इंस्टॉल हो रहा है..."
+installs_command = "डेस्कटॉप ऐप एक लोकल\u00A0{command}\u00A0कमांड इंस्टॉल करता है जो बंडल की गई CLI की ओर इशारा करता है।"
+load_failed = "CLI की स्थिति लोड नहीं हो सकी: {error}"
+not_installed = "इंस्टॉल नहीं है"
+path_configured = "cap को आपके PATH में जोड़ दिया गया है। इस्तेमाल करने के लिए टर्मिनल रीस्टार्ट करें, या अभी यह चलाएँ:"
+path_missing = "नए टर्मिनल से cap इस्तेमाल करने के लिए {path} को अपने PATH में जोड़ें।"
+remove = "हटाएँ"
+removing = "हटाया जा रहा है..."
+repair = "ठीक करें"
+repairing = "ठीक किया जा रहा है..."
+retry = "फिर से कोशिश करें"
+target = "टारगेट"
+title = "कमांड लाइन"
+
+[settings.transcription]
+active_title = "सक्रिय संकेत"
+applied_note = "जब आप एडिटर में कैप्शन बनाते हैं, तब ये संकेत लागू होते हैं।"
+clear = "साफ़ करें"
+count = { one = "{count} आइटम", other = "{count} आइटम" }
+description = "वे नाम, स्पेलिंग, डोमेन और कैपिटलाइज़ेशन की पसंद जोड़ें जिनका कैप्शन बनाते समय ध्यान रखा जाना चाहिए।"
+fillers_description = "आदत से बोले जाने वाले शब्द। कैप्शन इन्हें अपने-आप छिपाते हैं; वीडियो और आवाज़ नहीं बदलते।"
+fillers_note = "केवल वाक्य की शुरुआत में या रुकने के बाद छिपाए जाते हैं। अर्थ वाले उपयोग बने रहते हैं।"
+fillers_placeholder = "भराव शब्द जोड़ें, स्पेस से अलग करें"
+fillers_reset = "डिफ़ॉल्ट बहाल करें"
+fillers_save_failed = "भराव शब्द सहेजे नहीं जा सके। फिर से कोशिश करें।"
+fillers_title = "मेरे भराव शब्द"
+placeholder = "शब्द जोड़ें"
+saved = "सेव हो गया"
+saving = "सेव हो रहा है..."
+terms_description = "टाइपो और फ़ॉर्मैटिंग की गलतियाँ कम करने के लिए एक बार में एक शब्द जोड़ें।"
+terms_title = "याद रखे गए शब्द"
+title = "ट्रांसक्रिप्शन"
+
+[settings.experimental]
+muxer = "अलग प्रोसेस में मक्सर"
+muxer_description = "फ़्रैगमेंटेड-MP4 मक्सर को अलग सबप्रोसेस में चलाता है ताकि मक्सर क्रैश होने से आपकी रिकॉर्डिंग न रुके। इसके लिए बंडल की गई cap-muxer बाइनरी ज़रूरी है।"
+reliability = "विश्वसनीयता"
+
+[settings.feedback]
+app_version = "ऐप वर्ज़न"
+capture_support = "कैप्चर सपोर्ट"
+capture_supported = "स्क्रीन कैप्चर: सपोर्टेड"
+capture_unsupported = "स्क्रीन कैप्चर: सपोर्टेड नहीं"
+community_description = "कोई सवाल है, आइडिया शेयर करना है, या बस बातचीत करनी है? Changlu की Discord कम्युनिटी से जुड़ें।"
+community_title = "कम्युनिटी से जुड़ें"
+debug_description = "Changlu की समस्याएँ पहचानने में हमारी मदद के लिए अपने लॉग अपलोड करें। इसमें कोई निजी जानकारी शामिल नहीं होती।"
+debug_title = "डीबग जानकारी"
+description = "फ़ीडबैक भेजकर या बग रिपोर्ट करके Changlu को बेहतर बनाने में हमारी मदद करें। हम तुरंत इस पर काम करेंगे।"
+join_discord = "Discord से जुड़ें"
+operating_system = "ऑपरेटिंग सिस्टम"
+placeholder = "हमें बताएँ कि आप Changlu के बारे में क्या सोचते हैं..."
+submit = "फ़ीडबैक सबमिट करें"
+submit_failed = "फ़ीडबैक सबमिट नहीं हो सका"
+submitting = "सबमिट हो रहा है..."
+system_loading = "सिस्टम जानकारी लोड हो रही है..."
+system_title = "सिस्टम जानकारी"
+thanks = "आपके फ़ीडबैक के लिए धन्यवाद!"
+title = "फ़ीडबैक"
+upload_interrupted = "अपलोड बीच में रुक गया"
+upload_logs = "लॉग अपलोड करें"
+upload_sent = "भेज दिया गया। धन्यवाद, इससे हमें समस्या ढूँढने में मदद मिलती है।"
+uploading = "अपलोड हो रहा है..."
+
+[settings.feedback.diagnostic]
+confirm_body = "Changlu आपकी स्क्रीन पर चमकता पैटर्न दिखाएगा और हर पाइपलाइन के लिए लगभग {seconds} सेकंड तक तेज़ बीप बजाएगा। हेडफ़ोन उतार दें, आवाज़ सुनाई देने लायक रखें, और पूरा होने तक कंप्यूटर को न छुएँ।"
+confirm_title = "डायग्नोस्टिक चलाएँ?"
+description = "एक छोटा चमकता/बीप करता टेस्ट पैटर्न रिकॉर्ड करता है, मापता है कि तस्वीर और आवाज़ कितनी अलग हो जाती हैं, और आपके डिस्प्ले, कैमरा, माइक्रोफ़ोन, डिस्क स्पेस और रिकॉर्डिंग सेटिंग्स का स्नैपशॉट लेता है। जब तक आप भेजना न चुनें, कुछ भी कहीं नहीं भेजा जाता।"
+mic_description = "आपका माइक्रोफ़ोन भी रिकॉर्ड करता है और जाँचता है कि वह बीप को सही समय पर सुनता है या नहीं। ऐसे स्पीकर चाहिए जिन्हें माइक सच में सुन सके।"
+mic_label = "माइक्रोफ़ोन टेस्ट करें"
+mode_description = "कौन-सी पाइपलाइन टेस्ट करनी है। दोनों चुनने पर पहले Studio और फिर Instant हिस्सा चलता है।"
+mode_label = "रिकॉर्डिंग मोड"
+no_cli = "इस बिल्ड के साथ Changlu कमांड-लाइन टूल नहीं मिला, इसलिए रिपोर्ट में सिर्फ़ आपके एनवायरनमेंट की जानकारी होगी।"
+no_cli_sync = "इस बिल्ड के साथ Changlu कमांड-लाइन टूल नहीं मिला, इसलिए सिंक टेस्ट नहीं चल सका।"
+run = "डायग्नोस्टिक चलाएँ"
+run_again = "फिर से चलाएँ"
+send = "Changlu को भेजें"
+sending = "भेजा जा रहा है..."
+show_file = "फ़ाइल दिखाएँ"
+stop_recording_first = "डायग्नोस्टिक चलाने से पहले मौजूदा रिकॉर्डिंग रोकें।"
+title = "डायग्नोस्टिक रिपोर्ट"
+try_again = "फिर से कोशिश करें"
+warning_body = "एक फ़ुल स्क्रीन विंडो काले और सफ़ेद रंग में चमकती है और साथ ही आपके स्पीकर से 1kHz की बीप बजती है; Changlu इसे रिकॉर्ड करके मापता है कि तस्वीर और आवाज़ कितनी अलग हो गई हैं। चलते समय कंप्यूटर को न छुएँ। दोनों मोड मिलाकर कुछ मिनट लगते हैं।"
+warning_title = "टेस्ट आपकी पूरी स्क्रीन घेर लेता है और आवाज़ करता है।"
+
+[settings.feedback.diagnostic.verdict]
+environment_only = "सिर्फ़ एनवायरनमेंट"
+fail = "फ़ेल"
+inconclusive = "अनिर्णायक"
+pass = "पास"
+warn = "चेतावनी"
+
+[settings.sign_in_required]
+body = "जारी रखने के लिए कृपया साइन इन करें। या hello@cap.so पर ईमेल करें या cap.link/discord पर हमारे Discord से जुड़ें"
+title = "साइन इन ज़रूरी है"
+
+[settings.changelog]
+fetch_failed = "चेंजलॉग नहीं मिल सका"
+loading = "चेंजलॉग लोड हो रहा है..."
+new = "नया"
+version = "वर्ज़न {version} - {date}"
+
+[settings.license]
+activate = "लाइसेंस सक्रिय करें"
+activating = "सक्रिय हो रहा है..."
+active_title = "डेस्कटॉप लाइसेंस"
+checking = "जाँच हो रही है…"
+deactivate = "लाइसेंस निष्क्रिय करें"
+description = "आपका Changlu प्लान और डेस्कटॉप लाइसेंस, एक ही जगह।"
+desktop_description = "आपका डेस्कटॉप लाइसेंस कमर्शियल रिकॉर्डिंग और एडिटिंग को कवर करता है। Changlu Pro इसमें क्लाउड शेयरिंग और कोलैबोरेशन फ़ीचर जोड़ता है।"
+desktop_name = "डेस्कटॉप लाइसेंस"
+expires = "समाप्ति"
+explore_description = "हमारी वेबसाइट पर मौजूदा कीमतों और उनमें शामिल हर चीज़ की तुलना करें।"
+explore_desktop = "डेस्कटॉप लाइसेंस · डेस्कटॉप रिकॉर्डर और एडिटर का कमर्शियल इस्तेमाल।"
+explore_pro = "Changlu Pro · डेस्कटॉप लाइसेंस, साथ में क्लाउड शेयरिंग, AI फ़ीचर और कोलैबोरेशन।"
+explore_title = "प्लान देखें"
+free_description = "निजी इस्तेमाल के लिए लोकल रूप से रिकॉर्ड और एडिट करें। कमर्शियल इस्तेमाल या ज़्यादा क्लाउड फ़ीचर के लिए पेड प्लान चुनें।"
+have_key = "क्या आपके पास लाइसेंस कुंजी है?"
+key = "लाइसेंस कुंजी"
+no_instance = "कोई इंस्टेंस ID नहीं मिली"
+opens_pricing = "आपके ब्राउज़र में cap.so/pricing खोलता है।"
+placeholder = "लाइसेंस कुंजी"
+plan_title = "आपका प्लान"
+pro_description = "आपके खाते में क्लाउड शेयरिंग, Pro फ़ीचर और कमर्शियल इस्तेमाल के लिए डेस्कटॉप लाइसेंस शामिल है।"
+refresh = "प्लान रीफ़्रेश करें"
+refresh_failed = "आपका प्लान रीफ़्रेश नहीं हो सका। कृपया फिर से कोशिश करें।"
+save_failed = "लाइसेंस सेव नहीं हो सका"
+sign_in_hint = "पहले से Changlu Pro है? साइडबार से अपने खाते से साइन इन करें।"
+title = "प्लान और लाइसेंस"
+view_pricing = "प्लान और कीमतें देखें ↗"
+
+[settings.integrations]
+configure = "कॉन्फ़िगर करें"
+description = "Changlu की क्षमताएँ बढ़ाने और थर्ड-पार्टी सेवाओं से जुड़ने के लिए इंटीग्रेशन कॉन्फ़िगर करें।"
+google_drive_description = "नए शेयर करने लायक लिंक वाले अपलोड के लिए Google Drive कनेक्ट करें। Changlu नए वीडियो आपके Drive में एक निजी Changlu फ़ोल्डर में रखता है और सामान्य एक्सेस जाँच के बाद उन्हें Changlu के ज़रिए दिखाता रहता है।"
+managed = "आपके संगठन द्वारा मैनेज किया जाता है"
+managed_by = "आपके संगठन द्वारा मैनेज किया जाता है: {organization}"
+request_timed_out = "अनुरोध का समय समाप्त हो गया"
+s3_description = "अपने डेटा स्टोरेज पर पूरा नियंत्रण पाने के लिए अपना S3 बकेट कनेक्ट करें। सभी नए शेयर करने लायक लिंक वाले अपलोड अपने आप आपके कॉन्फ़िगर किए गए S3 बकेट में अपलोड होंगे, ताकि आपकी सामग्री पर पूरा स्वामित्व और नियंत्रण आपके पास रहे। डेटा संप्रभुता और कस्टम स्टोरेज नीतियों की ज़रूरत वाले संगठनों के लिए बढ़िया।"
+s3_name = "S3 कॉन्फ़िग"
+title = "इंटीग्रेशन"
+upgrade = "Pro में अपग्रेड करें"
+
+[settings.integrations.s3]
+access_key = "एक्सेस कुंजी ID"
+bucket = "बकेट का नाम"
+configuration = "कॉन्फ़िगरेशन"
+delete_failed = "S3 कॉन्फ़िग डिलीट नहीं हो सका"
+deleted = "S3 कॉन्फ़िगरेशन डिलीट हो गया"
+endpoint = "एंडपॉइंट"
+fetch_failed = "S3 कॉन्फ़िग नहीं मिल सका"
+guide = "स्टोरेज कॉन्फ़िग गाइड"
+guide_intro = "अपना स्टोरेज बकेट सेट अप करके Changlu से कनेक्ट करने में 10 मिनट से कम लगने चाहिए। शुरू करने के लिए\u00A0{guide}\u00A0देखें।"
+other_provider = "अन्य S3-कम्पैटिबल"
+provider = "स्टोरेज प्रोवाइडर"
+region = "रीजन"
+remove = "कॉन्फ़िग हटाएँ"
+removing = "हटाया जा रहा है..."
+save_failed = "S3 कॉन्फ़िग सेव नहीं हो सका"
+saved = "S3 कॉन्फ़िगरेशन सेव हो गया"
+saving = "सेव हो रहा है..."
+secret_key = "सीक्रेट एक्सेस कुंजी"
+test = "कनेक्शन टेस्ट करें"
+test_failed = "S3 कनेक्शन टेस्ट विफल रहा। अपना कॉन्फ़िग और नेटवर्क कनेक्शन जाँचें।"
+test_ok = "S3 कॉन्फ़िगरेशन टेस्ट सफल रहा! कनेक्शन काम कर रहा है।"
+test_timeout = "कनेक्शन टेस्ट 5 सेकंड बाद टाइम आउट हो गया। कृपया अपना एंडपॉइंट URL और नेटवर्क कनेक्शन जाँचें।"
+testing = "टेस्ट हो रहा है..."
+
+[settings.integrations.gdrive]
+active = "सक्रिय"
+active_for_uploads = "नए अपलोड के लिए सक्रिय"
+cached = "{time} को कैश किया गया"
+connect = "Google Drive कनेक्ट करें"
+connect_failed = "Google Drive कनेक्शन शुरू नहीं हो सका"
+connected_inactive = "कनेक्टेड है पर सक्रिय नहीं"
+connection_description = "Google Drive नए अपलोड आपके Drive में एक निजी Changlu फ़ोल्डर में रखता है। Changlu पर होस्ट किए गए और S3 के मौजूदा वीडियो अपने मौजूदा स्टोरेज का ही इस्तेमाल करते रहते हैं।"
+connection_title = "कनेक्शन"
+disconnect = "डिस्कनेक्ट करें"
+disconnect_failed = "Google Drive डिस्कनेक्ट नहीं हो सका"
+disconnected = "Google Drive डिस्कनेक्ट हो गया"
+drive_files = "Drive फ़ाइलें"
+finish_in_browser = "अपने ब्राउज़र में Google Drive कनेक्ट करना पूरा करें, फिर यहाँ लौटकर रीफ़्रेश करें।"
+not_connected = "कनेक्ट नहीं है"
+opening = "खुल रहा है..."
+refresh = "रीफ़्रेश करें"
+refreshing = "रीफ़्रेश हो रहा है..."
+remaining = "बाकी"
+set_active_failed = "सक्रिय स्टोरेज प्रोवाइडर अपडेट नहीं हो सका"
+storage = "स्टोरेज"
+test = "टेस्ट करें"
+test_failed = "Google Drive कनेक्शन टेस्ट विफल रहा"
+testing = "टेस्ट हो रहा है..."
+trash = "ट्रैश"
+updated = "{time} को अपडेट हुआ"
+use_drive = "Google Drive इस्तेमाल करें"
+use_s3 = "S3 इस्तेमाल करें"
+used = "{usage} इस्तेमाल हुआ"
+used_of = "{limit} में से {usage} इस्तेमाल हुआ"
+waiting = "इंतज़ार हो रहा है..."
+working = "Google Drive कनेक्शन काम कर रहा है"
+working_for = "{email} के लिए Google Drive कनेक्शन काम कर रहा है"
+
+[settings.automations]
+action_no_effect = "चुने गए ट्रिगर के लिए इस कार्रवाई का कोई असर नहीं होता।"
+add_action = "कार्रवाई जोड़ें"
+add_condition = "शर्त जोड़ें"
+auto_name_empty = "{trigger} ऑटोमेशन"
+browse = "ब्राउज़ करें"
+check_compatibility = "कम्पैटिबिलिटी जाँचें"
+compatibility_checked = "कम्पैटिबिलिटी जाँची गई: यह ऑटोमेशन अभी Changlu में नहीं चलता। सेव किए गए नियम Changlu CLI के लिए उपलब्ध रहते हैं। कोई कार्रवाई नहीं चलाई गई।"
+condition_never_matches = "चुने गए ट्रिगर के लिए यह शर्त कभी पूरी नहीं होती।"
+copy_link = "लिंक क्लिपबोर्ड पर कॉपी करें"
+dangerous = "Changlu CLI में यह ऑटोमेशन आपकी अनुमतियों से कमांड चलाता है या नेटवर्क अनुरोध भेजता है। सिर्फ़ भरोसेमंद वैल्यू इस्तेमाल करें।"
+delete = "हटाएँ"
+description = "नियम Changlu CLI के साथ साझा होते हैं। Changlu इन नियमों को सेव करता है, लेकिन अभी ऑटोमेशन नहीं चलाता।"
+empty_description = "एक क्लिक में शुरू करने के लिए नीचे कोई टेम्पलेट चुनें, या शुरुआत से अपना बनाएँ।"
+empty_title = "अभी कोई ऑटोमेशन नहीं"
+enabled = "चालू"
+match_all = "सभी शर्तें पूरी हों"
+match_any = "कोई भी शर्त पूरी हो"
+name = "नाम"
+new = "नया ऑटोमेशन"
+no_presets = "अभी कोई प्रीसेट नहीं है, पहले एडिटर में एक बनाएँ।"
+only_if = "सिर्फ़ तब चलाएँ जब"
+open_in_browser = "ब्राउज़र में खोलें"
+retry_save = "फिर से सेव करें"
+run_through_shell = "शेल के ज़रिए चलाएँ"
+save_failed = "ऑटोमेशन सेव नहीं हो सके। आपके बदलाव सेव नहीं हुए हैं।"
+start_from_scratch = "शुरुआत से बनाएँ"
+summary_empty = "{trigger} → अभी कोई कार्रवाई नहीं"
+templates_description = "एक क्लिक में तैयार ऑटोमेशन जोड़ें। बाद में कुछ भी बदलें।"
+templates_title = "टेम्पलेट"
+then = "फिर यह करें"
+title = "ऑटोमेशन"
+when = "जब यह हो"
+
+[settings.automations.status]
+disabled_saved = "बंद · सेव है"
+disabled_unsaved = "बंद · सेव नहीं है"
+enabled_saved = "चालू · सेव है"
+enabled_unsaved = "चालू · सेव नहीं है"
+
+[settings.automations.field]
+arguments = "आर्ग्युमेंट (स्पेस से अलग)"
+body = "बॉडी"
+body_template = "बॉडी टेम्पलेट (वैकल्पिक)"
+compression = "कम्प्रेशन"
+destination = "डेस्टिनेशन फ़ोल्डर (वैकल्पिक, खाली = प्रोजेक्ट फ़ोल्डर)"
+filename = "फ़ाइल नाम टेम्पलेट (वैकल्पिक)"
+folder = "फ़ोल्डर"
+format = "फ़ॉर्मैट"
+frame_rate = "फ़्रेम रेट"
+method = "मेथड"
+organization = "संगठन ID (वैकल्पिक)"
+preset = "प्रीसेट"
+program = "प्रोग्राम"
+resolution = "रेज़ोल्यूशन"
+source = "सोर्स"
+title = "शीर्षक"
+url = "URL"
+
+[settings.automations.placeholder]
+organization_id = "संगठन ID"
+project_folder = "प्रोजेक्ट फ़ोल्डर"
+window_title = "जैसे Slack"
+
+[settings.automations.clipboard]
+original = "ओरिजिनल कैप्चर"
+rendered = "एडिट की गई / रेंडर की गई"
+
+[settings.automations.target]
+area = "क्षेत्र"
+display = "डिस्प्ले"
+window = "विंडो"
+
+[settings.automations.compression]
+maximum = "अधिकतम"
+potato = "न्यूनतम"
+social = "सोशल"
+web = "वेब"
+
+[settings.automations.trigger.screenshot_taken]
+label = "स्क्रीनशॉट लेने पर"
+noun = "स्क्रीनशॉट"
+phrase = "स्क्रीनशॉट लिया गया"
+runs = "हर स्क्रीनशॉट पर चलता है।"
+
+[settings.automations.trigger.studio_finished]
+label = "Studio रिकॉर्डिंग खत्म होने पर"
+noun = "Studio रिकॉर्डिंग"
+phrase = "Studio रिकॉर्डिंग खत्म हुई"
+runs = "हर Studio रिकॉर्डिंग खत्म होने पर चलता है।"
+
+[settings.automations.trigger.instant_finished]
+label = "Instant रिकॉर्डिंग खत्म होने पर"
+noun = "Instant रिकॉर्डिंग"
+phrase = "Instant रिकॉर्डिंग खत्म हुई"
+runs = "हर Instant रिकॉर्डिंग खत्म होने पर चलता है।"
+
+[settings.automations.trigger.recording_started]
+label = "रिकॉर्डिंग शुरू होने पर"
+noun = "रिकॉर्डिंग शुरू"
+phrase = "रिकॉर्डिंग शुरू हुई"
+runs = "हर रिकॉर्डिंग शुरू होने पर चलता है।"
+
+[settings.automations.trigger.upload_completed]
+label = "अपलोड पूरा होने पर"
+noun = "अपलोड"
+phrase = "अपलोड पूरा हुआ"
+runs = "हर अपलोड पूरा होने पर चलता है।"
+
+[settings.automations.trigger.video_imported]
+label = "वीडियो इम्पोर्ट होने पर"
+noun = "इम्पोर्ट"
+phrase = "वीडियो इम्पोर्ट हुआ"
+runs = "हर वीडियो इम्पोर्ट होने पर चलता है।"
+
+[settings.automations.trigger.recording_deleted]
+label = "रिकॉर्डिंग डिलीट होने पर"
+noun = "डिलीट"
+phrase = "रिकॉर्डिंग डिलीट हुई"
+runs = "हर रिकॉर्डिंग डिलीट होने पर चलता है।"
+
+[settings.automations.action.copy_to_clipboard]
+label = "क्लिपबोर्ड पर कॉपी करें"
+noun = "क्लिपबोर्ड"
+short = "क्लिपबोर्ड पर कॉपी"
+
+[settings.automations.action.save_to_location]
+label = "किसी जगह पर सेव करें"
+noun = "फ़ोल्डर"
+short = "फ़ोल्डर में सेव"
+
+[settings.automations.action.export]
+label = "प्रोफ़ाइल के साथ एक्सपोर्ट करें"
+noun = "एक्सपोर्ट"
+short = "एक्सपोर्ट"
+
+[settings.automations.action.upload]
+label = "अपलोड + लिंक कॉपी करें"
+noun = "अपलोड"
+short = "अपलोड और लिंक कॉपी"
+
+[settings.automations.action.reveal]
+label = "फ़ाइल मैनेजर में दिखाएँ"
+noun = "दिखाएँ"
+short = "फ़ाइल मैनेजर में दिखाएँ"
+
+[settings.automations.action.open_file]
+label = "फ़ाइल खोलें"
+noun = "खोलें"
+short = "फ़ाइल खोलें"
+
+[settings.automations.action.ocr]
+label = "टेक्स्ट पहचानकर (OCR) क्लिपबोर्ड पर कॉपी करें"
+noun = "टेक्स्ट"
+short = "टेक्स्ट कॉपी (OCR)"
+
+[settings.automations.action.notify]
+label = "सूचना दिखाएँ"
+noun = "सूचना"
+short = "सूचित करें"
+
+[settings.automations.action.open_editor]
+label = "एडिटर खोलें"
+noun = "एडिटर"
+short = "एडिटर खोलें"
+
+[settings.automations.action.skip_editor]
+label = "एडिटर छोड़ें (हेडलेस)"
+noun = "एडिटर छोड़ें"
+short = "एडिटर छोड़ें"
+
+[settings.automations.action.apply_preset]
+label = "एडिटर प्रीसेट लागू करें"
+noun = "प्रीसेट"
+short = "प्रीसेट लागू करें"
+
+[settings.automations.action.run_command]
+label = "कमांड चलाएँ"
+noun = "कमांड"
+short = "कमांड चलाएँ"
+
+[settings.automations.action.webhook]
+label = "वेबहुक भेजें"
+noun = "वेबहुक"
+short = "वेबहुक भेजें"
+
+[settings.automations.action.delete_local_files]
+label = "लोकल फ़ाइलें डिलीट करें"
+noun = "डिलीट"
+short = "लोकल फ़ाइलें डिलीट करें"
+
+[settings.automations.condition]
+capture_target = "कैप्चर टारगेट है"
+duration_at_least = "अवधि कम से कम (सेकंड)"
+duration_at_most = "अवधि ज़्यादा से ज़्यादा (सेकंड)"
+organization = "संगठन है"
+recording_mode = "रिकॉर्डिंग मोड है"
+window_title = "विंडो के शीर्षक में शामिल है"
+
+[settings.automations.template.export_studio]
+description = "Studio रिकॉर्डिंग खत्म होते ही MP4 रेंडर करें।"
+name = "रिकॉर्डिंग खत्म होते ही अपने आप एक्सपोर्ट करें"
+
+[main]
+delete_recording_confirm = "क्या आप वाकई यह रिकॉर्डिंग हटाना चाहते हैं?"
+delete_screenshot_confirm = "क्या आप वाकई यह स्क्रीनशॉट हटाना चाहते हैं?"
+import_video = "वीडियो आयात करें…"
+
+[main.clean_capture]
+title = "अपना कैप्चर साफ़ रखें"
+
+[main.clip]
+add_to_project = "अपने मौजूदा प्रोजेक्ट में जोड़ें"
+record_new = "नई क्लिप रिकॉर्ड करें"
+
+[main.studio_layout]
+editor_layout = "लेआउट"
+framing = "कैमरा फ़्रेमिंग"
+framing_fill = "भरें"
+framing_relaxed = "विस्तृत"
+framing_fit = "पूरा फ़्रेम"
+at_playhead = "प्लेहेड की स्थिति पर लागू"
+side_by_side = "साथ-साथ"
+round = "गोल"
+square = "वर्ग"
+source = "मूल अनुपात"
+heading = "वीडियो लेआउट"
+pip = "पिक्चर-इन-पिक्चर"
+screen_left = "बाईं ओर स्क्रीन"
+camera_left = "बाईं ओर कैमरा"
+
+[main.device]
+camera = "कैमरा"
+fallback_camera = "कैमरा"
+heading = "अपना कैमरा और माइक्रोफ़ोन चुनें"
+microphone = "माइक्रोफ़ोन"
+no_camera = "कोई कैमरा नहीं"
+no_cameras = "कोई कैमरा नहीं मिला"
+no_matching_cameras = "कोई मिलता-जुलता कैमरा नहीं"
+no_matching_microphones = "कोई मिलता-जुलता माइक्रोफ़ोन नहीं"
+no_microphone = "कोई माइक्रोफ़ोन नहीं"
+no_microphones = "कोई माइक्रोफ़ोन नहीं मिला"
+system_audio = "सिस्टम ऑडियो"
+
+[main.device.access]
+allow_access = "एक्सेस दें"
+camera_denied = "Changlu आपका कैमरा इस्तेमाल नहीं कर सकता। इसे सिस्टम सेटिंग्स में चालू करें।"
+camera_needed = "आपका कैमरा इस्तेमाल करने के लिए Changlu को आपकी अनुमति चाहिए।"
+microphone_denied = "Changlu आपका माइक्रोफ़ोन इस्तेमाल नहीं कर सकता। इसे सिस्टम सेटिंग्स में चालू करें।"
+microphone_needed = "आपका माइक्रोफ़ोन इस्तेमाल करने के लिए Changlu को आपकी अनुमति चाहिए।"
+open_system_settings = "सिस्टम सेटिंग्स खोलें"
+turn_on_in_settings = "सेटिंग्स में चालू करें"
+
+[main.device.format]
+apply_failed = "डिवाइस फ़ॉर्मैट लागू नहीं हो सका: {error}"
+applying = "फ़ॉर्मैट लागू हो रहा है..."
+available = "उपलब्ध: {format}"
+camera_changed = "कैमरा बदल गया या डिस्कनेक्ट हो गया। इसकी फ़ॉर्मैट सेटिंग्स फिर से खोलें।"
+channels = { one = "{count} चैनल", other = "{count} चैनल" }
+current = "मौजूदा: {format}"
+default = "डिफ़ॉल्ट"
+loading = "फ़ॉर्मैट लोड हो रहे हैं..."
+mono = "मोनो"
+preferred = "पसंदीदा फ़ॉर्मैट"
+save_failed = "पसंदीदा डिवाइस फ़ॉर्मैट सहेजा नहीं जा सका। फिर से कोशिश करें।"
+stereo = "स्टीरियो"
+
+[main.device.pill]
+allow = "अनुमति दें"
+allow_in_settings = "सेटिंग्स में अनुमति दें"
+asking = "पूछ रहा है…"
+not_connected = "कनेक्ट नहीं है"
+off = "बंद"
+on = "चालू"
+
+[main.error]
+camera_only_needs_camera = "सिर्फ़ कैमरा रिकॉर्डिंग के लिए कोई कैमरा चुना होना ज़रूरी है।"
+camera_unavailable = "चुना गया कैमरा उपलब्ध नहीं है। उसे फिर से कनेक्ट करें या कोई दूसरा कैमरा चुनें।"
+copy = "त्रुटि कॉपी करें"
+devices_not_ready = "रिकॉर्डिंग डिवाइस तैयार नहीं हैं। रिकॉर्डर खोलें और फिर से कोशिश करें।"
+microphone_unavailable = "चुना गया माइक्रोफ़ोन “{name}” उपलब्ध नहीं है। उसे फिर से कनेक्ट करें या कोई दूसरा माइक्रोफ़ोन चुनें।"
+title = "कुछ गड़बड़ हो गई"
+
+[main.header]
+changelog = "चेंजलॉग"
+help = "सहायता और टूर"
+recordings = "रिकॉर्डिंग"
+screenshots = "स्क्रीनशॉट"
+settings = "सेटिंग्स"
+teleprompter = "टेलीप्रॉम्प्टर"
+
+[main.library]
+clips = { one = "{count} क्लिप", other = "{count} क्लिप" }
+copy_screenshot_failed = "स्क्रीनशॉट कॉपी नहीं हो सका"
+import_recordings = "इम्पोर्ट करें"
+import_screenshots = "इमेज इम्पोर्ट करें"
+importing = "इम्पोर्ट हो रहा है"
+no_matching_recordings = "कोई मिलती-जुलती रिकॉर्डिंग नहीं"
+no_matching_screenshots = "कोई मिलता-जुलता स्क्रीनशॉट नहीं"
+no_recordings = "अभी कोई रिकॉर्डिंग नहीं"
+no_screenshots = "अभी कोई स्क्रीनशॉट नहीं"
+recordings_description = "आपकी स्क्रीन रिकॉर्डिंग यहाँ दिखेंगी। शुरू करने के लिए रिकॉर्डिंग शुरू करें!"
+screenshots_description = "आपके स्क्रीनशॉट यहाँ दिखेंगे। शुरू करने के लिए एक स्क्रीनशॉट लें!"
+view_all_recordings = "सभी रिकॉर्डिंग देखें"
+view_all_screenshots = "सभी स्क्रीनशॉट देखें"
+
+[main.mic_warning]
+body = "इस रिकॉर्डिंग में आपकी आवाज़ शामिल नहीं होगी। कोई माइक्रोफ़ोन चुनें, या उसके बिना जारी रखें।"
+dont_show_again = "दोबारा न दिखाएँ"
+record_without = "बिना माइक्रोफ़ोन के रिकॉर्ड करें"
+save_failed = "आपकी पसंद सहेजी नहीं जा सकी। फिर से कोशिश करें या बॉक्स को अनचेक रहने दें।"
+title = "कोई माइक्रोफ़ोन नहीं मिला"
+
+[main.mode]
+info_tooltip = "रिकॉर्डिंग मोड की जानकारी"
+
+[main.mode.header]
+instant = "Instant मोड"
+screenshot = "स्क्रीनशॉट मोड"
+studio = "Studio मोड"
+
+[main.mode.hover]
+instant = "Instant मोड"
+instant_description = "रेंडरिंग की ज़रूरत नहीं: रिकॉर्ड करते-करते अपलोड होता है, ताकि रोकते ही आप लिंक शेयर कर सकें।"
+quality_settings = "क्वालिटी सेटिंग्स"
+screenshot = "स्क्रीनशॉट मोड"
+screenshot_description = "स्टिल इमेज कैप्चर करें और उन पर एनोटेशन जोड़ें।"
+studio = "Studio मोड"
+studio_description = "आपके कंप्यूटर पर सहेजता है और रोकने पर एडिटर खोलता है। रिकॉर्डिंग क्वालिटी सेटिंग्स में चुनें।"
+
+[main.mode.info]
+current = "मौजूदा"
+title = "रिकॉर्डिंग मोड"
+
+[main.mode.name]
+instant = "Instant"
+screenshot = "स्क्रीनशॉट"
+studio = "Studio"
+
+[main.plan]
+commercial = "कमर्शियल"
+personal = "पर्सनल"
+
+[main.recording]
+cancel = "रिकॉर्डिंग रद्द करें"
+paused_notice = "रिकॉर्डिंग रुकी हुई है। फिर से शुरू करने से पहले Changlu छिप जाएगा।"
+resume = "फिर से शुरू करें"
+starting = "शुरू हो रहा है..."
+starts_in = "रिकॉर्डिंग {remaining} सेकंड में शुरू होगी"
+stop = "रिकॉर्डिंग रोकें"
+stopping = "रोका जा रहा है..."
+
+[main.recovery]
+discard = "हटाएँ"
+duration_minutes = "~{minutes} मिनट"
+duration_minutes_seconds = "~{minutes} मिनट {seconds} सेकंड"
+duration_seconds = "~{seconds} सेकंड"
+recover = "रिकवर करें"
+segments = { one = "{count} सेगमेंट", other = "{count} सेगमेंट" }
+segments_with_duration = { one = "{count} सेगमेंट · {duration}", other = "{count} सेगमेंट · {duration}" }
+title = "अधूरी रिकॉर्डिंग"
+
+[main.recovery.error]
+nothing_saved = "यह रिकॉर्डिंग रुकने से पहले कोई वीडियो सेव नहीं हुआ, इसलिए रिकवर करने के लिए कुछ नहीं है। इसकी फ़ाइलें अब भी {path} में हैं।"
+rebuild_failed = "Changlu इस रिकॉर्डिंग को दोबारा नहीं बना सका ({error})। कुछ भी डिलीट नहीं हुआ, और मूल फ़ाइलें {path} में हैं।"
+storage = "इस रिकॉर्डिंग को रिकवर करने के लिए पर्याप्त खाली जगह नहीं है ({error})। कुछ जगह खाली करें और फिर से रिकवर करें दबाएँ। कुछ भी डिलीट नहीं हुआ, और फ़ाइलें {path} में हैं।"
+
+[main.storage]
+blocked = "आपकी रिकॉर्डिंग ड्राइव पर सिर्फ़ {available} GB खाली है। रिकॉर्ड करने से पहले जगह खाली करें, ताकि कम से कम 512 MB उपलब्ध हो।"
+can_start = "आपकी रिकॉर्डिंग ड्राइव पर सिर्फ़ {available} GB खाली है। स्टोरेज बहुत कम होने पर Changlu आपकी रिकॉर्डिंग सुरक्षित रखते हुए अपने-आप रुक जाएगा।"
+check_failed = "रिकॉर्डिंग स्टोरेज की जाँच नहीं हो सकी: {error}"
+record_anyway = "फिर भी रिकॉर्ड करें"
+title = "स्टोरेज कम है"
+
+[main.target]
+area = "क्षेत्र"
+camera_only = "सिर्फ़ कैमरा"
+choose_display = "डिस्प्ले चुनें"
+choose_window = "विंडो चुनें"
+display = "डिस्प्ले"
+heading = "कैप्चर का स्रोत चुनें"
+no_displays = "कोई डिस्प्ले नहीं मिला"
+no_matching_displays = "कोई मिलता-जुलता डिस्प्ले नहीं"
+no_matching_windows = "कोई मिलती-जुलती विंडो नहीं"
+no_windows = "कोई विंडो नहीं मिली"
+window = "विंडो"
+
+[controls]
+disk_full_resume = "फिर से शुरू करने के लिए डिस्क में जगह कम है। जगह खाली करके फिर कोशिश करें, या सहेजने के लिए रोकें दबाएँ।"
+low_storage = "स्टोरेज कम है। आपकी रिकॉर्डिंग सहेजने के लिए Changlu जल्द ही रुक जाएगा।"
+paused_for_sleep = "आपका Mac स्लीप में चला गया, इसलिए रिकॉर्डिंग रोक दी गई। तैयार होने पर फिर से शुरू करें, या सहेजने के लिए रोकें दबाएँ।"
+
+[controls.confirm]
+delete = "हटाएँ"
+delete_message = "क्या आप वाकई रिकॉर्डिंग हटाना चाहते हैं?"
+delete_title = "हटाने की पुष्टि करें"
+restart = "रीस्टार्ट करें"
+restart_message = "क्या आप वाकई रिकॉर्डिंग रीस्टार्ट करना चाहते हैं? मौजूदा रिकॉर्डिंग हटा दी जाएगी।"
+restart_title = "रीस्टार्ट की पुष्टि करें"
+
+[controls.pause]
+pause = "रिकॉर्डिंग पॉज़ करें"
+pausing = "रिकॉर्डिंग पॉज़ हो रही है…"
+resume = "रिकॉर्डिंग फिर से शुरू करें"
+resuming = "रिकॉर्डिंग फिर से शुरू हो रही है…"
+unconfirmed = "कैप्चर की स्थिति पक्की नहीं है। रोकें इस्तेमाल करें।"
+
+[controls.stop]
+error = "त्रुटि"
+paused = "पॉज़"
+pausing = "पॉज़…"
+resuming = "फिर शुरू…"
+saving = "सहेज रहा…"
+starting = "शुरू हो रहा"
+
+[controls.marker]
+add = "मार्कर जोड़ें"
+
+[camera]
+waiting_title = "कैमरा एक्सेस का इंतज़ार है"
+
+[camera.effects]
+blur_message = "आपका कैमरा धुंधला नहीं किया गया है।"
+blur_title = "बैकग्राउंड ब्लर उपलब्ध नहीं"
+both_message = "आपका कैमरा न धुंधला है, न मिरर किया गया है।"
+both_title = "कैमरा इफ़ेक्ट उपलब्ध नहीं"
+mirror_message = "आपके कैमरे का प्रीव्यू मिरर नहीं किया गया है।"
+mirror_title = "मिरर उपलब्ध नहीं"
+skin_smoothing_message = "आपके कैमरा प्रीव्यू पर रीटच लागू नहीं है।"
+skin_smoothing_title = "त्वचा स्मूदिंग उपलब्ध नहीं है"
+
+[camera.issue]
+access_message = "सिस्टम सेटिंग्स में Changlu को अपना कैमरा इस्तेमाल करने देने के लिए क्लिक करें।"
+access_title = "कैमरा एक्सेस ज़रूरी है"
+generic = "चुना गया कैमरा शुरू नहीं हो सका। कोई दूसरा कैमरा चुनें या इसे फिर से कनेक्ट करें।"
+invalid_format = "इस कैमरे ने कोई इस्तेमाल लायक कैप्चर फ़ॉर्मैट नहीं बताया।"
+not_found = "यह कैमरा अब उपलब्ध नहीं है। जाँचें कि यह कनेक्ट है और सिस्टम की अनुमतियों में इसकी अनुमति है।"
+start_failed = "सिस्टम यह कैमरा शुरू नहीं कर सका। हो सकता है यह उपलब्ध न हो या कोई दूसरा ऐप इसे इस्तेमाल कर रहा हो।"
+timeout = "इस कैमरे से कोई फ़्रेम नहीं मिला। हो सकता है यह बंद, डिस्कनेक्ट या ढका हुआ हो, या कोई दूसरा ऐप इसे इस्तेमाल कर रहा हो।"
+unavailable_title = "कैमरा उपलब्ध नहीं"
+
+[camera.blur]
+light = "हल्का"
+heavy = "तेज़"
+cutout = "कटआउट"
+
+[onboarding.customize]
+footer = "इनमें से कुछ भी आप कभी भी सेटिंग्स में बदल सकते हैं"
+subtitle = "कीबोर्ड शॉर्टकट से लेकर स्टोरेज तक, सब कुछ अपने हिसाब से बदलें। Changlu आपके काम करने के तरीके के अनुसार ढल जाता है।"
+title = "Changlu को अपना बनाएँ"
+
+[onboarding.customize.preferences]
+description = "FPS, क्वालिटी, काउंटडाउन टाइमर, कर्सर इफ़ेक्ट और बहुत कुछ"
+title = "रिकॉर्डिंग की पसंद"
+
+[onboarding.customize.shortcuts]
+title = "कीबोर्ड शॉर्टकट"
+description = "रकरग शर करन, कछ समय क लए रकन और समप करन क गबल शरकट"
+
+[onboarding.demo]
+background = "बैकग्राउंड"
+copied = "कॉपी हो गया!"
+copied_to_clipboard = "क्लिपबोर्ड पर कॉपी हो गया"
+copy = "कॉपी करें"
+editor = "Changlu एडिटर"
+export = "एक्सपोर्ट करें"
+export_complete = "एक्सपोर्ट पूरा हुआ!"
+exporting = "एक्सपोर्ट हो रहा है..."
+save = "सहेजें"
+start_recording = "रिकॉर्डिंग शुरू करें"
+stopped = "रुक गया"
+style = "स्टाइल"
+link_ready = "आपक Mac पर सहज गय"
+
+[onboarding.demo.steps]
+beautify = "सजाएँ"
+edit = "एडिट करें"
+record = "रिकॉर्ड करें"
+select_area = "क्षेत्र चुनें"
+stop = "रोकें"
+share_link = "नरत कर"
+
+[onboarding.error]
+save_progress = "ऑनबोर्डिंग की प्रगति सहेजी नहीं जा सकी। कृपया फिर से कोशिश करें।"
+save_sound = "साउंड की पसंद सहेजी नहीं जा सकी।"
+
+[onboarding.faq]
+subtitle = "शुरू करने के लिए जो कुछ जानना ज़रूरी है।"
+title = "अक्सर पूछे जाने वाले सवाल"
+source = "GitHub पर सत दख ↗"
+
+[onboarding.faq.free]
+answer = "ह। यह मफ और ओपन सर (AGPL-3.0) ह, बन खत और बन सशल यजनओ क।"
+question = "क Changlu मफ ह?"
+
+[onboarding.faq.sharing]
+question = "एक्सपोर्ट कैसे करें?"
+answer = "एडटर स MP4 य GIF नरत कर, य इस कपबर पर कप कर, फर कह भ भज।"
+
+[onboarding.faq.shortcuts]
+answer = "अपने सभी कीबोर्ड शॉर्टकट बदलने के लिए कभी भी सेटिंग्स → शॉर्टकट पर जाएँ।"
+question = "क्या मैं बाद में अपने शॉर्टकट बदल सकता हूँ?"
+
+[onboarding.faq.storage]
+question = "मेरी रिकॉर्डिंग कहाँ सहेजी जाती हैं?"
+answer = "रिकॉर्डिंग इस Mac पर सहेजी जाती हैं और स्थानीय मॉडल यहीं चलते हैं। क्लाउड पहचान या AI प्रोसेसिंग चालू करने पर संबंधित सामग्री आपके चुने हुए सेवा प्रदाता को भेजी जाती है। मीडिया खोजने के लिए इंटरनेट चाहिए। रिकॉर्डिंग का फ़ोल्डर सेटिंग्स → सामान्य में बदलें।"
+
+[onboarding.modes.instant]
+description = "आपकी रिकॉर्डिंग कैप्चर के साथ-साथ अपलोड होती है। रिकॉर्डिंग रोकें और बिना इंतज़ार तुरंत शेयर करने लायक लिंक पाएँ।"
+feature_1 = "तुरंत शेयर करने लायक लिंक"
+feature_2 = "बैकग्राउंड में अपलोड"
+feature_3 = "AI ट्रांसक्रिप्शन और सारांश"
+feature_4 = "ब्राउज़र में प्लेबैक"
+tagline = "सेकंडों में रिकॉर्ड करें और शेयर करें"
+title = "Instant मोड"
+
+[onboarding.modes.screenshot]
+description = "एक ही हॉटकी से स्क्रीनशॉट लें, एनोटेशन और सुंदर बैकग्राउंड जोड़ें, फिर तुरंत शेयर या कॉपी करें।"
+feature_1 = "हॉटकी से तुरंत कैप्चर"
+feature_2 = "एनोटेशन और ड्रॉइंग टूल"
+feature_3 = "सुंदर बैकग्राउंड"
+feature_4 = "कॉपी करें, सहेजें या शेयर करें"
+tagline = "तुरंत कैप्चर करें और सजाएँ"
+title = "स्क्रीनशॉट मोड"
+
+[onboarding.modes.studio]
+description = "पूरी क्वालिटी में लोकल रिकॉर्ड करें, फिर बिल्ट-इन एडिटर से बैकग्राउंड, पैडिंग, कर्सर इफ़ेक्ट और बहुत कुछ जोड़ें।"
+feature_1 = "पूरी क्वालिटी में लोकल रिकॉर्डिंग"
+feature_2 = "बिल्ट-इन एडिटर और इफ़ेक्ट"
+feature_3 = "कस्टम बैकग्राउंड और पैडिंग"
+feature_4 = "एक क्लिक में MP4 या GIF एक्सपोर्ट करें"
+tagline = "रिकॉर्ड करें, फिर सीधे एक्सपोर्ट करें"
+title = "रिकॉर्ड, एडिट, एक्सपोर्ट"
+
+[onboarding.nav]
+back = "←  वापस"
+continue_to_cap = "Changlu पर जारी रखें"
+keyboard_hint = "Enter ↵ दबाएँ या ← → तीर कुंजियों का इस्तेमाल करें"
+next = "जारी रखें"
+permissions_needed = "जारी रखने के लिए ज़रूरी अनुमतियाँ दें"
+relaunch = "Changlu फिर से खोलें"
+skip = "टूर छोड़ें"
+start = "Changlu इस्तेमाल करना शुरू करें"
+
+[onboarding.welcome]
+click_or_press = "यहाँ क्लिक करें, या दबाएँ"
+get_started = "शुरू करें"
+space_key = "स्पेस"
+tagline = "सदर सन रकरग, ज आपक Mac पर ह रहत ह।"
+
+[menu.update]
+badge_progress = "v{version} · {percent}%"
+badge_version = "v{version}"
+check = "अपडेट जाँचें"
+download = "अपडेट डाउनलोड करें…"
+checking = "अपडेट जाँच रहे हैं…"
+downloading = "अपडेट डाउनलोड हो रहा है…"
+restart = "अपडेट करने के लिए रीस्टार्ट करें…"
+
+[settings.general.updates.download_policy]
+auto = "स्वचालित"
+description = "चुनें कि Changlu अपडेट स्वचालित रूप से डाउनलोड करे या नहीं।"
+label = "अपडेट डाउनलोड"
+manual = "पहले पूछें"
+never = "कभी नहीं"
+
+[auth]
+sign_in_failed = "साइन इन विफल रहा"
+
+[diagnostics]
+already_running = "एक डायग्नोस्टिक पहले से चल रहा है।"
+mode_both = "दोनों"
+
+[diagnostics.error]
+create_folder = "डायग्नोस्टिक फ़ोल्डर नहीं बन सका: {error}"
+exited = "सेल्फ़-टेस्ट {status} के साथ बंद हुआ"
+no_output = "सेल्फ़-टेस्ट से कोई आउटपुट स्ट्रीम नहीं मिली"
+serialize = "रिपोर्ट सीरियलाइज़ नहीं हो सकी: {error}"
+start_failed = "{program} शुरू नहीं हो सका: {error}"
+upload_logs = "लॉग अपलोड नहीं हो सके: {error}"
+upload_status = "अपलोड विफल, स्टेटस: {status}"
+wait_failed = "सेल्फ़-टेस्ट के पूरा होने का इंतज़ार नहीं हो सका: {error}"
+write_failed = "{path} नहीं लिखा जा सका: {error}"
+
+[diagnostics.stage]
+analyzing = "रिकॉर्डिंग का विश्लेषण हो रहा है..."
+analyzing_instant = "Instant रिकॉर्डिंग का विश्लेषण हो रहा है..."
+analyzing_studio = "Studio रिकॉर्डिंग का विश्लेषण हो रहा है..."
+cancelling = "रद्द हो रहा है..."
+collecting = "सिस्टम जानकारी इकट्ठा हो रही है..."
+done = "सिंक टेस्ट पूरा हो रहा है..."
+exporting = "रिकॉर्डिंग एक्सपोर्ट हो रही है..."
+exporting_instant = "Instant रिकॉर्डिंग एक्सपोर्ट हो रही है..."
+exporting_studio = "Studio रिकॉर्डिंग एक्सपोर्ट हो रही है..."
+finalizing = "रिकॉर्डिंग पूरी की जा रही है..."
+finalizing_instant = "Instant रिकॉर्डिंग पूरी की जा रही है..."
+finalizing_studio = "Studio रिकॉर्डिंग पूरी की जा रही है..."
+pattern = "टेस्ट पैटर्न चल रहा है..."
+pattern_instant = "टेस्ट पैटर्न चल रहा है (Instant)..."
+pattern_studio = "टेस्ट पैटर्न चल रहा है (Studio)..."
+preparing = "टेस्ट की तैयारी हो रही है..."
+preparing_instant = "Instant टेस्ट की तैयारी हो रही है..."
+preparing_studio = "Studio टेस्ट की तैयारी हो रही है..."
+recording = "टेस्ट रिकॉर्ड हो रहा है..."
+recording_instant = "Instant टेस्ट रिकॉर्ड हो रहा है..."
+recording_studio = "Studio टेस्ट रिकॉर्ड हो रहा है..."
+starting = "डायग्नोस्टिक शुरू हो रहा है..."
+
+[dialog]
+no_microphone_body = "इस रिकॉर्डिंग में आपकी आवाज़ शामिल नहीं होगी।"
+open_recording_failed = "यह रिकॉर्डिंग नहीं खुल सकी: {error}"
+
+[dialog.capture]
+approve_shortcut = "रिकॉर्डिंग शॉर्टकट को मंज़ूरी दें, या Changlu Stop ट्रे आइकन दिखने पर उसे सक्रिय करें। रिकॉर्डिंग अभी शुरू नहीं हुई है।"
+area_unavailable = "चुना गया क्षेत्र बदल गया है या अब उपलब्ध नहीं है। इसे फिर से चुनें।"
+camera_needs_x11 = "Linux पर Instant कैमरा ओवरले के लिए X11 डेस्कटॉप चाहिए"
+camera_notice = "Changlu अपना कैमरा प्रीव्यू और रिकॉर्डिंग कंट्रोल छिपा देगा। चुना गया कैमरा एक अलग, एडिट करने लायक ट्रैक के रूप में रिकॉर्ड होता रहेगा।"
+camera_notice_instant = "Changlu अपना प्रीव्यू और कंट्रोल छिपा देगा। चुना गया कैमरा चुने गए आकार और इफ़ेक्ट के साथ अपने प्रीव्यू की जगह पर दिखेगा। पूरा प्रीव्यू कैप्चर क्षेत्र के अंदर रखें। Changlu खोलने पर कंट्रोल दिखाने से पहले यह Instant रिकॉर्डिंग रुक जाएगी।"
+camera_outside_area = "Instant रिकॉर्डिंग शुरू करने से पहले पूरा कैमरा प्रीव्यू कैप्चर क्षेत्र के अंदर ले जाएँ"
+camera_preview_closed = "Instant रिकॉर्डिंग से पहले चुने गए कैमरा का प्रीव्यू खोलें"
+cleanup_incomplete = "रिकॉर्डिंग की सफ़ाई अधूरी है: {error}। नई रिकॉर्डिंग रोकी गई है।"
+devices_changed = "चुने गए डिवाइस बदल गए। नए रिकॉर्डिंग इनपुट की पुष्टि के लिए फिर से शुरू करें।"
+devices_changed_before_start = "रिकॉर्डिंग शुरू होने से पहले चुने गए डिवाइस बदल गए। इनपुट की पुष्टि के लिए फिर से शुरू करें।"
+shortcut_conflict = "Ctrl+Shift+F9 किसी दूसरे Changlu एक्शन को दिया गया है। रिकॉर्ड करने से पहले वह शॉर्टकट बदलें।"
+shortcut_description = "यह Changlu रिकॉर्डिंग शुरू करें या रोकें"
+shortcut_hint = "शुरू करने के लिए {shortcut} दबाकर छोड़ें। रोकने के लिए वही शॉर्टकट इस्तेमाल करें। यह अस्थायी शॉर्टकट आपकी सेटिंग्स नहीं बदलता।"
+tray_stop_hint = "शुरू करने के लिए Changlu Stop ट्रे आइकन सक्रिय करें। रोकने के लिए वही आइकन फिर से सक्रिय करें। जब तक आप उस कंट्रोल का इस्तेमाल नहीं करते, रिकॉर्डिंग शुरू नहीं होगी।"
+window_unavailable = "चुनी गई विंडो अब उपलब्ध नहीं है। इसे फिर से चुनें।"
+
+[dialog.clipboard]
+copy_file = "फ़ाइल क्लिपबोर्ड पर कॉपी नहीं हो सकी: {error}"
+copy_file_failed = "फ़ाइल क्लिपबोर्ड पर कॉपी नहीं हो सकी"
+copy_image = "इमेज क्लिपबोर्ड पर कॉपी नहीं हो सकी: {error}"
+copy_image_failed = "इमेज क्लिपबोर्ड पर कॉपी नहीं हो सकी"
+not_a_file = "क्लिपबोर्ड पर सिर्फ़ फ़ाइलें कॉपी की जा सकती हैं"
+unavailable = "क्लिपबोर्ड उपलब्ध नहीं है"
+unavailable_error = "क्लिपबोर्ड उपलब्ध नहीं है: {error}"
+
+[dialog.delete_recording]
+already_deleting = "यह रिकॉर्डिंग पहले से डिलीट हो रही है।"
+close_failed = "एडिटर बंद नहीं हो सका: {error}"
+editor_changed = "डिलीट की पुष्टि के दौरान एडिटर बदल गया। रिकॉर्डिंग डिलीट नहीं हुई।"
+editor_closed = "एडिटर पहले ही बंद हो चुका है। रिकॉर्डिंग डिलीट नहीं हुई।"
+failed = "रिकॉर्डिंग डिलीट नहीं हो सकी: {error}"
+failed_title = "रिकॉर्डिंग डिलीट नहीं हो सकी"
+finishing_body = "यह डिलीट पूरा करने से पहले Changlu रिकॉर्डिंग की सफ़ाई पूरी होने का इंतज़ार कर रहा है।"
+finishing_title = "डिलीट अभी पूरा हो रहा है"
+in_use = "यह रिकॉर्डिंग अभी इस्तेमाल में है। इसका अपलोड पूरा या रद्द करें और फिर कोशिश करें: {error}"
+outside_library = "यह रिकॉर्डिंग रिकॉर्डिंग लाइब्रेरी से बाहर है। इसकी फ़ाइलें नहीं बदली गईं।"
+recording_active = "यह प्रोजेक्ट डिलीट करने से पहले रिकॉर्डिंग पूरी या रद्द करें।"
+retained_title = "रिकॉर्डिंग रखी गई"
+
+[dialog.file]
+audio_filter = "ऑडियो"
+busy = "एक फ़ाइल डायलॉग पहले से खुला है। दोबारा कोशिश करने से पहले उसे पूरा या रद्द करें।"
+export_filter = "एक्सपोर्ट"
+failed = "फ़ाइल डायलॉग पूरा नहीं हो सका: {error}"
+images_filter = "इमेज"
+unavailable_title = "फ़ाइल डायलॉग उपलब्ध नहीं है"
+unconfirmed = "Changlu पुष्टि नहीं कर सका कि फ़ाइल डायलॉग बंद हुआ। बचे हुए फ़ाइल डायलॉग बंद करें और दोबारा कोशिश करने से पहले Changlu रीस्टार्ट करें।"
+
+[dialog.mode_select]
+instant = "लिंक से तुरंत शेयर करें। रिकॉर्ड करते समय ही अपलोड होता है।"
+screenshot = "तुरंत स्क्रीनशॉट लें और उन पर एनोटेशन जोड़ें।"
+studio = "बाद में एडिट करने के लिए सबसे अच्छी क्वालिटी में लोकल रिकॉर्डिंग।"
+subtitle = "चुनें कि आप अपनी स्क्रीन कैसे कैप्चर करना चाहते हैं"
+title = "रिकॉर्डिंग मोड चुनें"
+
+[dialog.storage]
+stopped_kept = "स्टोरेज कम होने की वजह से रिकॉर्डिंग रुक गई। आपकी रिकॉर्डिंग फ़ाइलें रखी गई हैं। जगह खाली करें, फिर नीचे रिकॉर्डिंग रिकवर करें।"
+stopped_saved = "स्टोरेज कम होने की वजह से रिकॉर्डिंग रुक गई। आपकी रिकॉर्डिंग सहेज ली गई है।"
+stopping = "स्टोरेज कम है। आपकी रिकॉर्डिंग रोककर सहेजी जा रही है…"
+
+[dialog.teleprompter]
+hidden = "यह विंडो Changlu रिकॉर्डिंग में नहीं दिखती"
+paused = "रिकॉर्डिंग के साथ स्क्रॉलिंग रुकी है"
+placeholder = "अपनी स्क्रिप्ट पेस्ट करें या लिखें…"
+words_per_minute = "{wpm} शब्द/मिनट"
+
+[import]
+error_title = "इम्पोर्ट त्रुटि"
+image_failed = "इमेज इम्पोर्ट नहीं हो सकी: {error}"
+unsupported = "यह मीडिया फ़ाइल समर्थित नहीं है।"
+video_failed = "वीडियो इम्पोर्ट नहीं हो सका: {error}"
+
+[import.filter]
+image = "इमेज फ़ाइलें"
+media = "मीडिया फ़ाइलें"
+video = "वीडियो फ़ाइलें"
+
+[import.progress]
+analyzing = "वीडियो फ़ाइल का विश्लेषण हो रहा है..."
+complete = "इम्पोर्ट पूरा हुआ!"
+converting = "वीडियो कन्वर्ट हो रहा है... {percent}%"
+image = "इमेज इम्पोर्ट हो रही है..."
+metadata = "प्रोजेक्ट मेटाडेटा बन रहा है..."
+starting = "कन्वर्ज़न शुरू हो रहा है..."
+
+[overlay]
+display_fallback = "डिस्प्ले {id}"
+countdown_title = "रिकॉर्डिंग काउंटडाउन"
+countdown_body = "“रिकॉर्डिंग शुरू करें” दबाने के बाद रिकॉर्डिंग शुरू होने से पहले कुछ सेकंड इंतज़ार करें।"
+
+[overlay.area]
+split_ratio = "5:4 · विभाजित"
+draw = "एक क्षेत्र बनाएँ"
+free_ratio = "फ़्री"
+hint = "क्षेत्र चुनने के लिए क्लिक करके खींचें"
+minimum_size = "न्यूनतम साइज़ {width} x {height} है"
+too_small = "{width} x {height} बहुत छोटा है"
+more_ratios_title = "और आस्पेक्ट रेशियो"
+more_ratios_body = "क्षेत्र को 4:3, 9:16 या 21:9 जैसे अनुपात पर लॉक करें।"
+reset_title = "चयन रीसेट करें"
+reset_body = "क्षेत्र हटाएँ ताकि आप नया बना सकें।"
+fill_title = "पूरा डिस्प्ले भरें"
+fill_body = "अनुपात बनाए रखते हुए क्षेत्र को पूरे डिस्प्ले तक बढ़ाएँ।"
+fit_window_hint = "या क्षेत्र को किसी विंडो के बराबर करने के लिए उस विंडो पर क्लिक करें"
+drag_to_move = "खिसकाने के लिए खींचें"
+locked = "लॉक है"
+lock_title = "क्षेत्र लॉक करें"
+lock_body = "इस क्षेत्र को अगली बार के लिए रखें, और गलती से खींचने पर इसे बदलने से रोकें।"
+lock_needs_area = "पहले एक क्षेत्र बनाएँ, फिर उसे लॉक करें।"
+unlock_title = "क्षेत्र अनलॉक करें"
+unlock_body = "क्षेत्र को फिर से खिसकाने, उसका साइज़ बदलने या नया बनाने दें।"
+locked_title = "क्षेत्र लॉक है"
+locked_body = "अनलॉक करने के लिए क्लिक करें, ताकि इसे खिसकाया, इसका साइज़ बदला या फिर से बनाया जा सके।"
+
+[overlay.camera_only]
+description = "सिर्फ़ अपने कैमरा और माइक्रोफ़ोन से रिकॉर्ड करें"
+select_camera = "कृपया एक कैमरा चुनें"
+
+[overlay.device]
+camera_allow = "कैमरा एक्सेस की अनुमति दें…"
+camera_turn_on = "सेटिंग्स में कैमरा एक्सेस चालू करें…"
+microphone_allow = "माइक्रोफ़ोन एक्सेस की अनुमति दें…"
+microphone_turn_on = "सेटिंग्स में माइक्रोफ़ोन एक्सेस चालू करें…"
+
+[overlay.start]
+start_recording = "रिकॉर्डिंग शुरू करें"
+
+[overlay.window]
+size_title = "विंडो का आकार बदलें"
+size_body = "रिकॉर्ड करने से पहले विंडो को किसी अनुपात या सटीक आकार में बदलें।"
+size_needs_accessibility_title = "आकार बदलने के लिए ऐक्सेसिबिलिटी ज़रूरी है"
+size_needs_accessibility_body = "दूसरे ऐप्स की विंडो का आकार बदलने के लिए सिस्टम सेटिंग्स में Changlu के लिए ऐक्सेसिबिलिटी चालू करें।"
+size_unavailable_title = "आकार बदलना उपलब्ध नहीं है"
+size_unavailable_body = "Wayland ऐप्स को दूसरे ऐप्स की विंडो का आकार बदलने नहीं देता।"
+focus_title = "फ़ोकस मोड"
+focus_on = "सिर्फ़ यही विंडो रिकॉर्ड होगी"
+focus_off = "स्क्रीन क्षेत्र रिकॉर्ड होगा"
+focus_enable = "फ़ोकस मोड चालू करें"
+focus_disable = "फ़ोकस मोड बंद करें"
+focus_body = "सिर्फ़ इस विंडो के अंदर की चीज़ें रिकॉर्ड होती हैं। दूसरी विंडो, चाहे वे इसके ऊपर हों, और आपकी बाकी स्क्रीन वीडियो में नहीं आतीं।"
+focus_body_instant_camera = "कैमरे के साथ Instant स्क्रीन क्षेत्र रिकॉर्ड करता है ताकि कैमरा दिखे। ऊपर आने वाली दूसरी विंडो और तैरते पैनल भी रिकॉर्ड होंगे।"
+center_title = "स्क्रीन के बीच में रखें"
+center_description = "चुनते ही विंडो को स्क्रीन के बीच में ले आता है"
+
+region_body = "स्क्रीन का यह तय क्षेत्र रिकॉर्ड होगा। इसे ढकने वाली दूसरी विंडो और तैरते पैनल भी रिकॉर्ड होंगे।"
+
+[permission.guide]
+accessibility_body = "इसे ऊपर दी गई ऐक्सेसिबिलिटी लिस्ट में छोड़ें, फिर पक्का करें कि इसका स्विच चालू है।"
+screen_body = "इसे ऊपर दी गई स्क्रीन और सिस्टम ऑडियो रिकॉर्डिंग लिस्ट में छोड़ें, फिर पक्का करें कि इसका स्विच चालू है।"
+title = "Changlu को लिस्ट में खींचें"
+
+[permission.name]
+accessibility = "ऐक्सेसिबिलिटी"
+camera = "कैमरा"
+microphone = "माइक्रोफ़ोन"
+screen_recording = "स्क्रीन रिकॉर्डिंग"
+
+[permission.onboarding]
+open_settings_again = "सिस्टम सेटिंग्स फिर से खोलें"
+skip = "अभी के लिए छोड़ें"
+switch_on_title = "सिस्टम सेटिंग्स में Changlu चालू करें"
+
+[permission.onboarding.accessibility]
+allow = "ऐक्सेसिबिलिटी की अनुमति दें"
+body = "ऐक्सेसिबिलिटी से Changlu सिर्फ़ इसी Mac पर आपके क्लिक और कर्सर देख पाता है, ताकि ऑटो ज़ूम को पता रहे कि कहाँ देखना है।"
+done_body = "ऑटो ज़ूम अब आपके क्लिक फ़ॉलो कर सकता है।"
+done_title = "ऐक्सेसिबिलिटी चालू है"
+title = "Changlu को अपना कर्सर फ़ॉलो करने दें"
+
+[permission.onboarding.all_set]
+body = "Changlu के पास ज़रूरत की हर चीज़ है। अब एक झलक देखें कि यह क्या-क्या कर सकता है।"
+regained = "धन्यवाद। Changlu फिर से रिकॉर्ड कर सकता है।"
+title = "सब तैयार है"
+
+[permission.onboarding.camera]
+allow = "कैमरा की अनुमति दें"
+body = "अपनी रिकॉर्डिंग के एक कोने में खुद को दिखाएँ। ज़रूरत न हो तो इसे छोड़ दें।"
+done_body = "आप किसी भी रिकॉर्डिंग में अपना कैमरा जोड़ सकते हैं।"
+done_title = "कैमरा चालू है"
+title = "Changlu को आपको देखने दें"
+
+[permission.onboarding.checklist]
+lede = "macOS पहले कुछ चीज़ों की अनुमति माँगता है। इसमें बस एक मिनट लगता है।"
+regained_lede = "सिस्टम सेटिंग्स में कुछ बंद कर दिया गया था। रिकॉर्डिंग जारी रखने के लिए इसे फिर से चालू करें।"
+regained_title = "Changlu को एक अनुमति वापस चाहिए"
+title = "चलिए Changlu को तैयार करें"
+
+[permission.onboarding.hint]
+drag_into_list = "सिस्टम सेटिंग्स के नीचे वाले पैनल से Changlu को लिस्ट में खींचें। पहले से लिस्ट में है? बस उसे चालू कर दें।"
+find_in_list = "लिस्ट में Changlu ढूँढें और उसे चालू करें। अगर macOS ने पहले पूछा था, तो “सिस्टम सेटिंग्स खोलें” चुनें।"
+no_prompt = "कोई प्रॉम्प्ट नहीं दिखा? सिस्टम सेटिंग्स में Changlu चालू करें।"
+open_settings = "सिस्टम सेटिंग्स खोलें, लिस्ट में Changlu ढूँढें और उसे चालू करें।"
+turned_off = "इसे पहले बंद कर दिया गया था, इसलिए सिस्टम सेटिंग्स में Changlu चालू करें। या अभी के लिए इसे छोड़ दें।"
+
+[permission.onboarding.microphone]
+allow = "माइक्रोफ़ोन की अनुमति दें"
+body = "अपनी रिकॉर्डिंग में अपनी आवाज़ जोड़ें। आप इसे अभी छोड़कर बाद में चालू कर सकते हैं।"
+done_body = "अब आपकी आवाज़ आपकी रिकॉर्डिंग में आ सकती है।"
+done_title = "माइक्रोफ़ोन चालू है"
+title = "Changlu को आपको सुनने दें"
+
+[permission.onboarding.relaunch]
+body = "Changlu के रीस्टार्ट होते ही macOS स्क्रीन रिकॉर्डिंग चालू कर देता है। आप यहीं से आगे बढ़ेंगे।"
+button = "रीलॉन्च"
+hint = "चालू कर दिया पर अब भी इंतज़ार? लागू करने के लिए Changlu रीस्टार्ट करें।"
+later = "macOS इसे Changlu के रीस्टार्ट होने के बाद लागू करता है। यहाँ का काम पूरा होने पर आप ऐसा कर सकते हैं।"
+title = "बस एक रीस्टार्ट और सब तैयार"
+
+[permission.onboarding.screen]
+allow = "स्क्रीन रिकॉर्डिंग की अनुमति दें"
+body = "स्क्रीन रिकॉर्डिंग से Changlu आपके डिस्प्ले, विंडो और सिस्टम ऑडियो कैप्चर कर पाता है।"
+done_body = "Changlu अब आपकी स्क्रीन कैप्चर कर सकता है।"
+done_title = "स्क्रीन रिकॉर्डिंग चालू है"
+title = "Changlu को अपनी स्क्रीन देखने दें"
+
+[permission.onboarding.status]
+allowed = "अनुमति है"
+off = "सिस्टम सेटिंग्स में बंद"
+optional = "वैकल्पिक"
+required = "ज़रूरी"
+skipped = "अभी के लिए छोड़ा गया"
+
+[permission.onboarding.waiting]
+prompt = "macOS प्रॉम्प्ट में “अनुमति दें” चुनें"
+system_settings = "सिस्टम सेटिंग्स का इंतज़ार है"
+
+[screenshot_editor]
+loading_preview = "प्रीव्यू लोड हो रहा है..."
+zoom_in = "ज़ूम इन"
+zoom_out = "ज़ूम आउट"
+
+[screenshot_editor.annotation]
+default_text = "टेक्स्ट"
+done = "हो गया"
+fill = "फ़िल"
+intensity = "तीव्रता"
+mask_style = "स्टाइल"
+pixelate = "पिक्सलेट"
+stroke = "स्ट्रोक"
+transparent = "पारदर्शी"
+
+[screenshot_editor.aspect]
+auto = "ऑटो"
+classic = "क्लासिक ⋅4:3"
+square = "वर्ग ⋅1:1"
+tall = "लंबा ⋅3:4"
+vertical = "वर्टिकल ⋅9:16"
+wide = "वाइड ⋅16:9"
+
+[screenshot_editor.background]
+animated_gradient = "स्क्रीनशॉट में एनिमेटेड ग्रेडिएंट एक स्थिर इमेज के रूप में दिखता है। इसे बदलने के लिए कोई दूसरा बैकग्राउंड चुनें।"
+blur_title = "बैकग्राउंड ब्लर"
+choose_image = "चुनने के लिए क्लिक करें या इमेज खींचकर छोड़ें"
+color = "रंग"
+gradient = "ग्रेडिएंट"
+image = "इमेज"
+image_files = "इमेज"
+image_title = "बैकग्राउंड इमेज"
+wallpaper = "वॉलपेपर"
+
+[screenshot_editor.corner]
+rounded = "गोल"
+squircle = "स्क्वर्कल"
+style = "कोने की स्टाइल"
+
+[screenshot_editor.crop]
+full = "पूरा"
+loading_frame = "फ़्रेम लोड हो रहा है…"
+position = "पोज़िशन"
+
+[screenshot_editor.error]
+encode = "स्क्रीनशॉट एक्सपोर्ट एनकोड नहीं हो सका: {error}"
+load_meta = "स्क्रीनशॉट मेटाडेटा लोड नहीं हो सका: {error}"
+load_metadata = "स्क्रीनशॉट मेटाडेटा लोड नहीं हो सका: {error}"
+no_image = "{path} में कोई PNG नहीं मिला"
+not_screenshot = "यह स्क्रीनशॉट बंडल नहीं है"
+open_image = "इमेज नहीं खुल सकी: {error}"
+renderer_failed = "GPU रेंडरर शुरू नहीं हो सका: {error}"
+renderer_not_running = "स्क्रीनशॉट रेंडरर नहीं चल रहा है"
+renderer_stopped = "एक्सपोर्ट पूरा होने से पहले रेंडरर रुक गया"
+save_project = "प्रोजेक्ट सहेजते समय त्रुटि: {error}"
+serialize = "स्क्रीनशॉट कॉन्फ़िग सीरियलाइज़ नहीं हो सका: {error}"
+sign_in_to_share = "अपने ब्राउज़र में Changlu में साइन इन करें, फिर दोबारा शेयर करें"
+too_large = "इमेज का आकार सीमा से ज़्यादा है: {width}x{height}"
+upgrade_required = "इस फ़ीचर के लिए अपग्रेड किया गया प्लान चाहिए"
+upload_task = "अपलोड टास्क विफल रहा: {error}"
+
+[screenshot_editor.header]
+aspect_ratio = "आस्पेक्ट रेशियो"
+copy = "क्लिपबोर्ड पर कॉपी करें"
+crop_image = "इमेज क्रॉप करें"
+more_actions = "और कार्रवाइयाँ"
+
+[screenshot_editor.layers]
+empty = "अभी कोई लेयर नहीं"
+empty_hint = "एनोटेशन जोड़ने के लिए ऊपर दिए टूल इस्तेमाल करें"
+reorder_hint = "क्रम बदलने के लिए खींचें • ऊपर = सबसे आगे"
+title = "लेयर"
+
+[screenshot_editor.menu]
+delete = "हटाएँ"
+open_folder = "फ़ोल्डर खोलें"
+
+[screenshot_editor.share]
+create_link = "शेयर करने लायक लिंक बनाएँ"
+preparing = "अपलोड की तैयारी हो रही है"
+rendering = "स्क्रीनशॉट रेंडर हो रहा है"
+uploading = "स्क्रीनशॉट अपलोड हो रहा है"
+
+[screenshot_editor.style]
+advanced_shadow = "छाया की एडवांस्ड सेटिंग्स"
+background = "बैकग्राउंड"
+blur = "ब्लर"
+border = "बॉर्डर"
+color = "रंग"
+corner_rounding = "कोनों की गोलाई"
+opacity = "अपारदर्शिता"
+padding = "पैडिंग"
+rounding = "गोलाई"
+shadow = "छाया"
+size_label = "साइज़"
+width = "चौड़ाई"
+
+[screenshot_editor.toast]
+copied = "स्क्रीनशॉट क्लिपबोर्ड पर कॉपी हो गया!"
+link_copied = "शेयर लिंक क्लिपबोर्ड पर कॉपी हो गया"
+saved = "स्क्रीनशॉट सहेज लिया गया!"
+
+[screenshot_editor.tool]
+arrow = "ऐरो"
+circle = "सर्कल"
+draw = "ड्रॉ"
+mask = "मास्क"
+rectangle = "रेक्टेंगल"
+select = "चुनें"
+text_label = "टेक्स्ट"
+
+[transcription.download]
+complete = "डाउनलोड पूरा हुआ"
+failed = "डाउनलोड विफल: {error}"
+file_progress = "{file} डाउनलोड हो रहा है: {percent}%"
+preparing = "मॉडल डाउनलोड की तैयारी हो रही है"
+progress = "मॉडल डाउनलोड हो रहा है: {percent}%"
+
+[transcription.error]
+no_speech = "कोई बोलता हुआ नहीं मिला। जाँचें कि रिकॉर्डिंग के माइक्रोफ़ोन या सिस्टम ऑडियो में आवाज़ सुनाई देती है।"
+intel_mac = "Parakeet मॉडल Intel Mac पर उपलब्ध नहीं हैं। इसके बजाय Whisper मॉडल इस्तेमाल करें"
+model_load = "कैप्शन मॉडल लोड नहीं हो सका। इसे फिर से डाउनलोड करके देखें"
+model_missing = "कैप्शन मॉडल नहीं मिला। कृपया पहले इसे डाउनलोड करें"
+no_audio = "वीडियो फ़ाइल में कोई ऑडियो नहीं मिला"
+unsupported_language = "“सुझाया गया” और “उच्च सटीकता” मॉडल सिर्फ़ अंग्रेज़ी और 24 दूसरी यूरोपीय भाषाएँ ट्रांसक्राइब करते हैं। इस भाषा के कैप्शन के लिए “छोटा” या “मध्यम” मॉडल डाउनलोड करें"
+
+[upload.status]
+failed = "अपलोड पर ध्यान देने की ज़रूरत है"
+paused = "अपलोड रुका हुआ है"
+prepared = "अपलोड तैयार है"
+processing = "अपलोड प्रोसेस हो रहा है"
+retrying = "अपलोड फिर से किया जाएगा"
+sign_in = "अपलोड दोबारा करने के लिए साइन इन करें"
+uploaded = "अपलोड हो गया"
+uploading = "अपलोड हो रहा है"
+
+[editor.audio.library]
+audition_failed = "ऑडियो नहीं चल सका। ऑडियो फ़ाइल और आउटपुट डिवाइस जाँचकर फिर कोशिश करें।"
+bundled_title = "शामिल संगीत"
+add_title = "ऑडियो जोड़ें"
+change_title = "ऑडियो बदलें"
+done = "हो गया"
+import = "फ़ाइल इम्पोर्ट करें"
+placement_playhead = "प्लेहेड पर"
+placement_start = "शुरुआत"
+metadata_loading = "ट्रैक की अवधि पढ़ी जा रही है…"
+metadata_failed = "ट्रैक की अवधि नहीं पढ़ी जा सकी। फिर से कोशिश करें।"
+retry_metadata = "अवधि फिर से पढ़ें"
+source_changed = "संगीत फ़ाइल बदल गई है। उसे फिर से चुनें।"
+source_conflict = "संगीत सुरक्षित रूप से सेव नहीं हो सका। प्रोजेक्ट की फ़ाइलें जाँचें और फिर कोशिश करें।"
+timing_changed = "वीडियो का समयक्रम बदल गया है। जोड़ने की जगह फिर से चुनें।"
+
+[editor.color]
+camera_title = "चित्र शैली"
+apply_to_cursor = "कर्सर पर लागू करें"
+fine_tune = "रंग बारीकी से सेट करें"
+title = "कलर करेक्शन"
+
+[editor.color.preset.cinematic]
+description = "हल्के ग्रेन के साथ टील छाया और नारंगी हाइलाइट्स"
+name = "सिनेमैटिक"
+
+[editor.color.preset.dreamy]
+description = "उठे हुए काले रंग के साथ हल्के, मुलायम पेस्टल"
+name = "ड्रीमी"
+
+[editor.color.preset.frost]
+description = "हल्के रंगों के साथ ठंडे, साफ़ टोन"
+name = "फ़्रॉस्ट"
+
+[editor.color.preset.golden]
+description = "गोल्डन आवर की गर्म चमक"
+name = "सुनहरा"
+
+[editor.color.preset.midnight]
+description = "हल्के रंगों के साथ गहरा, मूडी टील"
+name = "मिडनाइट"
+
+[editor.color.preset.noir]
+description = "ज़्यादा ग्रेन के साथ हाई-कंट्रास्ट ब्लैक एंड व्हाइट"
+name = "नॉयर"
+
+[editor.color.preset.none]
+description = "असली रंग, कोई ग्रेड नहीं"
+name = "कोई नहीं"
+
+[editor.color.preset.vintage]
+description = "हल्के कंट्रास्ट के साथ फीका गर्म फ़िल्म लुक"
+name = "विंटेज"
+
+[editor.color.preset.vivid]
+description = "दमदार सैचुरेशन और ज़्यादा कंट्रास्ट"
+name = "चटकीला"
+
+[editor.color.slider]
+contrast = "कंट्रास्ट"
+exposure = "एक्सपोज़र"
+fade = "फ़ेड"
+grain = "ग्रेन"
+saturation = "सैचुरेशन"
+split_tone = "स्प्लिट टोन"
+strength = "तीव्रता"
+temperature = "टेम्परेचर"
+tint = "टिंट"
+vignette = "विनेट"
+
+[editor.crop]
+aspect_ratio = "आस्पेक्ट रेशियो"
+center = "बीच में"
+dimensions = "आकार"
+editing_style = "सिर्फ़ स्टाइल {number} एडिट हो रही है"
+editing_style_override = "सिर्फ़ स्टाइल {number} एडिट हो रही है · सेव करने पर इसका बैकग्राउंड ओवरराइड चालू हो जाएगा"
+free = "फ़्री"
+full = "पूरा"
+hint = "खिसकाने के लिए ड्रैग करें · तीर कुंजियों से थोड़ा खिसकाएँ · स्नैप रोकने के लिए {key} दबाए रखें"
+loading_frame = "फ़्रेम लोड हो रहा है…"
+position = "पोज़िशन"
+preview = "प्रीव्यू"
+rendering_preview = "प्रीव्यू रेंडर हो रहा है…"
+snap_to_ratios = "रेशियो पर स्नैप करें"
+style_changed = "क्रॉप करते समय यह स्टाइल बदल गई। रद्द करें और क्रॉप फिर से खोलें।"
+title = "क्रॉप"
+
+[editor.panel]
+duration = "अवधि"
+edge_in = "इन"
+edge_out = "आउट"
+enabled = "चालू"
+fade_duration = "फ़ेड अवधि"
+flip_horizontally = "क्षैतिज रूप से पलटें"
+flip_vertically = "लंबवत रूप से पलटें"
+name = "नाम"
+opacity = "अपारदर्शिता"
+
+[editor.panel.audio]
+change = "बदलें"
+fade_in = "फ़ेड इन"
+fade_out = "फ़ेड आउट"
+fallback_name = "ऑडियो"
+volume = "वॉल्यूम"
+
+[editor.panel.camera3d]
+already_still = "पहले से स्थिर शॉट है"
+amount = "मात्रा"
+angles = "एंगल"
+auto_scene = "ऑटो सीन"
+auto_scene_tooltip = "ट्रैक के सभी 3D शॉट फिर से बनाता है"
+bokeh = "बोकेह"
+camera = "कैमरा"
+depth_blur = "डेप्थ ब्लर"
+distance = "दूरी"
+drag_to_orbit = "घुमाने के लिए ड्रैग करें"
+ease_in = "ईज़ इन"
+ease_out = "ईज़ आउट"
+end_same_as_start = "अंत · शुरुआत जैसा"
+fine_tune = "बारीकी से सेट करें"
+focus = "फ़ोकस"
+header = "3D शॉट · {look} · {duration}s"
+hold_opening = "पूरे शॉट में शुरुआती पोज़ बनाए रखें"
+lens = "लेंस"
+look_title = "लुक"
+motion_style = "मोशन स्टाइल"
+moves = "मूव"
+nothing_to_swap = "स्थिर शॉट में बदलने को कुछ नहीं है"
+play_shot = "चलाएँ"
+play_shot_tooltip = "यह शॉट चलाएँ"
+pose_end = "अंत · {time}"
+pose_start = "शुरुआत · {time}"
+reset_camera = "कैमरा रीसेट करें"
+roll = "रोल"
+rotate_x = "घुमाव X"
+rotate_y = "घुमाव Y"
+shift_x = "शिफ़्ट X"
+shift_y = "शिफ़्ट Y"
+shots = { one = "{count} शॉट", other = "{count} शॉट" }
+still_shot = "स्थिर शॉट"
+swap = "शुरुआत और अंत बदलें"
+timing_advanced = "टाइमिंग और एडवांस्ड"
+timing_summary = "{easing} · लेंस {fov}"
+
+[editor.panel.camera3d.blur]
+angle = "कोण"
+falloff = "फ़ॉलऑफ़"
+focus_size = "फ़ोकस आकार"
+focus_x = "फ़ोकस X"
+focus_y = "फ़ोकस Y"
+position = "पोज़िशन"
+scan = "स्कैन"
+strength = "तीव्रता"
+
+[editor.panel.camera3d.easing]
+ease_in = "ईज़ इन"
+ease_out = "ईज़ आउट"
+linear = "लीनियर"
+smooth = "स्मूथ"
+
+[editor.panel.camera3d.focus_mode]
+directional = "दिशात्मक"
+radial = "रेडियल"
+tilt_shift = "टिल्ट शिफ़्ट"
+
+[editor.panel.camera3d.look]
+center = "केंद्र"
+close_up = "क्लोज़-अप"
+drift_down = "नीचे बहाव"
+glide_across = "आर-पार ग्लाइड"
+low_angle = "लो एंगल"
+perspective = "पर्सपेक्टिव"
+pull_back = "पीछे खींचें"
+rising_sweep = "उठता स्वीप"
+slide_by = "स्लाइड बाय"
+spotlight = "स्पॉटलाइट"
+tilt_away = "झुककर दूर"
+top_down = "ऊपर से"
+unfold = "खुलना"
+
+[editor.panel.camera3d.sequence]
+product_tour = "प्रोडक्ट टूर"
+punch_in = "पंच इन"
+showcase = "शोकेस"
+
+[editor.panel.camera3d.shot]
+custom = "कस्टम मूव"
+still = "स्थिर शॉट"
+
+[editor.panel.caption]
+
+[editor.panel.font]
+system_mono = "सिस्टम Mono"
+system_sans = "सिस्टम Sans"
+system_serif = "सिस्टम Serif"
+
+[editor.panel.font_weight]
+black = "ब्लैक"
+bold = "बोल्ड"
+custom = "कस्टम ({weight})"
+extra_bold = "एक्स्ट्रा बोल्ड"
+light = "लाइट"
+medium = "मीडियम"
+regular = "रेगुलर"
+semibold = "सेमीबोल्ड"
+
+[editor.panel.image]
+center = "बीच में"
+lock_aspect = "आस्पेक्ट रेशियो लॉक करें"
+missing = "इमेज फ़ाइल नहीं मिली। इसे बदलें, ताकि यह सेगमेंट अपनी टाइमिंग और बदलावों के साथ वापस आ जाए।"
+replace = "इमेज बदलें"
+rotation = "रोटेशन"
+rounding = "गोलाई"
+
+[editor.panel.keyboard]
+
+[editor.panel.keyframes]
+add = "कीफ़्रेम जोड़ें"
+clear = "कीफ़्रेम हटाएँ"
+hint_empty = "कीफ़्रेम जोड़ें, प्लेहेड आगे बढ़ाएँ, फिर कोई बदलाव करें। दोनों के बीच एनिमेशन अपने आप बनता है।"
+hold = "स्थिर"
+linear = "समान गति"
+next = "अगला कीफ़्रेम"
+previous = "पिछला कीफ़्रेम"
+remove = "कीफ़्रेम हटाएँ"
+select_layer = "कीफ़्रेम जोड़ने के लिए कोई चित्र, टेक्स्ट, आकृति, मास्क या संगीत क्लिप चुनें"
+smooth = "स्मूद"
+title = "कीफ़्रेम"
+transition = "गति"
+
+[editor.panel.mask]
+blur = "ब्लर"
+highlight = "हाइलाइट"
+outside_darkness = "बाहरी अंधेरा"
+pixel_size = "पिक्सल आकार"
+pixelate = "पिक्सलेट"
+
+[editor.panel.scene]
+fit_screen = "पूरी स्क्रीन दिखाएँ"
+camera_first = "कैमरा पहले"
+camera_layout = "कैमरा लेआउट"
+camera_position = "कैमरा पोज़िशन"
+camera_zoom = "कैमरा ज़ूम"
+screen_position = "स्क्रीन पोज़िशन"
+screen_zoom = "स्क्रीन ज़ूम"
+transition = "ट्रांज़िशन"
+
+[editor.panel.scene.description]
+camera_only = "सिर्फ़ कैमरा फ़ीड दिखाता है"
+default = "स्क्रीन और कैमरा दोनों दिखाता है"
+floating = "स्क्रीन और कैमरा बैकग्राउंड के ऊपर गोल कोनों वाले कार्ड की तरह साथ-साथ तैरते हैं"
+hide_camera = "सिर्फ़ स्क्रीन रिकॉर्डिंग दिखाता है"
+split_screen = "स्क्रीन और कैमरा साथ-साथ (पोर्ट्रेट में अपने आप ऊपर-नीचे)"
+
+[editor.panel.scene.mode]
+camera_only = "सिर्फ़ कैमरा"
+default = "डिफ़ॉल्ट"
+floating = "फ़्लोटिंग"
+hide_camera = "कैमरा छिपाएँ"
+split_screen = "स्प्लिट स्क्रीन"
+
+[editor.panel.style]
+camera_only_background = "सिर्फ़ कैमरा बैकग्राउंड"
+camera_only_help = "सिर्फ़ कैमरा वाला सीन इस्तेमाल करें। पैडिंग से कैमरे के आस-पास बैकग्राउंड दिखता है।"
+camera_only_padding = "सिर्फ़ कैमरा पैडिंग"
+crop_height = "ऊँचाई"
+crop_left = "बाएँ"
+crop_title = "स्क्रीन क्रॉप (सोर्स पिक्सल)"
+crop_top = "ऊपर"
+crop_width = "चौड़ाई"
+edit_background = "बैकग्राउंड और फ़्रेम एडिट करें"
+edit_camera = "कैमरा एडिट करें"
+edit_cursor = "कर्सर एडिट करें"
+help = "इस सेगमेंट को अलग सेटिंग देने के लिए कोई समूह चालू करें।"
+reset_crop = "क्रॉप रीसेट करें"
+edit = "संपादित करें"
+
+[editor.panel.style_presets]
+apply = "लागू करें"
+create = "सेव करें"
+create_title = "स्टाइल प्रीसेट सेव करें"
+custom = "कस्टम स्टाइल"
+default_badge = "डिफ़ॉल्ट"
+delete = "हटाएँ"
+delete_confirm = "\"{name}\" हटाएँ? जो आइटम पहले से यह स्टाइल इस्तेमाल करते हैं, उनमें यह बनी रहेगी।"
+delete_title = "स्टाइल प्रीसेट हटाएँ"
+empty = "अभी तक कोई सेव किया गया प्रीसेट नहीं"
+empty_help = "किसी भी प्रोजेक्ट में दोबारा इस्तेमाल करने के लिए स्टाइल सेव करें।"
+font_missing = "{font} इस कंप्यूटर पर इंस्टॉल नहीं है, इसलिए इसकी जगह {fallback} इस्तेमाल होता है।"
+move_down = "नीचे ले जाएँ"
+move_up = "ऊपर ले जाएँ"
+remove_default = "डिफ़ॉल्ट से हटाएँ"
+rename = "नाम बदलें"
+rename_title = "स्टाइल प्रीसेट का नाम बदलें"
+save = "स्टाइल को प्रीसेट के रूप में सेव करें"
+save_failed = "प्रीसेट सेव नहीं हो सके। Changlu अपनी सेटिंग्स फ़ाइल में नहीं लिख पा रहा है।"
+set_default = "डिफ़ॉल्ट बनाएँ"
+tooltip = "स्टाइल प्रीसेट"
+update = "मौजूदा स्टाइल से अपडेट करें"
+
+[editor.panel.style_presets.captions]
+default_name = "मेरी कैप्शन स्टाइल"
+use_for_new = "नए कैप्शन के लिए इस्तेमाल करें"
+used_for_new = "नए कैप्शन यह स्टाइल इस्तेमाल करते हैं"
+
+[editor.panel.style_presets.mask]
+applied_all = "सभी मास्क पर लागू किया गया ({number})"
+apply_all = "सभी मास्क पर लागू करें ({number})"
+default_name = "मेरी मास्क स्टाइल"
+use_for_new = "नए मास्क के लिए इस्तेमाल करें"
+used_for_new = "नए मास्क यह स्टाइल इस्तेमाल करते हैं"
+
+[editor.panel.style_presets.shape]
+applied_all = "सभी शेप पर लागू किया गया ({number})"
+apply_all = "सभी शेप पर लागू करें ({number})"
+default_name = "मेरी शेप स्टाइल"
+use_for_new = "नए शेप के लिए इस्तेमाल करें"
+used_for_new = "नए शेप यह स्टाइल इस्तेमाल करते हैं"
+
+[editor.panel.style_presets.style]
+applied_all = "सभी स्टाइल सेगमेंट पर लागू किया गया ({number})"
+apply_all = "सभी स्टाइल सेगमेंट पर लागू करें ({number})"
+default_name = "मेरी स्टाइल"
+use_for_new = "नए स्टाइल सेगमेंट के लिए इस्तेमाल करें"
+used_for_new = "नए स्टाइल सेगमेंट यह स्टाइल इस्तेमाल करते हैं"
+
+[editor.panel.style_presets.text_segment]
+applied_all = "सभी टेक्स्ट सेगमेंट पर लागू किया गया ({number})"
+apply_all = "सभी टेक्स्ट सेगमेंट पर लागू करें ({number})"
+default_name = "मेरी टेक्स्ट स्टाइल"
+use_for_new = "नए टेक्स्ट के लिए इस्तेमाल करें"
+used_for_new = "नया टेक्स्ट यह स्टाइल इस्तेमाल करता है"
+
+[editor.panel.text_animation]
+bounce = "बाउंस"
+fade = "फ़ेड"
+letters = "अक्षर"
+none = "कोई नहीं"
+pop = "पॉप"
+slide_down = "नीचे स्लाइड"
+slide_left = "बाएँ स्लाइड"
+slide_right = "दाएँ स्लाइड"
+slide_up = "ऊपर स्लाइड"
+tracking = "ट्रैकिंग"
+typewriter = "टाइपराइटर"
+wipe = "वाइप"
+words = "शब्द"
+zoom = "ज़ूम"
+
+[editor.panel.text_background]
+box_shape = "बॉक्स"
+highlight = "हाइलाइट"
+none = "कोई नहीं"
+pill = "पिल"
+
+[editor.panel.text_layout]
+fullscreen = "फ़ुलस्क्रीन"
+overlay = "ओवरले"
+
+[editor.panel.text_preset.group]
+all = "सभी"
+callouts = "कॉलआउट"
+code = "कोड"
+lower_thirds = "लोअर थर्ड"
+statements = "स्टेटमेंट"
+titles = "टाइटल"
+
+[editor.panel.text_preset.name]
+caption = "कैप्शन"
+cinematic = "सिनेमैटिक"
+code = "कोड"
+gradient = "ग्रेडिएंट"
+headline = "हेडलाइन"
+highlight = "हाइलाइट"
+kicker = "किकर"
+label = "लेबल"
+lower_third = "लोअर थर्ड"
+name_tag = "नेम टैग"
+neon = "नियॉन"
+quote = "कोट"
+stat = "बड़ा आंकड़ा"
+sticker = "स्टिकर"
+title = "टाइटल"
+typewriter = "टाइपराइटर"
+
+[editor.panel.text_preset.sample]
+caption = "Changlu से रिकॉर्ड किया गया"
+cinematic = "पहला अध्याय"
+gradient = "सुंदर टेक्स्ट"
+headline = "तेज़ी से शिप करें"
+highlight = "ज़रूरी हिस्सा"
+kicker = "नया फ़ीचर"
+label = "प्रो टिप"
+name_tag = "Richie · संस्थापक"
+neon = "चमक उठो"
+quote = "“इसे सहज बनाइए”"
+sticker = "धमाका!"
+title = "पेश है Changlu"
+typewriter = "टाइप हो रहा है…"
+
+[editor.panel.text_segment]
+default_content = "टेक्स्ट लिखें"
+basic = "मूल"
+alignment = "संरेखण"
+more_typography = "और टाइपोग्राफ़ी"
+italic = "इटैलिक"
+uppercase = "सभी बड़े अक्षर"
+animation = "एनिमेशन"
+background = "बैकग्राउंड"
+color = "रंग"
+font = "फ़ॉन्ट"
+font_size = "आकार"
+fullscreen_help = "टेक्स्ट दिखने तक वीडियो रुका रहता है, फिर वहीं से दोबारा चलता है।"
+glow = "चमक"
+gradient = "ग्रेडिएंट"
+layout = "लेआउट"
+letter_spacing = "अक्षर अंतर"
+line_height = "लाइन ऊँचाई"
+look = "लुक"
+outline = "आउटलाइन"
+screen_transition = "स्क्रीन ट्रांज़िशन"
+shadow = "छाया"
+style = "स्टाइल"
+
+[editor.panel.timing]
+end = "अंत"
+start = "शुरुआत"
+title = "टाइमिंग"
+to = "से"
+
+[editor.panel.zoom]
+amount = "ज़ूम मात्रा"
+auto = "ऑटो"
+auto_help = "ऑटोमैटिक ज़ूम स्क्रीन पर आपके कर्सर के साथ चलता है।"
+auto_locked = "ऑटो मोड के लिए कर्सर कैप्चर ज़रूरी है। सेटिंग्स → सामान्य में \"कर्सर को अलग से कैप्चर करें (Studio)\" चालू करें।"
+how_it_works = "यह कैसे काम करता है?"
+manual = "मैनुअल"
+manual_help = "मैनुअल ज़ूम नीचे चुनी गई एक तय जगह पर रहता है।"
+mixed = "मिश्रित"
+mode = "ज़ूम मोड"
+positions_mixed = "सेगमेंट अलग-अलग जगहों पर ज़ूम करते हैं। सभी को एक ही जगह ले जाने के लिए ड्रैग करें।"
+title = "ज़ूम {number}"
+
+[editor.sidebar]
+desktop_import_failed = "आपका डेस्कटॉप वॉलपेपर इम्पोर्ट नहीं हो सका"
+importing_image = "इमेज इम्पोर्ट हो रही है…"
+
+[editor.sidebar.animated_gradient]
+add_colour = "रंग जोड़ें"
+colours = "रंग"
+delete = "हटाएँ"
+delete_failed = "यह ग्रेडिएंट हटाया नहीं जा सका। फिर से कोशिश करें।"
+fine_tune = "बारीकी से सेट करें"
+limit_reached = { one = "आप ज़्यादा से ज़्यादा {count} ग्रेडिएंट सेव कर सकते हैं। नया जोड़ने के लिए एक हटाएँ।", other = "आप ज़्यादा से ज़्यादा {count} ग्रेडिएंट सेव कर सकते हैं। नया जोड़ने के लिए एक हटाएँ।" }
+motion = "मोशन"
+name_placeholder = "इस ग्रेडिएंट का नाम रखें"
+name_required = "इस ग्रेडिएंट का नाम लिखें।"
+presets = "प्रीसेट"
+randomize = "रैंडम करें"
+remember_failed = "आपकी एनिमेटेड ग्रेडिएंट सेटिंग्स याद नहीं रखी जा सकीं।"
+remove_colour = "रंग हटाएँ"
+reset_tooltip = "बारीक सेटिंग्स रीसेट करें"
+save_failed = "यह ग्रेडिएंट सेव नहीं हो सका। फिर से कोशिश करें।"
+save_tooltip = "मौजूदा ग्रेडिएंट सेव करें"
+saved = "सेव किए गए"
+still = "स्थिर"
+
+[editor.sidebar.animated_gradient.control]
+contrast = "कंट्रास्ट"
+curvature = "वक्रता"
+detail = "डिटेल"
+direction = "दिशा"
+exposure = "एक्सपोज़र"
+flow_scale = "फ़्लो स्केल"
+flow_strength = "फ़्लो की ताकत"
+grain_amount = "ग्रेन मात्रा"
+grain_size = "ग्रेन आकार"
+highlights = "हाइलाइट्स"
+motion_speed = "मोशन स्पीड"
+relief = "उभार"
+ripple_size = "रिपल आकार"
+shading = "शेडिंग"
+vibrance = "वाइब्रेंस"
+
+[editor.sidebar.animated_gradient.group]
+animation = "एनिमेशन"
+colour = "रंग"
+flow = "फ़्लो"
+lighting = "लाइटिंग"
+texture = "टेक्सचर"
+
+[editor.sidebar.background]
+title = "बैकग्राउंड"
+
+[editor.sidebar.border]
+color = "बॉर्डर रंग"
+opacity = "बॉर्डर अपारदर्शिता"
+title = "बॉर्डर"
+width = "बॉर्डर चौड़ाई"
+
+[editor.sidebar.corner]
+rounded = "गोल"
+squircle = "स्क्वर्कल"
+title = "कोने की स्टाइल"
+
+[editor.sidebar.cursor]
+circle = "गोला"
+click_ripple = "क्लिक रिपल"
+color = "रंग"
+default = "डिफ़ॉल्ट"
+description_circle = "सभी कर्सर आकारों को गोले से बदल देता है।"
+description_default = "आपकी रिकॉर्डिंग के कर्सर का आकार और रूप वैसा ही रखता है।"
+description_macos = "क्लासिक macOS रूप। कस्टम कर्सर का रिकॉर्ड किया गया आकार बना रहता है।"
+description_tahoe = "macOS Tahoe रूप। कस्टम कर्सर का रिकॉर्ड किया गया आकार बना रहता है।"
+description_windows = "Windows रूप। कस्टम कर्सर का रिकॉर्ड किया गया आकार बना रहता है।"
+duration = "अवधि"
+recorded_tooltip = "इस कर्सर से रिकॉर्ड किया गया"
+ripple_size = "आकार"
+strength = "तीव्रता"
+
+[editor.sidebar.desktop]
+import = "डेस्कटॉप बैकग्राउंड इम्पोर्ट करें"
+importing = "इम्पोर्ट हो रहा है..."
+prompt = "अपने डेस्कटॉप का वॉलपेपर इस्तेमाल करें"
+reimport = "फिर से इम्पोर्ट करें"
+
+[editor.sidebar.gradient]
+angle = "कोण"
+from = "से"
+grain_scale = "ग्रेन स्केल"
+noise = "नॉइज़"
+to = "तक"
+
+[editor.sidebar.image]
+prompt = "चुनने के लिए क्लिक करें या इमेज ड्रैग करके छोड़ें"
+
+[editor.sidebar.layout]
+background_blur = "बैकग्राउंड ब्लर"
+custom_position = "कस्टम स्क्रीन पोज़िशन (कैनवास पर ड्रैग की गई)"
+motion_blur = "मोशन ब्लर"
+padding = "पैडिंग"
+rounded_corners = "गोल कोने"
+
+[editor.sidebar.notch]
+description = "रिकॉर्डिंग के ऊपर MacBook नॉच बनाता है। नॉच वाले Mac पर बनी रिकॉर्डिंग अपने माप इस्तेमाल करती हैं; वरना नीचे दिए आकार से शुरू करें और मिलान होने तक बदलें।"
+height = "नॉच ऊँचाई"
+position = "नॉच पोज़िशन"
+title = "MacBook नॉच"
+width = "नॉच चौड़ाई"
+
+[editor.sidebar.shadow]
+advanced = "छाया की एडवांस्ड सेटिंग्स"
+blur = "ब्लर"
+opacity = "अपारदर्शिता"
+shadow_size = "आकार"
+title = "छाया"
+
+[editor.sidebar.source]
+animated = "एनिमेटेड"
+color = "रंग"
+desktop = "डेस्कटॉप"
+gradient = "ग्रेडिएंट"
+image = "इमेज"
+none = "कोई नहीं"
+wallpaper = "वॉलपेपर"
+
+[editor.sidebar.style_group]
+back = "स्टाइल पर वापस जाएँ"
+background = "बैकग्राउंड और फ़्रेम"
+camera = "कैमरा"
+cursor = "कर्सर"
+editing_note = "सिर्फ़ यह सेगमेंट एडिट हो रहा है। ग्लोबल सेटिंग्स नहीं बदलतीं।"
+title = "स्टाइल {number} · {group}"
+
+[editor.sidebar.tab]
+frame_background = "बैकग्राउंड"
+no_camera = "इस रिकॉर्डिंग में कैमरे का वीडियो नहीं है।"
+audio = "ऑडियो"
+background = "फ़्रेम"
+camera = "कैमरा"
+captions = "कैप्शन"
+cursor = "कर्सर"
+
+[editor.sidebar.wallpaper_theme]
+blue = "नीला"
+cities = "शहर"
+dark = "डार्क"
+orange = "नारंगी"
+purple = "बैंगनी"
+
+[editor.canvas]
+edit_text = "कैनवास पर संपादित करें"
+camera = "कैमरा"
+camera_follows_zoom = "कैमरे का आकार ज़ूम के साथ बदलता है; हिलाने के लिए खींचें"
+captions = "कैप्शन"
+caption_hint = "संपादित करने के लिए क्लिक करें, खिसकाने के लिए खींचें"
+caption_translation = "अनुवाद"
+edit_zoom = "ज़ूम एडिट करें"
+image = "इमेज"
+mask = "मास्क"
+screen = "स्क्रीन"
+screen_locked = "ज़ूम चालू रहने तक स्क्रीन लॉक रहती है"
+shape = "शेप"
+text_item = "टेक्स्ट"
+
+[editor.clips]
+append_error = "क्लिप नहीं जोड़ी जा सकी: {message}"
+append_error_title = "रिकॉर्डिंग त्रुटि"
+back = "एडिटर पर वापस जाएँ"
+cancel_import = "इम्पोर्ट रद्द करें"
+cap_filter = "Changlu रिकॉर्डिंग"
+clip = "क्लिप {number}"
+empty_description = "कोई क्लिप रिकॉर्ड या इम्पोर्ट करें, वह यहाँ दिखेगी।"
+empty_title = "अभी कोई क्लिप नहीं"
+import = "इम्पोर्ट करें"
+import_error = "क्लिप इम्पोर्ट नहीं हो सकी: {message}"
+import_error_title = "इम्पोर्ट त्रुटि"
+import_existing = "मौजूदा रिकॉर्डिंग"
+import_mp4 = "MP4 वीडियो…"
+importing_progress = "इम्पोर्ट हो रहा है {percent}%"
+mp4_filter = "MP4 वीडियो"
+prepare_controls_failed = "रिकॉर्डिंग कंट्रोल तैयार नहीं हो सके: {error}"
+record_new = "नई क्लिप रिकॉर्ड करें"
+save_before_recording_failed = "रिकॉर्डिंग से पहले मौजूदा प्रोजेक्ट सेव नहीं हो सका: {error}"
+split = "हिस्सा {number}"
+title = "क्लिप"
+title_cards = "इंट्रो और आउट्रो"
+
+[editor.clips.error]
+cancelled = "इम्पोर्ट रद्द किया गया"
+cannot_decode = "वीडियो {path} डिकोड नहीं हो सका: {error}"
+in_use = "यह रिकॉर्डिंग उपयोग में होने पर इम्पोर्ट नहीं हो सकता: {error}"
+instant_source = "Instant रिकॉर्डिंग अभी किसी प्रोजेक्ट में इम्पोर्ट नहीं की जा सकतीं"
+instant_target = "Instant मोड की रिकॉर्डिंग एडिट नहीं की जा सकतीं"
+into_itself = "किसी रिकॉर्डिंग को उसी में इम्पोर्ट नहीं किया जा सकता"
+missing_video = "वीडियो फ़ाइल नहीं मिली: {path}"
+no_duration = "इम्पोर्ट किए गए वीडियो की कोई मान्य अवधि नहीं है"
+not_a_project = "कोई Changlu प्रोजेक्ट फ़ोल्डर चुनें"
+source_empty = "स्रोत Changlu प्रोजेक्ट में कोई रिकॉर्डिंग सेगमेंट नहीं है"
+source_failed = "स्रोत Changlu प्रोजेक्ट विफल रहा: {error}"
+source_recording = "स्रोत Changlu प्रोजेक्ट अभी भी रिकॉर्ड हो रहा है"
+source_unimportable = "स्रोत Changlu प्रोजेक्ट में इम्पोर्ट करने लायक कोई रिकॉर्डिंग सेगमेंट नहीं है"
+unfinished_target = "क्लिप इम्पोर्ट करने से पहले इस रिकॉर्डिंग को पूरा या रिकवर करें"
+unsupported_video = "असमर्थित वीडियो फ़ाइल: {path}"
+
+[editor.export]
+review_settings = "सेटिंग जाँचें और फिर कोशिश करें"
+save_dialog_failed = "सहेजने का स्थान नहीं चुना जा सका: {error}। फिर कोशिश करें या क्लिपबोर्ड पर निर्यात करें।"
+back = "एडिटर पर वापस जाएँ"
+existing_link_description = "दोबारा अपलोड करने पर इस लिंक का वीडियो आपके नए संपादन से बदल जाता है। लिंक वाले सभी लोग अपडेट किया गया वर्ज़न देखेंगे।"
+existing_link_title = "अपना मौजूदा लिंक अपडेट करें"
+failed = "एक्सपोर्ट विफल रहा"
+fps = "{fps} FPS"
+frames = { one = "{rendered} / {count} फ़्रेम", other = "{rendered} / {count} फ़्रेम" }
+generating_preview = "प्रीव्यू बनाया जा रहा है…"
+link_unavailable_cursor = "सिर्फ़ कर्सर वाले एक्सपोर्ट को फ़ाइल या क्लिपबोर्ड में ही सेव किया जा सकता है।"
+link_unavailable_transparent = "पारदर्शी एक्सपोर्ट को फ़ाइल या क्लिपबोर्ड में ही सेव किया जा सकता है।"
+organization = "संगठन"
+preview = "प्रीव्यू"
+preview_info = "यह आपके वीडियो का रेंडर किया गया फ़्रेम है। फ़ाइनल एक्सपोर्ट की क्वालिटी देखने के लिए सेटिंग्स बदलें।"
+preview_unavailable = "प्रीव्यू उपलब्ध नहीं है"
+reupload = "दोबारा अपलोड करें"
+reupload_tooltip = "अपना नया संपादन उसी लिंक पर अपलोड करें"
+reupload_transparent = "शेयर लिंक के लिए बिना पारदर्शिता वाला बैकग्राउंड चाहिए"
+sign_in_required = "रिकॉर्डिंग शेयर करने के लिए आपको साइन इन करना होगा"
+task_failed = "एक्सपोर्ट कार्य विफल रहा"
+title = "एक्सपोर्ट"
+upgrade_message = "इस फ़ीचर के लिए अपग्रेड किया गया प्लान चाहिए"
+upgrade_title = "अपग्रेड ज़रूरी है"
+upload_failed = "रिकॉर्डिंग अपलोड नहीं हो सकी"
+
+[editor.export.advanced]
+bits_per_pixel = "बिट्स प्रति पिक्सल"
+cursor_only = "केवल कर्सर एक्सपोर्ट करें"
+cursor_only_description = "पारदर्शी बैकग्राउंड पर वही कर्सर मूवमेंट और क्लिक रखता है"
+custom_bitrate = "कस्टम बिटरेट इस्तेमाल हो रहा है"
+force_ffmpeg = "FFmpeg डिकोडर ज़बरदस्ती इस्तेमाल करें"
+force_ffmpeg_description = "हार्डवेयर डिकोडर छोड़ें (ऑटो-फ़ॉलबैक चालू)"
+title = "एडवांस्ड"
+transparent_mov = "पारदर्शी MOV के रूप में एक्सपोर्ट करता है। फ़ाइलें बड़ी होती हैं और कंपोज़िटिंग या एडिटिंग के लिए सबसे अच्छी हैं।"
+
+[editor.export.cta]
+cancel_sign_in = "साइन इन रद्द करें"
+clipboard = "क्लिपबोर्ड पर एक्सपोर्ट करें"
+create_link = "शेयर करने लायक लिंक बनाएँ"
+file = "फ़ाइल में एक्सपोर्ट करें"
+reupload = "उसी लिंक पर दोबारा अपलोड करें"
+sign_in = "शेयर करने के लिए साइन इन करें"
+
+[editor.export.destination]
+clipboard = "क्लिपबोर्ड"
+file = "फ़ाइल"
+link = "शेयर लिंक"
+
+[editor.export.done]
+show_in_folder = "फ़ोल्डर में दिखाएँ"
+copy_link = "लिंक कॉपी करें"
+link_copied = "लिंक कॉपी हो गया"
+open_file = "फ़ाइल खोलें"
+open_link = "लिंक खोलें"
+retry_copy = "फिर से कॉपी करें"
+reuploaded = "आपका नया संपादन उसी लिंक पर तैयार है"
+uploaded = "आपका Changlu सफलतापूर्वक अपलोड हो गया"
+
+[editor.export.estimate]
+gigabytes = "~{value} GB"
+gigabytes_range = "~{lower}–{upper} GB"
+hours = "~{value} घंटे"
+hours_range = "~{lower}–{upper} घंटे"
+megabytes = "~{value} MB"
+megabytes_range = "~{lower}–{upper} MB"
+minutes = "~{value} मिनट"
+minutes_range = "~{lower}–{upper} मिनट"
+seconds = "~{value} सेकंड"
+seconds_range = "~{lower}–{upper} सेकंड"
+under_megabyte = "< 1 MB"
+under_second = "< 1 सेकंड"
+
+[editor.export.optimize]
+description = "बहुत छोटी फ़ाइलों के लिए सॉफ़्टवेयर से दोबारा एनकोड करता है (धीमा)"
+title = "फ़ाइल साइज़ ऑप्टिमाइज़ करें"
+
+[editor.export.phase]
+clipboard_failed = "एक्सपोर्ट पूरा हुआ; क्लिपबोर्ड पर कॉपी विफल रही"
+complete = "एक्सपोर्ट पूरा हुआ"
+copied = "क्लिपबोर्ड पर कॉपी हो गया"
+copying_to_clipboard = "क्लिपबोर्ड पर कॉपी हो रहा है"
+rendering_cursor = "कर्सर ट्रैक रेंडर हो रहा है"
+rendering_gif = "GIF रेंडर हो रहा है"
+rendering_video = "वीडियो रेंडर हो रहा है"
+reupload_complete = "दोबारा अपलोड पूरा हुआ"
+reuploading = "आपके लिंक पर दोबारा अपलोड हो रहा है"
+saving_to_file = "फ़ाइल में सेव हो रहा है"
+starting = "एक्सपोर्ट की तैयारी हो रही है"
+upload_complete = "अपलोड पूरा हुआ"
+uploading = "शेयर करने लायक लिंक बन रहा है"
+
+[editor.export.quality]
+larger = "बड़ी फ़ाइल"
+maximum = "अधिकतम"
+potato = "न्यूनतम"
+smaller = "छोटी फ़ाइल"
+social = "सोशल"
+web = "वेब"
+
+[editor.export.resources]
+proceed = "फिर भी जारी रखें"
+title = "एक्सपोर्ट संसाधन जाँचें"
+
+[editor.export.section]
+destination = "गंतव्य"
+format = "फ़ॉर्मैट"
+frame_rate = "फ़्रेम रेट"
+quality = "क्वालिटी"
+resolution = "रेज़ोल्यूशन"
+
+[editor.export.stats]
+calculating = "गणना हो रही है…"
+duration = "अवधि"
+estimated_size = "अनुमानित साइज़"
+export_time = "एक्सपोर्ट समय"
+output = "आउटपुट"
+output_value = "{width}×{height} · {fps} fps"
+refining_size = "साइज़ सटीक किया जा रहा है…"
+refining_time = "समय सटीक किया जा रहा है…"
+unavailable = "उपलब्ध नहीं"
+
+[editor.export.turbo]
+title = "टर्बो एक्सपोर्ट"
+description = "हर CPU कोर और GPU का इस्तेमाल करके कहीं तेज़ी से एक्सपोर्ट करता है"
+warning = "एक्सपोर्ट पूरा होने तक आपका पूरा CPU, GPU और कई गुना ज़्यादा मेमोरी इस्तेमाल करता है। दूसरे ऐप्स धीमे हो सकते हैं, और आपका कंप्यूटर गर्म होकर ज़्यादा आवाज़ कर सकता है।"
+
+[editor.modal]
+cancel_export = "एक्सपोर्ट रद्द करें"
+cancel_export_message = "क्या आप वाकई एक्सपोर्ट रद्द करना चाहते हैं?"
+cancel_export_title = "एक्सपोर्ट रद्द करें?"
+keep_exporting = "एक्सपोर्ट जारी रखें"
+recording_retained = "रिकॉर्डिंग रखी गई"
+
+[editor.tabs.audio]
+isolation_balanced = "संतुलित"
+isolation_balanced_description = "आवाज़ की स्वाभाविक बारीकियों के साथ ज़्यादा साफ़ अलगाव।"
+isolation_light = "हल्का"
+isolation_light_description = "आपकी मूल आवाज़ और कमरे की ध्वनि ज़्यादा बनी रहती है।"
+isolation_strong = "तेज़"
+isolation_strong_description = "शोर वाली जगहों के लिए ज़्यादा अलगाव। आवाज़ का टेक्सचर बदल सकता है।"
+mic_volume = "माइक्रोफ़ोन वॉल्यूम"
+mute = "ऑडियो चलाएँ"
+stereo_mode = "माइक्रोफ़ोन स्टीरियो मोड"
+studio_sound_description = "बैकग्राउंड शोर कम करता है और आपकी आवाज़ का स्तर संतुलित करता है।"
+studio_sound_save_failed = "Studio Sound का डिफ़ॉल्ट सेव नहीं हो सका"
+system_volume = "सिस्टम ऑडियो वॉल्यूम"
+use_for_new = "नई रिकॉर्डिंग के लिए इस्तेमाल करें"
+
+[editor.tabs.audio.stereo]
+mono_left = "मोनो L"
+mono_right = "मोनो R"
+stereo = "स्टीरियो"
+
+[editor.tabs.camera]
+advanced_shadow = "छाया की एडवांस्ड सेटिंग्स"
+background = "बैकग्राउंड"
+corner_style = "कोने की स्टाइल"
+custom_position = "कस्टम पोज़िशन (कैनवास पर ड्रैग की गई)"
+keep_size_during_zoom = "ज़ूम के दौरान मूल आकार बनाए रखें"
+mirror = "कैमरा मिरर करें"
+position = "पोज़िशन"
+reset = "रीसेट करें"
+rounded_corners = "गोल कोने"
+shadow = "छाया"
+shadow_blur = "ब्लर"
+shadow_opacity = "अपारदर्शिता"
+shape_label = "कैमरा अनुपात"
+skin_smoothing = "त्वचा स्मूदिंग"
+size_during_zoom = "ज़ूम के दौरान आकार"
+size_label = "आकार"
+
+[editor.tabs.camera.blur]
+heavy = "ज़्यादा ब्लर"
+light = "हल्का ब्लर"
+off = "बंद"
+remove = "बैकग्राउंड हटाएँ"
+
+[editor.tabs.camera.shape]
+circle = "गोल"
+source = "मूल अनुपात"
+square = "वर्ग 1:1"
+
+[editor.tabs.camera.framing]
+wide = "क्षैतिज 16:9"
+standard = "मानक 4:3"
+portrait = "लंबवत 3:4"
+vertical = "लंबवत 9:16"
+more = "अन्य अनुपात…"
+back = "‹ सामान्य अनुपात"
+custom = "कस्टम अनुपात"
+adjust = "फ़्रेम समायोजित करें"
+horizontal = "क्षैतिज फ़्रेम"
+vertical_position = "लंबवत फ़्रेम"
+crop_hint = "कैनवास पर पूर्वावलोकन। केवल काटे गए अक्ष पर फ़्रेम बदलता है।"
+width = "चौड़ाई"
+height = "ऊँचाई"
+invalid = "1 से 100 तक पूर्णांक दर्ज करें। अनुपात 1:4 से 4:1 होना चाहिए।"
+done = "पूर्ण"
+apply = "लागू करें"
+
+[editor.tabs.captions]
+outline_color = "आउटलाइन का रंग"
+shadow_color = "छाया का रंग"
+edit_style = "उपशीर्षक शैली बदलें"
+style_live_note = "बदलाव इस वीडियो पर तुरंत लागू होते हैं। दोबारा उपयोग के लिए प्रीसेट के रूप में सहेजें।"
+translation_gap = "द्विभाषी अंतर"
+bottom_margin = "नीचे की दूरी"
+adjust_bottom_margin = "समायोजित करें…"
+spacing_scale_note = "दूरी 1080p पिक्सेल में है और वीडियो के आकार के साथ बदलती है।"
+source_style = "मूल पाठ"
+translation_style = "अनुवाद"
+active_word_highlight = "सक्रिय शब्द हाइलाइट करें"
+animation_section = "एनिमेशन"
+animation_style = "एनिमेशन स्टाइल"
+background_color = "बैकग्राउंड रंग"
+background_opacity = "बैकग्राउंड अपारदर्शिता"
+background_settings = "बैकग्राउंड सेटिंग्स"
+delete = "हटाएँ"
+deleting = "हटाया जा रहा है..."
+download = "{model} मॉडल डाउनलोड करें"
+download_note = "आपके सिस्टम पर एक बार डाउनलोड। सभी कैप्शन लोकल रूप से सेव रहते हैं।"
+downloading = "{model} डाउनलोड हो रहा है... {percent}%"
+fade_duration = "फ़ेड अवधि"
+font_family = "फ़ॉन्ट"
+font_settings = "फ़ॉन्ट सेटिंग्स"
+font_weight = "फ़ॉन्ट वेट"
+generate = "कैप्शन बनाएँ"
+generate_failed = "कैप्शन नहीं बन सके: {reason}"
+generating = "बनाया जा रहा है..."
+highlight_color = "हाइलाइट रंग"
+highlight_note = "यह Changlu में कैप्शन का पहला वर्ज़न है। कुछ स्थितियों में सक्रिय शब्द की हाइलाइटिंग गलत हो सकती है। हम इसे ठीक करने पर काम कर रहे हैं और यह आने वाले वर्ज़न में जारी होगा।"
+highlight_style = "हाइलाइट स्टाइल"
+horizontal_position = "हॉरिज़ॉन्टल पोज़िशन"
+keep_open = "मॉडल डाउनलोड होने तक Changlu खुला रखें। एडिटर दोबारा लोड होने पर अपने आप फिर से कनेक्ट हो जाएगा।"
+language_label = "भाषा"
+model_downloaded = "{model} मॉडल डाउनलोड हो गया"
+model_label = "मॉडल"
+position = "उपशीर्षक की स्थिति"
+refining_word_timings = "शब्दों का समय सुधारा जा रहा है…"
+reset_position = "पोज़िशन रीसेट करें"
+size_label = "आकार"
+style = "स्टाइल"
+text_color = "टेक्स्ट रंग"
+uppercase = "बड़े अक्षर"
+vertical_position = "वर्टिकल पोज़िशन"
+outline_width = "आउटलइन क मटई"
+shadow_opacity = "छय क तवत"
+shadow_size = "छय क फलव"
+more_styles = "अधक शलय"
+preview_original = "清晰表达每一步"
+preview_translation = "Make every step clear"
+outline = "आउटलइन"
+shadow = "छय"
+show_background = "पषभम"
+find_replace = "खज और बदल"
+manage_models = "मडल पबधत कर…"
+cloud_ready = "API कज कचन म सहज गई"
+cloud_settings = "सटग"
+cloud_setup = "कउड पहचन सट कर"
+
+[editor.tabs.captions.animation]
+bounce = "बाउंस"
+none = "कोई नहीं"
+pop = "पॉप"
+
+[editor.tabs.captions.highlight]
+color = "रंग"
+pill = "पिल"
+
+[editor.tabs.captions.language]
+ar = "अरबी"
+auto = "अपने आप पहचानें"
+bn = "बांग्ला"
+de = "जर्मन"
+en = "अंग्रेज़ी"
+es = "स्पैनिश"
+fa = "फ़ारसी"
+fr = "फ़्रेंच"
+gu = "गुजराती"
+he = "हिब्रू"
+hi = "हिन्दी"
+it = "इतालवी"
+ja = "जापानी"
+ko = "कोरियाई"
+mr = "मराठी"
+nl = "डच"
+pa = "पंजाबी"
+pl = "पोलिश"
+pt = "पुर्तगाली"
+ru = "रूसी"
+sk = "स्लोवाक"
+ta = "तमिल"
+te = "तेलुगु"
+tr = "तुर्की"
+ur = "उर्दू"
+zh = "चीनी"
+
+[editor.tabs.captions.model]
+medium = "मध्यम"
+medium_description = "धीमा, ज़्यादा सटीक"
+small = "छोटा"
+small_description = "सबसे छोटा डाउनलोड"
+qwen = "Qwen3-ASR 0.6B"
+qwen_description = "चन वरन क लए · सनय रप स चलत ह"
+
+[editor.tabs.captions.preset]
+screen_recording = "स्क्रीन रिकॉर्डिंग"
+screen_recording_description = "पतली आउटलाइन के साथ Noto Sans SC और Inter"
+tech_tutorial = "तकनीकी ट्यूटोरियल"
+tech_tutorial_description = "ज़्यादा स्पष्ट आउटलाइन के साथ Sarasa Gothic SC और Montserrat"
+documentary = "डॉक्यूमेंट्री"
+documentary_description = "पतली आउटलाइन के साथ Noto Serif SC और Source Serif 4"
+dark_background = "हल्की काली पृष्ठभूमि"
+light_background = "साफ़ सफ़ेद पृष्ठभूमि"
+classic = "हल्की काली पृष्ठभूमि"
+classic_description = "हल्की काली पृष्ठभूमि पर सफेद पाठ"
+highlight = "हाइलाइट"
+highlight_description = "सक्रिय शब्द के पीछे पिल के साथ बोल्ड बड़े अक्षर।"
+karaoke = "कराओके"
+karaoke_description = "बोलने के साथ शब्द चमकते हैं।"
+minimal = "मिनिमल"
+minimal_description = "बिना बैकग्राउंड के हल्का आउटलाइन टेक्स्ट।"
+pop = "पॉप"
+pop_description = "चटक रंग के साथ उभरते मज़ेदार बड़े अक्षर।"
+white_outline = "सफद · कल आउटलइन"
+black_outline = "कल · सफद आउटलइन"
+
+[editor.tabs.corner]
+rounded = "गोल"
+squircle = "स्क्वर्कल"
+
+[editor.tabs.cursor]
+friction = "घर्षण"
+hide_when_idle = "निष्क्रिय होने पर छिपाएँ"
+inactivity_delay = "निष्क्रियता देरी"
+mass = "द्रव्यमान"
+movement_style = "कर्सर मूवमेंट स्टाइल"
+show = "कर्सर दिखाएँ"
+size_label = "आकार"
+smooth_movement = "स्मूथ मूवमेंट"
+style_label = "कर्सर स्टाइल"
+svg_cursors = "उच्च क्वालिटी SVG कर्सर"
+tension = "तनाव"
+tilt = "झुकाव"
+
+[editor.tabs.cursor.style]
+fast = "तेज़"
+fast_description = "फुर्तीला, करीब से फ़ॉलो करता है"
+mellow = "नरम"
+mellow_description = "संतुलित, स्वाभाविक मूवमेंट"
+slow = "धीमा"
+slow_description = "लंबा, बहता हुआ मूवमेंट"
+smooth = "स्मूथ"
+smooth_description = "मुलायम, तैरता हुआ मूवमेंट"
+
+[editor.tabs.keyboard]
+animation = "एनिमेशन"
+background_color = "बैकग्राउंड रंग"
+background_opacity = "बैकग्राउंड अपारदर्शिता"
+background_settings = "बैकग्राउंड सेटिंग्स"
+behavior = "व्यवहार"
+changed_during_generation = "बनाते समय टाइमलाइन या कीबोर्ड सेटिंग्स बदल गईं। फिर से कोशिश करें।"
+fade_duration = "फ़ेड अवधि"
+font_family = "फ़ॉन्ट"
+font_settings = "फ़ॉन्ट सेटिंग्स"
+font_weight = "फ़ॉन्ट वेट"
+generating = "कीबोर्ड सेगमेंट बनाए जा रहे हैं..."
+grouping_threshold = "ग्रुपिंग सीमा"
+linger_duration = "दिखने की अवधि"
+load_failed = "रिकॉर्डिंग डेटा लोड नहीं हो सका: {error}"
+no_presses = "कोई रिकॉर्ड किया गया की-प्रेस नहीं मिला।"
+position = "पोज़िशन"
+regenerate = "कीबोर्ड सेगमेंट दोबारा बनाएँ"
+show_modifiers = "मॉडिफ़ायर दिखाएँ"
+show_special_keys = "विशेष कुंजियाँ दिखाएँ"
+size_label = "आकार"
+text_color = "टेक्स्ट रंग"
+timeline_unavailable = "प्रोजेक्ट टाइमलाइन उपलब्ध नहीं है।"
+timeline_unreadable = "प्रोजेक्ट टाइमलाइन पढ़ी नहीं जा सकी।"
+uppercase = "बड़े अक्षर"
+
+[editor.tabs.position]
+bottom_center = "नीचे बीच में"
+bottom_left = "नीचे बाएँ"
+bottom_right = "नीचे दाएँ"
+manual = "मैनुअल"
+top_center = "ऊपर बीच में"
+top_left = "ऊपर बाएँ"
+top_right = "ऊपर दाएँ"
+
+[editor.tabs.sync]
+auto_description = "ऑडियो को वीडियो के साथ सिंक रखने के लिए Changlu ने ये ऑफ़सेट अपने आप निकाले हैं। अगर अब भी कुछ गड़बड़ लगे, तो इन्हें बदलें।"
+auto_synced = "अपने आप सिंक"
+camera = "कैमरा ऑफ़सेट"
+clip = "क्लिप {number}"
+description = "अगर ऑडियो या कैमरा स्क्रीन रिकॉर्डिंग से सिंक से बाहर हो जाए, तो स्रोत ऑफ़सेट को बारीकी से ठीक करें।"
+microphone = "माइक्रोफ़ोन ऑफ़सेट"
+system_audio = "सिस्टम ऑडियो ऑफ़सेट"
+title = "सिंक"
+
+[editor.tabs.weight]
+bold = "बोल्ड"
+medium = "मीडियम"
+normal = "सामान्य"
+
+[editor.tabs.font]
+source_han_serif = "Source Han Serif"
+songgu_hei = "SongGu Hei"
+songgu_rounded = "SongGu Rounded"
+sarasa_gothic = "Sarasa Gothic"
+gensen_rounded_tw = "GenSen Rounded · पारंपरिक चीनी"
+inter = "Inter"
+montserrat = "Montserrat"
+source_serif = "Source Serif 4"
+system_sans_serif = "सिस्टम Sans-Serif"
+system_serif = "सिस्टम Serif"
+system_monospace = "सिस्टम Monospace"
+lxgw_wenkai = "LXGW WenKai"
+smiley_sans = "Smiley Sans"
+source_han_sans = "Source Han Sans"
+
+[editor.shape]
+stroke = "स्ट्रोक"
+width = "चौड़ाई"
+fill = "फ़िल"
+fill_opacity = "फ़िल अपारदर्शिता"
+corner_radius = "कोने की गोलाई"
+arrowhead = "तीर का सिरा"
+number = "संख्या"
+look = "रूप"
+shadow = "छाया"
+animation = "एनिमेशन"
+draw = "शेप बनाएं"
+toolbar = "शेप"
+draw_hint = "बनाने के लिए प्रीव्यू पर ड्रैग करें। रखने के लिए क्लिक करें।"
+decrease = "घटाएं"
+increase = "बढ़ाएं"
+
+[editor.shape.kinds]
+arrow = "तीर"
+line = "रेखा"
+rectangle = "आयत"
+ellipse = "दीर्घवृत्त"
+highlight = "हाइलाइट"
+badge = "चरण"
+
+[editor.shape.heads]
+filled = "भरा हुआ"
+open = "खुला"
+double = "दोहरा"
+
+[editor.shape.animations]
+none = "कोई नहीं"
+fade = "फ़ेड"
+scale = "स्केल"
+draw = "ड्रॉ"
+
+[editor.timeline]
+add_shot = "शॉट जोड़ें"
+add_shot_with_look = "शॉट जोड़ें · {look} · {seconds} सेकंड"
+paused = "रुका हुआ"
+title = "टाइमलाइन"
+
+[editor.timeline.empty]
+record_audio = "रिकॉर्ड करने के लिए क्लिक करें"
+add_scene = "सीन जोड़ें"
+captions = "कोई कैप्शन नहीं"
+keyboard = "कोई कीबोर्ड इवेंट नहीं"
+scene = "अपनी स्क्रीन और कैमरे के बीच लेआउट बदलें"
+
+[editor.timeline.picker]
+audio = "बैकग्राउंड म्यूज़िक जोड़ें या अपना ऑडियो इम्पोर्ट करें।"
+caption = "अपनी रिकॉर्डिंग को अपने आप ऑन-स्क्रीन सबटाइटल में बदलें।"
+clip = "आपकी रिकॉर्ड की गई स्क्रीन फ़ुटेज।"
+image = "अपनी रिकॉर्डिंग में इमेज जोड़ें।"
+keyboard = "टाइप करते समय स्क्रीन पर की-प्रेस दिखाएँ।"
+mask = "स्क्रीन के निजी हिस्सों को धुंधला या काला करें।"
+scene = "अपनी स्क्रीन और कैमरे के बीच लेआउट बदलें।"
+scene_unavailable = "सीन इस्तेमाल करने के लिए कैमरे के साथ रिकॉर्ड करें।"
+shape = "अपनी रिकॉर्डिंग पर तीर, बॉक्स, गोले और हाइलाइट बनाएं।"
+style = "समय के साथ बैकग्राउंड, कैमरा और कर्सर सेटिंग्स बदलें।"
+text_overlay = "कैनवास पर कस्टम टेक्स्ट ओवरले और टाइटल जोड़ें।"
+three_d = "सीन को 3D पर्सपेक्टिव में झुकाएँ।"
+zoom = "स्मूथ ज़ूम-इन जो एक्शन के साथ चलते हैं।"
+
+[editor.timeline.remove]
+audio = "ऑडियो ट्रैक हटाएँ।"
+captions = "कैप्शन ट्रैक हटाएँ।"
+clip = "क्लिप ट्रैक हटाएँ।"
+image = "इमेज ट्रैक हटाएँ।"
+keyboard = "कीबोर्ड ट्रैक हटाएँ।"
+mask = "मास्क ट्रैक हटाएँ।"
+scene = "सीन ट्रैक हटाएँ।"
+shape = "शेप ट्रैक हटाएं।"
+style = "स्टाइल ट्रैक हटाएँ।"
+text_track = "टेक्स्ट ट्रैक हटाएँ।"
+three_d = "3D ट्रैक हटाएँ।"
+zoom = "ज़ूम ट्रैक हटाएँ।"
+
+[editor.timeline.scene]
+camera_only = "सिर्फ़ कैमरा"
+default = "डिफ़ॉल्ट"
+floating = "फ़्लोटिंग"
+hide_camera = "कैमरा छिपाएँ"
+split_screen = "स्प्लिट स्क्रीन"
+
+[editor.timeline.segment]
+audio = "ऑडियो"
+automatic_zoom = "ऑटोमैटिक ज़ूम"
+caption = "कैप्शन"
+clip = "क्लिप"
+cursor_hidden = "कर्सर छिपा है"
+highlight = "हाइलाइट"
+label = "लेबल"
+manual_zoom = "मैनुअल ज़ूम"
+muted = "म्यूट"
+numbered_clip = "क्लिप {number}"
+sensitive = "संवेदनशील"
+
+[editor.timeline.track]
+audio = "ऑडियो"
+captions = "कैप्शन"
+clip = "क्लिप"
+image = "इमेज"
+keyboard = "कीबोर्ड"
+layer = "लेयर"
+mask = "मास्क"
+scene = "सीन"
+shape = "शेप"
+style = "स्टाइल"
+text_track = "टेक्स्ट"
+video = "वीडियो"
+zoom = "ज़ूम"
+
+[editor.transcript]
+back_to_captions = "उपशीर्षक पर वापस जाएँ"
+cleanup = "साफ़ करें"
+cleanup_tooltip = "फ़िलर शब्द हटाएँ और ठहराव छोटे करें"
+delete_matches = "सभी हटाएँ"
+delete_matches_tooltip = "हर मिलान को वीडियो से काटें"
+empty_description = "इस कंप्यूटर पर इस रिकॉर्डिंग को ट्रांसक्राइब करें, फिर उसका टेक्स्ट बदलकर वीडियो एडिट करें।"
+empty_title = "अभी कोई ट्रांसक्रिप्ट नहीं"
+hint = "किसी शब्द पर जाने के लिए उस पर क्लिक करें। शब्द चुनें और डिलीट कुंजी दबाएँ, वे वीडियो से कट जाएँगे।"
+next_match = "अगला मिलान"
+no_audio = "इस रिकॉर्डिंग में ट्रांसक्राइब करने के लिए कोई ऑडियो नहीं है।"
+previous_match = "पिछला मिलान"
+restore_blocked = "यह हिस्सा टाइमलाइन में काटा गया था। इसे वापस लाने के लिए पूर्ववत करें या क्लिप का किनारा खींचें।"
+restore_hint = { one = "{count} शब्द वापस लाने के लिए क्लिक करें", other = "{count} शब्द वापस लाने के लिए क्लिक करें" }
+restore_transition = "इसे वापस लाने के लिए इस कट के पास का ट्रांज़िशन हटाएँ।"
+search = "खोजें"
+search_count = "{total} में से {current}"
+search_none = "कोई मिलान नहीं"
+search_placeholder = "ट्रांसक्रिप्ट में खोजें"
+seconds = "{value} सेकंड"
+selection = { one = "{count} शब्द चुना गया, {seconds} सेकंड", other = "{count} शब्द चुने गए, {seconds} सेकंड" }
+selection_cut = { one = "{count} कटा हुआ शब्द चुना गया। वापस लाने के लिए डिलीट कुंजी दबाएँ।", other = "{count} कटे हुए शब्द चुने गए। वापस लाने के लिए डिलीट कुंजी दबाएँ।" }
+skipped_hold = { one = "{count} कट छोड़ा गया क्योंकि फ़ुलस्क्रीन टेक्स्ट कार्ड उस फ़्रेम को रोके हुए है", other = "{count} कट छोड़े गए क्योंकि फ़ुलस्क्रीन टेक्स्ट कार्ड उन फ़्रेम को रोके हुए हैं" }
+skipped_last_clip = "आखिरी क्लिप को काटा नहीं जा सकता।"
+skipped_transition = { one = "{count} कट छोड़ा गया क्योंकि वह ट्रांज़िशन को छूता है", other = "{count} कट छोड़े गए क्योंकि वे ट्रांज़िशन को छूते हैं" }
+transcribe = "ट्रांसक्राइब करें"
+transcribing = "ट्रांसक्राइब हो रहा है…"
+words = { one = "{count} शब्द", other = "{count} शब्द" }
+replace = "बदल"
+replace_all = "सभ बदल"
+replace_placeholder = "इसस बदल"
+replaced = "{count} बदल गए"
+
+[editor.transcript.fillers]
+discourse = "फ़िलर वाक्यांश"
+false_start = "अधूरी शुरुआत"
+hesitation = "हिचक"
+listen = "सुनें"
+none = "इन श्रेणियों में कोई फ़िलर शब्द नहीं बचा"
+repetition = "दोहराए गए शब्द"
+title = "फ़िलर शब्द"
+action_cut = "कट"
+action_hide = "कपन छपए"
+action_keep = "रख"
+apply_suggestions = "सझव लग कर"
+by_term = "शब क अनसर समयजत कर"
+needs_review = "धन दन यग ({count})"
+occurrences = { one = "{count} सन", other = "{count} सन" }
+shorter_by = "{value} सकड छट"
+suggestion_summary = "सझव: कट {cut}, छपए {hide}, रख {keep}"
+term_suggestion = "सझव: कट {cut}, छपए {hide}, रख {keep}"
+
+[editor.transcript.pauses]
+apply = "छोटा करें"
+keep = "इतना करें"
+longer_than = "इससे लंबे ठहराव"
+none = "इतने लंबे ठहराव नहीं हैं"
+summary = { one = "{count} ठहराव, {seconds} सेकंड बचेंगे", other = "{count} ठहराव, {seconds} सेकंड बचेंगे" }
+title = "ठहराव"
+
+[editor.window]
+audio_filter = "ऑडियो"
+audio_segment_changed = "यह ऑडियो सेगमेंट बदल गया है। इसे चुनें और फिर से बदलने के लिए फ़ाइल चुनें।"
+crop = "क्रॉप"
+crop_tooltip = "वीडियो क्रॉप करें"
+no_room_for_3d_shot = "एक और 3D शॉट के लिए जगह नहीं है"
+redo = "फिर करें"
+save_failed = "{path} सेव नहीं हो सका। एडिटर खुला रखें और फिर से कोशिश करें: {error}"
+undo = "पहले जैसा करें"
+
+[editor.window.add_track]
+hide_3d = "3D ट्रैक छिपाएँ।"
+more = "और"
+
+[editor.window.aspect]
+auto = "ऑटो"
+classic = "क्लासिक"
+classic_ratio = "क्लासिक ⋅4:3"
+square = "वर्ग"
+square_ratio = "वर्ग ⋅1:1"
+tall = "लंबा"
+tall_ratio = "लंबा ⋅3:4"
+tooltip = "आस्पेक्ट रेशियो"
+vertical = "वर्टिकल"
+vertical_ratio = "वर्टिकल ⋅9:16"
+wide = "वाइड"
+wide_ratio = "वाइड ⋅16:9"
+
+[editor.window.audio_import]
+move_playhead = "ऑडियो जोड़ने के लिए टाइमलाइन पर मान्य स्थान चुनें।"
+unreadable = "यह ऑडियो फ़ाइल पढ़ी नहीं जा सकती। ऐसी ऑडियो फ़ाइल चुनें जो सही ढंग से चलती हो।"
+copy_failed = "ऑडियो फ़ाइल कॉपी नहीं हो सकी: {error}"
+directory_failed = "ऑडियो फ़ोल्डर नहीं बन सका: {error}"
+no_extension = "ऑडियो फ़ाइल का कोई एक्सटेंशन नहीं है"
+not_found = "ऑडियो फ़ाइल नहीं मिली: {path}"
+unsupported = "असमर्थित ऑडियो फ़ॉर्मैट: .{extension}"
+
+[editor.window.busy]
+clip_import = "इस रिकॉर्डिंग को बंद करने या हटाने से पहले क्लिप इम्पोर्ट पूरा होने दें।"
+export = "इस रिकॉर्डिंग को बंद करने या हटाने से पहले एक्सपोर्ट या उसका रद्द होना पूरा होने दें।"
+opening = "हटाने से पहले रिकॉर्डिंग को पूरी तरह खुलने दें।"
+save_before_delete_failed = "हटाने से पहले रिकॉर्डिंग सेव नहीं हो सकी: {error}"
+
+[editor.window.camera3d_lane]
+add_shot = "+ शॉट जोड़ें"
+auto_scene = "ऑटो सीन"
+how_many = "कितने शॉट?"
+prompt = "अपनी रिकॉर्डिंग में सिनेमैटिक 3D शॉट जोड़ें"
+
+[editor.window.clip_menu]
+more = "और सेटिंग्स"
+audio = "ऑडियो"
+delete = "क्लिप हटाएँ"
+delete_only_clip = "इकलौती क्लिप नहीं हटाई जा सकती"
+hide_cursor = "कर्सर छिपाएँ"
+hide_cursor_description = "यह क्लिप चलते समय फ़ेड हो जाता है"
+keep_pitch = "पिच बनाए रखें"
+match_speed = "स्पीड से मिलाएँ"
+merge_next = "अगली क्लिप से जोड़ें"
+merge_previous = "पिछली क्लिप से जोड़ें"
+mute = "म्यूट"
+mute_clip = "क्लिप म्यूट करें"
+mute_clip_description = "इस क्लिप का ऑडियो बंद करें"
+rename = "क्लिप का नाम बदलें"
+speed = "स्पीड"
+split = "प्लेहेड पर विभाजित करें"
+split_hint = "प्लेहेड को इस क्लिप के अंदर ले जाएँ"
+volume = "वॉल्यूम"
+transition_seconds = "{seconds} सेकंड"
+
+[editor.window.clip_menu.merge_blocker]
+edge = "उस तरफ़ कोई क्लिप नहीं है"
+different_recording = "अलग रिकॉर्डिंग से है"
+gap = "इनके बीच की फ़ुटेज काटी गई है"
+speed = "पहले क्लिप की स्पीड एक जैसी करें"
+
+[editor.window.frame]
+add_tooltip = "फ़्रेम जोड़ें"
+browser = "ब्राउज़र"
+browser_description = "एड्रेस बार के साथ ब्राउज़र फ़्रेम"
+button = "फ़्रेम"
+dark = "डार्क"
+global = "ग्लोबल फ़्रेम · जहाँ भी स्टाइल बैकग्राउंड लेती है, वहाँ लागू होता है।"
+heading = "फ़्रेम"
+light = "लाइट"
+macbook_description = "रिकॉर्डिंग के चारों ओर लैपटॉप बेज़ेल"
+macos_description = "ट्रैफ़िक लाइट बटन के साथ विंडो फ़्रेम"
+none = "कोई नहीं"
+none_description = "रिकॉर्डिंग को जैसी है वैसी दिखाएँ"
+style_changed = "यह स्टाइल बदल गई है। फ़्रेम बंद करके फिर से खोलें।"
+style_only = "सिर्फ़ स्टाइल {index} · ग्लोबल सेटिंग्स नहीं बदलतीं।"
+style_only_override = "सिर्फ़ स्टाइल {index} · बदलाव करने पर इसका अपना बैकग्राउंड चालू हो जाता है।"
+theme = "थीम"
+title = "टाइटल"
+url = "URL"
+window_title_placeholder = "विंडो टाइटल"
+windows_description = "विंडो कंट्रोल के साथ टाइटल बार"
+
+[editor.window.header]
+delete_recording = "रिकॉर्डिंग हटाएँ"
+export = "एक्सपोर्ट"
+open_bundle = "रिकॉर्डिंग बंडल खोलें"
+presets = "प्रीसेट"
+
+[editor.window.overlay]
+title_hint = "शीर्षक जोड़ें (T)"
+redact = "जानकारी छिपाएँ"
+redact_hint = "छिपाने का क्षेत्र बनाएँ (R)"
+redact_draw = "क्षेत्र ढकने के लिए खींचें। रद्द करने के लिए Esc दबाएँ।"
+redact_range = "क्षेत्र छिपाने के लिए प्लेहेड को रिकॉर्डिंग पर ले जाएँ।"
+pasted_image = "पेस्ट की गई छवि"
+paste_failed = "छवि पेस्ट नहीं हो सकी। फ़ाइल से आयात करके देखें।"
+
+[editor.window.image]
+changed = "बदलने के लिए चुनते समय यह इमेज बदल गई। इसे चुनें और फिर से कोशिश करें।"
+filter = "इमेज"
+recording_unavailable = "इस इमेज के लिए रिकॉर्डिंग अब उपलब्ध नहीं है। प्रोजेक्ट फिर से खोलें।"
+
+[editor.window.open]
+damaged = "इस रिकॉर्डिंग के वीडियो ट्रैक नहीं खुल सके। बंडल खराब लगता है।"
+failed = "यह रिकॉर्डिंग नहीं खुल सकी"
+media_failed = "इस रिकॉर्डिंग का मीडिया पढ़ा नहीं जा सका: {error}"
+meta_failed = "रिकॉर्डिंग मेटाडेटा लोड नहीं हो सका: {error}"
+no_segments = "रिकॉर्डिंग में कोई सेगमेंट नहीं है। हो सकता है पहले इसे रिकवर करना पड़े।"
+not_found = "वीडियो पाथ {path} नहीं मिला!"
+not_studio = "Studio के अलावा दूसरी रिकॉर्डिंग एडिट नहीं की जा सकतीं"
+
+[editor.window.presets]
+apply = "लागू करें"
+create = "बनाएँ"
+create_new = "नया प्रीसेट बनाएँ"
+create_title = "प्रीसेट बनाएँ"
+default = "डिफ़ॉल्ट"
+default_badge = "डिफ़ॉल्ट"
+delete = "हटाएँ"
+delete_confirm = "क्या आप वाकई \"{name}\" हटाना चाहते हैं?"
+delete_title = "प्रीसेट हटाएँ"
+name_placeholder = "प्रीसेट का नाम"
+none_saved = "कोई सेव किया गया प्रीसेट नहीं"
+rename = "नाम बदलें"
+rename_title = "प्रीसेट का नाम बदलें"
+save_settings = "सेटिंग्स को प्रीसेट में सेव करें"
+set_default = "डिफ़ॉल्ट बनाएँ"
+
+[editor.window.preview]
+full = "पूरा"
+half = "आधा"
+quarter = "एक-चौथाई"
+
+[editor.window.text_menu]
+copy_style = "स्टाइल कॉपी करें"
+copy_style_first = "पहले कोई स्टाइल कॉपी करें"
+delete_segment = "टेक्स्ट सेगमेंट हटाएँ"
+delete_segments = "टेक्स्ट सेगमेंट हटाएँ"
+paste_style = "स्टाइल पेस्ट करें"
+paste_style_all = "सभी चुने गए पर स्टाइल पेस्ट करें"
+segments = { one = "{count} टेक्स्ट सेगमेंट", other = "{count} टेक्स्ट सेगमेंट" }
+untitled = "टेक्स्ट"
+
+[editor.window.title]
+invalid_length = "बिना लाइन ब्रेक के 1–100 अक्षरों का नाम दर्ज करें।"
+not_saved = "टाइटल सेव नहीं हुआ"
+not_saved_message = "{error}\n\nआपका टाइटल अब भी एडिटर में है। इसे फिर से सेव करने की कोशिश करें।"
+read_failed = "{path} का रिकॉर्डिंग टाइटल पढ़ा नहीं जा सका: {error}"
+save_failed = "{path} का रिकॉर्डिंग टाइटल सेव नहीं हो सका: {error}"
+
+[editor.window.track]
+clear_all = "सब साफ़ करें"
+delete = "हटाएँ"
+
+[editor.window.track_menu]
+hide_row = "यह पंक्ति छिपाएँ"
+mute_row = "यह पंक्ति म्यूट करें"
+show_row = "यह पंक्ति दिखाएँ"
+unmute_row = "अनम्यूट करें"
+add_music = "संगीत जोड़ें"
+audio_settings = "वॉल्यूम और फ़ेड"
+caption_settings = "कैप्शन सेटिंग"
+mixed = "मिश्रित"
+more = "और विकल्प"
+remove_fillers = "ठहराव और भराव शब्द हटाएँ"
+
+[editor.window.transition]
+title = "ट्रांज़िशन"
+add = "ट्रांज़िशन जोड़ें"
+duration = "अवधि"
+remove = "ट्रांज़िशन हटाएँ"
+cross_fade = "क्रॉस डिज़ॉल्व"
+fade_through_black = "काले में फ़ेड"
+fade_through_white = "सफ़ेद में फ़ेड"
+push_left = "बाईं ओर पुश"
+push_right = "दाईं ओर पुश"
+push_up = "ऊपर पुश"
+push_down = "नीचे पुश"
+wipe_left = "बाईं ओर वाइप"
+wipe_right = "दाईं ओर वाइप"
+wipe_up = "ऊपर वाइप"
+wipe_down = "नीचे वाइप"
+zoom = "ज़ूम"
+
+[editor.window.transport]
+done_splitting = "विभाजन पूरा"
+play_pause = "वीडियो चलाएँ/रोकें"
+speed = "वीडियो की गति"
+split = "विभाजित करें"
+split_tooltip = "विभाजित करने के लिए किसी सेगमेंट पर क्लिक करें। खत्म करने के लिए Esc दबाएँ।"
+zoom_in = "ज़ूम इन"
+zoom_out = "ज़ूम आउट"
+
+[editor.window.zoom_lane]
+generate = "बनाएँ"
+generating = "बनाया जा रहा है…"
+no_clicks = "ज़ूम करने के लिए कोई क्लिक नहीं मिला। जोड़ने के लिए लेन पर खींचें।"
+prompt = "ज़ूम अपने आप जोड़ें"
+
+[editor.markers]
+add = "मार्कर जोड़ें"
+button = { one = "{count} मार्कर", other = "{count} मार्कर" }
+default_name = "मार्कर {number}"
+delete = "मार्कर हटाएँ"
+done = "हो गया"
+edit = "मार्कर संपादित करें"
+empty = "अभी कोई मार्कर नहीं है। प्लेहेड को मार्क करने के लिए M दबाएँ, या रिकॉर्ड करते समय मार्कर जोड़ें।"
+hidden = { one = "{count} मार्कर काटे गए हिस्से में है।", other = "{count} मार्कर काटे गए हिस्सों में हैं।" }
+next = "अगला मार्कर"
+previous = "पिछला मार्कर"
+split = "मार्कर पर क्लिप विभाजित करें"
+stack = { one = "{count} मार्कर। देखने के लिए क्लिक करें।", other = "{count} मार्कर पास-पास हैं। देखने के लिए क्लिक करें।" }
+title = "मार्कर"
+
+[ui]
+coming_soon = "जल्द आ रहा है"
+
+[ui.selection]
+audio = { one = "{count} ऑडियो सेगमेंट चुना गया", other = "{count} ऑडियो सेगमेंट चुने गए" }
+caption = { one = "{count} कैप्शन सेगमेंट चुना गया", other = "{count} कैप्शन सेगमेंट चुने गए" }
+delete = "हटाएँ"
+done = "हो गया"
+image = { one = "{count} इमेज सेगमेंट चुना गया", other = "{count} इमेज सेगमेंट चुने गए" }
+keyboard = { one = "{count} कीबोर्ड सेगमेंट चुना गया", other = "{count} कीबोर्ड सेगमेंट चुने गए" }
+mask = { one = "{count} मास्क सेगमेंट चुना गया", other = "{count} मास्क सेगमेंट चुने गए" }
+scene = { one = "{count} सीन सेगमेंट चुना गया", other = "{count} सीन सेगमेंट चुने गए" }
+segments = { one = "{count} सेगमेंट चुना गया", other = "{count} सेगमेंट चुने गए" }
+select_all = "सभी चुनें"
+shape = { one = "{count} शेप चुना गया", other = "{count} शेप चुने गए" }
+style = { one = "{count} स्टाइल सेगमेंट चुना गया", other = "{count} स्टाइल सेगमेंट चुने गए" }
+text_segments = { one = "{count} टेक्स्ट सेगमेंट चुना गया", other = "{count} टेक्स्ट सेगमेंट चुने गए" }
+three_d = { one = "{count} 3D सेगमेंट चुना गया", other = "{count} 3D सेगमेंट चुने गए" }
+zoom = { one = "{count} चुना गया", other = "{count} चुने गए" }
+zoom_all = { one = "{count} चुना गया", other = "सभी {count} चुने गए" }
+zoom_some = { one = "{total} में से {count} चुना गया", other = "{total} में से {count} चुने गए" }
+
+[dialog.quit]
+canceled = "बाहर निकलना रद्द किया गया: {error}। Changlu खुला रहेगा ताकि आप रिकॉर्डिंग पूरी या रिकवर कर सकें।"
+files_kept = "अब तक रिकॉर्ड की गई हर चीज़ रिकॉर्डिंग के फ़ोल्डर में रहती है।"
+keep_open = "Changlu खुला रखें"
+pending = "रिकॉर्डिंग अभी बंद हो रही है, इसलिए बाहर निकलना रद्द किया गया। Changlu खुला रहेगा। उपलब्ध होते ही रोकें का इस्तेमाल करें, फिर दोबारा बाहर निकलने की कोशिश करें।"
+quit_anyway = "फिर भी बंद करें"
+still_open = "Changlu अभी भी खुला है"
+unconfirmed = "रिकॉर्डिंग बंद होने की पुष्टि नहीं हो सकी, इसलिए बाहर निकलना रद्द किया गया। Changlu खुला रहेगा। रोकें का इस्तेमाल करें, फिर दोबारा बाहर निकलने की कोशिश करें।"
+
+[dialog.update]
+disabled = "इस संस्करण के लिए अपडेट बंद हैं।"
+exit_timed_out = "Changlu समय पर बंद नहीं हो सका। आप मौजूदा वर्ज़न का इस्तेमाल जारी रख सकते हैं। बाद में फिर से अपडेट करें।"
+already_getting = "Changlu पहले से ही वर्ज़न {version} तैयार कर रहा है।"
+available = "Changlu का वर्ज़न {version} उपलब्ध है। Changlu इसे बैकग्राउंड में डाउनलोड करेगा और इंस्टॉल के लिए तैयार होने पर आपको बताएगा।"
+busy = "Changlu अपडेट करने से पहले अपनी रिकॉर्डिंग, एक्सपोर्ट, अपलोड, इम्पोर्ट या ट्रांसक्रिप्शन पूरा करें।"
+busy_title = "Changlu व्यस्त है"
+check_failed = "अपडेट की जाँच नहीं हो सकी: {error}"
+download = "डाउनलोड करें"
+download_failed = "वर्ज़न {version} डाउनलोड नहीं हो सका: {error}"
+failed = "{message}\n\nआप सबसे नया वर्ज़न कभी भी github.com/joeseesun/capwise/releases से डाउनलोड कर सकते हैं।"
+install_failed = "वर्ज़न {version} इंस्टॉल नहीं हो सका: {error}"
+later = "बाद में"
+no_update = "आप पहले से ही Changlu का सबसे नया वर्ज़न इस्तेमाल कर रहे हैं।"
+no_update_title = "कोई अपडेट उपलब्ध नहीं है"
+not_now = "अभी नहीं"
+package_not_installed = "पैकेज इंस्टॉल नहीं हुआ। सिस्टम प्रॉम्प्ट को मंज़ूरी दें, या इसे github.com/joeseesun/capwise/releases से इंस्टॉल करें।"
+ready = "Changlu {version} तैयार है। अपडेट पूरा करने के लिए Changlu रीस्टार्ट करें।"
+restart_now = "अभी रीस्टार्ट करें"
+title = "Changlu अपडेट करें"
+
+[message.recording]
+task_failed = "रिकॉर्डिंग का काम विफल हो गया।"
+startup_failed = "रिकॉर्डिंग शुरू नहीं हो सकी"
+ended_unexpectedly = "रिकॉर्डिंग अचानक बंद हो गई।"
+stop_task_failed_plain = "रोकने का काम विफल हो गया।"
+stop_not_acknowledged = "कैप्चर रुकने की पुष्टि नहीं हुई"
+capture_state_timed_out = "कैप्चर की स्थिति की पुष्टि करते समय टाइम आउट हो गया"
+pause_not_acknowledged = "कैप्चर ने माँगी गई पॉज़ स्थिति की पुष्टि नहीं की"
+cleanup_unconfirmed_files_kept = "कैप्चर की सफ़ाई की पुष्टि नहीं हुई। लोकल फ़ाइलें सुरक्षित हैं; फिर से रोकने के लिए Ctrl+Shift+F9 दबाएँ।"
+cleanup_unconfirmed_retry = "कैप्चर की सफ़ाई की पुष्टि नहीं हुई; फिर से रोकें।"
+discard_not_acknowledged = "Studio रिकॉर्डिंग हटाते समय कैप्चर रुकने की पुष्टि नहीं हुई; लोकल रिकॉर्डिंग सुरक्षित है"
+window_still_resizing = "विंडो का आकार अभी बदल रहा है। फिर से शुरू करके देखें।"
+startup_cancelled = "रिकॉर्डिंग शुरू करना रद्द हुआ; लोकल फ़ाइलें सुरक्षित हैं"
+instant_cleanup_unconfirmed = "Instant कैप्चर की सफ़ाई की पुष्टि नहीं हुई; लोकल फ़ाइलें सुरक्षित हैं"
+finalization_no_result = "रिकॉर्डिंग पूरी करने का काम बिना नतीजे के खत्म हो गया। आपकी फ़ाइलें सुरक्षित रखी गई हैं।"
+stopped_metadata_unsaved = "कैप्चर रुक गया, लेकिन उसका मेटाडेटा सेव नहीं हो सका; लोकल फ़ाइलें सुरक्षित हैं"
+discard_stop_unconfirmed = "Studio रिकॉर्डिंग हटाते समय कैप्चर रुकने की पुष्टि नहीं हुई; लोकल फ़ाइलें सुरक्षित हैं"
+discard_unconfirmed = "Studio हटाने की पुष्टि नहीं हुई; लोकल फ़ाइलें सुरक्षित हैं"
+crashed_before_capture = "इस रिकॉर्डिंग में कुछ भी कैप्चर होने से पहले Changlu बंद हो गया।"
+capture_state_failed = "कैप्चर की स्थिति की पुष्टि नहीं हो सकी: {error}"
+completion_task_failed = "रिकॉर्डिंग पूरी करने का काम विफल हुआ: {error}"
+stop_task_failed = "रोकने का काम विफल हुआ: {error}"
+control_task_failed = "कैप्चर कंट्रोल का काम विफल हुआ: {error}"
+restart_hide_failed = "रीस्टार्ट करते समय Changlu की विंडो छिपाई नहीं जा सकीं: {error}"
+discard_task_failed = "Studio हटाने का काम विफल हुआ: {error}; सफ़ाई की पुष्टि नहीं हुई"
+cancel_task_failed = "रद्द करने का काम विफल हुआ: {error}। सफ़ाई की पुष्टि नहीं हुई; फिर से रोकें।"
+then_cleanup_unconfirmed_shortcut = "{error}। कैप्चर की सफ़ाई की पुष्टि नहीं हुई। फिर से रोकने के लिए Ctrl+Shift+F9 दबाएँ।"
+then_cleanup_unconfirmed_control = "{error}। कैप्चर की सफ़ाई की पुष्टि नहीं हुई। फिर से कोशिश करने के लिए रिकॉर्डिंग का रोकें कंट्रोल इस्तेमाल करें।"
+then_shutdown_unconfirmed = "{error}। Studio बंद होने की पुष्टि अब भी नहीं हुई; रिकॉर्डिंग और फ़ाइलें सुरक्षित हैं।"
+then_use_stop_if_unsafe = "{error}। अगर रिकॉर्डिंग सुरक्षित रूप से जारी नहीं रह सकती, तो रोकें इस्तेमाल करें।"
+then_use_stop_control = "{error}। रिकॉर्डिंग रोकने के लिए उसका रोकें कंट्रोल इस्तेमाल करें।"
+then_discard_stopped = "{error}; हटाना/रीस्टार्ट रोका गया, लोकल रिकॉर्डिंग सुरक्षित है"
+then_files_preserved = "{error}। विफल रिकॉर्डिंग की फ़ाइलें सुरक्षित रखी गईं।"
+then_cleanup_retry = "{error}। सफ़ाई की पुष्टि नहीं हुई; फिर से रोकें।"
+low_storage_preserved = "स्टोरेज कम है। आपकी रिकॉर्डिंग फ़ाइलें {path} में सुरक्षित हैं। जगह खाली करें, फिर Changlu में रिकॉर्डिंग रिकवर करें।"
+
+[message.permission]
+unavailable = "{permission} की अनुमति उपलब्ध नहीं है। सिस्टम सेटिंग्स > गोपनीयता और सुरक्षा > {permission} में Changlu को अनुमति दें, फिर डिवाइस दोबारा चुनें।"
+
+[message.upload]
+offline = "ऑफ़लाइन"
+authentication_expired = "ऑथेंटिकेशन की समय-सीमा खत्म हो गई"
+no_audio_intent_review = "इस पुरानी रिकॉर्डिंग में ऑडियो सेटिंग सेव नहीं है; फिर से कोशिश करने से पहले इसे जाँच लें"
+legacy_no_account = "इस पुराने अपलोड में अकाउंट और ऑडियो सेटिंग सेव नहीं हैं। इसकी लोकल रिकॉर्डिंग सुरक्षित है।"
+verification_timed_out = "क्लाउड जाँच का समय खत्म हो गया; लोकल रिकॉर्डिंग सुरक्षित है"
+verification_failed_retry = "क्लाउड जाँच विफल हुई; सेव की गई रिकॉर्डिंग फिर से अपलोड होगी"
+must_save_first = "अपलोड फिर से शुरू करने से पहले रिकॉर्डिंग को लोकल रूप से सेव करना ज़रूरी है"
+sign_in_original = "फिर से कोशिश करने के लिए रिकॉर्डिंग वाले मूल अकाउंट और सर्वर में साइन इन करें"
+sign_in_again = "यह रिकॉर्डिंग अपलोड करने के लिए फिर से साइन इन करें"
+needs_upgrade = "Instant रिकॉर्डिंग के लिए अपग्रेड किया हुआ प्लान ज़रूरी है"
+changed_during = "अपलोड के दौरान लोकल रिकॉर्डिंग बदल गई"
+changed_after = "अपलोड के बाद लोकल रिकॉर्डिंग बदल गई; उसे सुरक्षित रखा गया है"
+already_queued = "यह रिकॉर्डिंग पहले से अपलोड की कतार में है"
+paused = "अपलोड रुका हुआ है; लोकल रिकॉर्डिंग सुरक्षित है"
+worker_failed = "अपलोड प्रक्रिया विफल हुई; लोकल रिकॉर्डिंग सुरक्षित है"
+empty = "सेव की गई रिकॉर्डिंग खाली है"
+no_resumable_state = "इस रिकॉर्डिंग का कोई ऐसा अपलोड नहीं है जिसे फिर से शुरू किया जा सके"
+verification_failed = "रिकॉर्डिंग की जाँच विफल हुई: {status}"
+
+[message.cli]
+binary_missing = "{path} पर बंडल की गई CLI नहीं मिली"
+[settings.general.recording.auto_captions]
+label = "रिकॉर्डिंग के बाद कैप्शन बनाएँ"
+description = "डाउनलोड किए गए स्थानीय मॉडल से नई रिकॉर्डिंग के कैप्शन तैयार करें। मॉडल अपने आप डाउनलोड नहीं होते और ऑडियो अपने आप अपलोड नहीं होता।"
+
+[editor.tabs.captions.auto_draft]
+snapshot_unloaded = "उपशीर्षकों की एक प्रति मौजूद है, लेकिन इस प्रोजेक्ट में उपशीर्षक लोड नहीं हैं। इन्हें फिर से बनाएँ या मौजूदा उपशीर्षकों के साथ निर्यात करें।"
+status_unreadable = "उपशीर्षकों की स्थिति तक पहुँच नहीं है। प्रोजेक्ट फ़ोल्डर की अनुमतियाँ जाँचें या मौजूदा उपशीर्षकों के साथ निर्यात करें।"
+status_invalid = "स्वचालित उपशीर्षकों की स्थिति पढ़ी नहीं जा सकी। मौजूदा उपशीर्षक सुरक्षित हैं। इन्हें रखें या फिर से बनाएँ।"
+queued = "स्थानीय कैप्शन का मसौदा तैयार हो रहा है…"
+needs_model = "स्वचालित कैप्शन के लिए स्थानीय मॉडल चाहिए। नीचे Qwen, Whisper Small या Medium चुनकर डाउनलोड करें, फिर स्थानीय कैप्शन बनाने का प्रयास करें।"
+running = "{model} से स्थानीय रूप से कैप्शन बन रहे हैं। आप संपादन जारी रख सकते हैं।"
+interrupted = "कैप्शन बनाना बीच में रुक गया। स्थानीय कैप्शन फिर बनाएँ।"
+retry = "स्थानीय कैप्शन फिर बनाएँ"
+skip = "इस प्रोजेक्ट के लिए स्वचालित कैप्शन छोड़ें"
+skip_failed = "सचलत कपन छडन क आपक चयन सहज नह ज सक। यह पहचन परणम लग नह हग। पन पयस: {error}"
+
+[editor.translation]
+custom_language = "कस्टम भाषा…"
+custom_language_hint = "उदाहरण: कनाडाई फ़्रेंच, कैंटोनीज़"
+invalid_language = "लक्ष्य भाषा दर्ज करें (अधिकतम 80 अक्षर)।"
+review_title = "अनुवाद की समीक्षा"
+source_label = "मूल पाठ"
+translation_label = "अनुवाद"
+title = "द्विभाषी कैप्शन"
+disclosure = "अपने सेट किए हुए भाषा मॉडल से कैप्शन का पाठ अनुवाद करें। ऑडियो और वीडियो इस डिवाइस पर ही रहते हैं।"
+auto_updating = "संपादित अनुवाद अपडेट हो रहे हैं…"
+auto_failed = "अनुवाद अपडेट नहीं हो सके। अनुवाद टैब से फिर कोशिश करें।"
+retry_updates = "अपडेट फिर से आज़माएँ"
+running = "अनुवाद हो रहा है…"
+setup = "अनुवाद सेवा सेट करें"
+translate = "कैप्शन का अनुवाद करें"
+resume = "अनुवाद जारी रखें"
+target_complete = "अनुवाद पूरा हुआ"
+original = "मूल पाठ"
+translated = "अनुवाद"
+bilingual = "द्विभाषी"
+save = "अनुवाद सहेजें"
+missing = "अनुवाद जोड़ें"
+export = "निर्यात करें"
+invalid_reply = "अनुवाद का उत्तर अधूरा या अमान्य था। कोई कैप्शन नहीं बदला गया। फिर से अनुवाद करें।"
+changed = "अनुवाद के दौरान कैप्शन बदल गए। आपके संपादन सुरक्षित रखे गए हैं; फिर से अनुवाद करें।"
+preserved_other_languages = "अन भषओ क मजद अनवद रख जत ह। सचलत अगज अनवद कवल अनपसत य परन पवषय भरत ह। पर म एक भष उपयग करन क लए लक भष चन और मनअल रप स अनवद कर।"
+target_language = "इसम अनवद कर"
+display = "पदरन"
+service = "अनवद सव: {name}"
+no_captions = "अनवद स पहल कपन बनए।"
+no_translation = "अनवद य दन भषए दखन क लए कपन क अनवद कर।"
+partial = "{translated}/{total} कपन क अनवद हआ। अनवद न हए कपन मल पठ दखत ह।"
+edit = "अनवद सपदत कर"
+previous = "पछल"
+next = "अगल"
+empty_translation = "अनवद दर कर, य सहज पठ रखन क लए रद कर।"
+cancel = "रद कर"
+progress = "{total} म स {completed} कपन क अनवद हआ"
+review = "अनवद क समक कर · {translated}/{total}"
+
+[settings.workflow]
+delete_description = "यह प्रीसेट हमेशा के लिए हटा दिया जाएगा। मौजूदा रिकॉर्डिंग नहीं बदलेंगी।"
+delete_title = "“{name}” हटाएँ?"
+title = "रिकॉर्डिंग के बाद के काम की प्रीसेट"
+description = "केवल नई रिकॉर्डिंग पर लागू होता है। प्रीसेट संपादित करें या उसकी कॉपी से अपना प्रीसेट बनाएँ। AI चरणों के लिए मॉडल तैयार होने चाहिए। यदि आपने आवाज़ सुधार या कैमरा ब्यूटी को स्पष्ट रूप से बंद किया है, तो वही चुनाव लागू रहेगा।"
+enabled = "रिकॉर्डिंग के बाद प्रीसेट लागू करें"
+selected = "डिफ़ॉल्ट प्रीसेट"
+name = "प्रीसेट का नाम"
+rename = "नाम सहेजें"
+speed = "वीडियो की गति"
+speed_note = "प्रीव्यू और निर्यात में एक जैसी गति के लिए टाइमलाइन पर लागू होता है। आवाज़ की पिच नहीं बदलती।"
+review = "AI से कैप्शन जाँचें"
+bilingual = "कैप्शन का अपने-आप अनुवाद करें"
+language = "अनुवाद की भाषा"
+voice = "आवाज़ सुधारें"
+beauty = "कैमरा ब्यूटी (अधिकतम)"
+beauty_note = "केवल कैमरा ट्रैक पर लागू होता है; स्क्रीन की सामग्री नहीं बदलती।"
+duplicate = "नए प्रीसेट के रूप में कॉपी बनाएँ"
+delete = "वर्तमान प्रीसेट हटाएँ"
+copy_name = "{name} · कॉपी {number}"
+
+[dialog.teleprompter.assist]
+done = "स्क्रिप्ट पढ़ें"
+restart = "शुरू से फिर पढ़ें"
+write = "AI से लिखें"
+privacy = "केवल नीचे दिया गया विषय आपके चुने हुए मॉडल को भेजा जाता है। वर्तमान स्क्रिप्ट इस डिवाइस पर ही रहती है। इस्तेमाल से पहले मसौदा संपादित करें।"
+topic = "विषय, दर्शक और अवधि, जैसे रिकॉर्डिंग पर एक मिनट का ट्यूटोरियल"
+draft_hint = "तैयार मसौदा यहाँ दिखेगा और आप उसे संपादित कर सकेंगे"
+script = "पूरी स्क्रिप्ट लिखें"
+outline = "बोलने के मुख्य बिंदु लिखें"
+model_missing = "पहले सेटिंग्स में लेखन के लिए मॉडल सेट करें"
+settings = "मॉडल सेटिंग्स"
+use_draft = "मसौदा इस्तेमाल करें"
+cancel = "रद्द करें"
+restore = "पिछला संस्करण वापस लाएँ"
+invalid_result = "मॉडल का मसौदा खाली या बहुत लंबा है। फिर प्रयास करें (अधिकतम 20,000 अक्षर)।"
+save_failed = "सप सहज नह गई: सटग फइल पढ य लख नह ज सक। यह वड खल रख और पन पयस कर।"
+retry_save = "फर स सहज"
+draft_busy = "बनय ज रह ह। पर हन पर सपदन उपलब हग।"
+
+[editor.export.resource_detail]
+export_drive = "एक्सपोर्ट ड्राइव"
+recording_drive = "रिकॉर्डिंग ड्राइव"
+system_drive = "सिस्टम ड्राइव"
+disk_warning = "{drive} पर केवल {free} GiB जगह उपलब्ध है।"
+disk_estimate = "अस्थायी फ़ाइलों सहित इस एक्सपोर्ट के लिए लगभग {estimate} GiB जगह चाहिए हो सकती है।"
+memory_critical = "सिस्टम ने मेमोरी पर गंभीर दबाव बताया है। एक्सपोर्ट करने से पहले अन्य ऐप बंद करें।"
+warning_footer = "संसाधन खत्म होने पर एक्सपोर्ट विफल हो सकता है। एक्सपोर्ट के दौरान संसाधनों की निगरानी होती है और गंभीर कमी होने पर उसे रोका जा सकता है।"
+disk_stop = "{drive} पर केवल {free} GiB जगह होने के कारण एक्सपोर्ट रोक दिया गया। जगह खाली करके फिर कोशिश करें। आपकी मूल रिकॉर्डिंग सुरक्षित है।"
+memory_stop = "मेमोरी पर दबाव लगातार गंभीर होने के कारण एक्सपोर्ट रोक दिया गया। अन्य ऐप बंद करें या एक्सपोर्ट का रिज़ॉल्यूशन घटाकर फिर कोशिश करें। आपकी मूल रिकॉर्डिंग सुरक्षित है।"
+
+[editor.cover_controls]
+lock = "लॉक करें"
+unlock = "अनलॉक करें"
+custom = "कस्टम टेक्स्ट शैली"
+font_size = "फ़ॉन्ट का आकार"
+text_color = "टेक्स्ट का रंग"
+stroke_width = "आउटलाइन की मोटाई"
+stroke_color = "आउटलाइन का रंग"
+font = "फ़ॉन्ट"
+background = "टेक्स्ट की पृष्ठभूमि"
+background_color = "पृष्ठभूमि का रंग"
+opacity = "पृष्ठभूमि की अपारदर्शिता"
+apply = "लागू करें"
+
+[editor.title_cards]
+export_cover = "कवर PNG एक्सपोर्ट करें"
+export_image = "चित्र PNG एक्सपोर्ट करें"
+exporting = "PNG एक्सपोर्ट हो रहा है…"
+export_cancel = "एक्सपोर्ट रद्द करें"
+export_size = "PNG · {dimensions} पिक्सेल · प्रोजेक्ट का आस्पेक्ट रेशियो"
+export_saved = "{dimensions} PNG यहाँ सहेजा गया: {path}"
+export_protected = "दूसरी जगह चुनें। प्रोजेक्ट की मीडिया फ़ाइलों को ओवरराइट नहीं किया जा सकता।"
+export_target_changed = "चुनी गई फ़ाइल बदल गई है। सहेजने की जगह फिर से चुनें।"
+export_invalid_path = "किसी सामान्य फ़ाइल का पथ चुनें जो .png पर समाप्त होता हो।"
+export_invalid_card = "इस कार्ड में एक्सपोर्ट करने योग्य कोई फ़्रेम नहीं है।"
+intro = "प्रारंभिक कवर"
+outro = "समापन"
+duration = "दिखाने की अवधि"
+seconds = "सेकंड"
+background = "पृष्ठभूमि"
+solid = "ठोस रंग"
+image = "चित्र आयात करें"
+remove = "कार्ड हटाएँ"
+default_intro = "अपना शीर्षक लिखें"
+default_outro = "देखने के लिए धन्यवाद"
+changed = "कार्ड बदल गया है। कृपया चित्र फिर से चुनें।"
+dedicated_controls = "अवधि बदलने या कार्ड हटाने के लिए कार्ड पैनल का उपयोग करें। कार्ड को खिसकाया, बाँटा या सीधे कॉपी नहीं किया जा सकता।"
+content_before_intro = "प्रारंभिक कवर छोटा करने से पहले ओवरले उसके क्षेत्र से बाहर ले जाएँ।"
+missing_footage = "कार्ड बनाने से पहले रिकॉर्डिंग जोड़ें।"
+invalid_duration = "0.1 से 30 सेकंड के बीच अवधि चुनें।"
+duplicate_card = "हर प्रोजेक्ट में एक प्रारंभिक और एक अंतिम कार्ड हो सकता है।"
+invalid_timeline = "इस संपादन से समय अमान्य हो गया। पिछला संस्करण सुरक्षित रखा गया है।"
+unsupported_template = "इस कार्ड टेम्पलेट को संपादित करने के लिए ऐप अपडेट करें।"
+invalid_content = "पाठ की लंबाई और पृष्ठभूमि रंग (#RRGGBB) जाँचकर फिर प्रयास करें।"
+
+[editor.assets]
+retry_in = "{seconds} सेकंड बाद फिर प्रयास करें"
+preview_loading = "पूर्वावलोकन लोड हो रहा है…"
+preview_failed = "पूर्वावलोकन लोड नहीं हुआ"
+preview_unavailable = "पूर्वावलोकन उपलब्ध नहीं है"
+retry_preview = "पूर्वावलोकन फिर लोड करें"
+cache_error = "मीडिया खोज कैश पढ़ा या अपडेट नहीं किया जा सका। कैश फ़ोल्डर की अनुमतियाँ जाँचकर फिर प्रयास करें।"
+drop_at = "{time} पर छड · रद करन क लए Esc"
+drop_checking = "ऑडय लबई जच ज रह ह; छडन पर सन सतपत हग"
+drop_invalid = "सह पकर क टक पर परप खल जगह चन"
+title = "एसट"
+project = "पजक कप"
+local = "सनय एसट"
+online = "ऑनलइन एसट"
+image = "छवय"
+video = "वडय"
+busy = "दसर एसट जडन स पहल वरमन आयत पर कर य रद कर।"
+move_playhead = "सामग्री जोड़ने के लिए टाइमलाइन पर मान्य स्थान चुनें।"
+settings = "सटग"
+setup_hint = "छवय और वडय खजन व जडन क लए Unsplash य Pixabay कनक कर। कजय इस Mac क कचन म रहत ह।"
+setup = "सक मडय सट कर"
+search = "खज"
+search_placeholder = "पहड, कफ, शहर खज…"
+search_hint = "छवय य वडय खजन क लए कवर दर कर।"
+searching = "खज ह रह ह…"
+no_results = "कई एसट नह मल। दसर कवर आजमए।"
+previous = "पछल"
+next = "अगल"
+add_image = "ओवरल जड · {time}"
+append_video = "वडय कप अत म जड"
+preparing = "मडय तयर ह रह ह…"
+downloading = "डउनलड ह रह ह"
+cancel = "रद कर"
+retry = "पन पयस कर"
+credentials = "सक मडय कज अनपसत य अमन ह। इस सटग म अपडट कर।"
+rate_limit = "पदत क अनरध सम पर ह गई। बद म पन पयस कर।"
+too_large = "छट आकर चन (छवय 64 MB तक, वडय 128 MB तक)।"
+tracking_failed = "डउनलड हआ, पर सत पष वफल रह। आयत पर करन क लए पन पयस कर।"
+metadata_error = "एसट क सत रकर अनपसत य कतगस ह। इसक शय बनए रखन क लए इस फर स जड।"
+network_error = "सक मडय सव तक नह पहच सक। कनकन जच और पन पयस कर।"
+invalid_media = "पदत न अनपलब एसट लटय। पन पयस कर य दसर चन।"
+project_changed = "पजक य टइमलइन बदल गई। एसट फर स जड।"
+missing_media = "यह मडय फइल हटई य सनतरत क गई। इस फर स आयत कर।"
+
+[editor.title_card_library]
+title = "मेरे आरंभ और अंत कार्ड"
+hint = "इस डिवाइस पर सहेजे गए टेम्पलेट अन्य प्रोजेक्ट में भी इस्तेमाल कर सकते हैं। लागू करने के बाद बदलाव पूर्ववत किया जा सकता है।"
+save_current = "इस कार्ड को टेम्पलेट के रूप में सहेजें"
+save_intro = "आरंभ का टेम्पलेट सहेजें"
+save_outro = "अंत का टेम्पलेट सहेजें"
+name_placeholder = "टेम्पलेट का नाम"
+save = "सहेजें"
+cancel = "रद्द करें"
+loading = "टेम्पलेट लोड हो रहे हैं…"
+saving = "टेम्पलेट सहेजा जा रहा है…"
+renaming = "नाम बदला जा रहा है…"
+removing = "टेम्पलेट हटाया जा रहा है…"
+applying = "टेम्पलेट तैयार हो रहा है…"
+saved = "टेम्पलेट सहेजा गया।"
+renamed = "नाम बदल दिया गया।"
+removed = "टेम्पलेट हटा दिया गया। मौजूदा प्रोजेक्ट नहीं बदले हैं।"
+applied = "टेम्पलेट लागू किया गया। यह बदलाव पूर्ववत कर सकते हैं।"
+cancelled = "रद्द किया गया। प्रोजेक्ट नहीं बदला है।"
+empty = "अभी कोई इंट्रो या आउट्रो टेम्पलेट सहेजा नहीं गया है।"
+details = "{duration} सेकंड · {title}"
+use_intro = "आरंभ में लगाएं"
+use_outro = "अंत में लगाएं"
+replace_intro = "आरंभ बदलें"
+replace_outro = "अंत बदलें"
+rename = "नाम बदलें"
+remove = "टेम्पलेट हटाएं"
+remove_confirm = "“{name}” हटाएं? इसे इस्तेमाल करने वाले प्रोजेक्ट अपनी प्रतियां बनाए रखेंगे।"
+refresh = "सूची ताज़ा करें"
+project_changed = "प्रोजेक्ट बदल गया है। टेम्पलेट फिर से चुनें।"
+invalid_name = "1–64 अक्षर लिखें। शुरुआत में बिंदु, नई पंक्ति और /, \\, : या ? जैसे चिह्न न रखें।"
+failed = "यह कार्य पूरा नहीं हो सका: {error}"
+unreadable = "यह टेम्पलेट पढ़ा नहीं जा सका: {error}। इसे हटाकर नई प्रति सहेज सकते हैं।"
+unreadable_name = "अपठनीय टेम्पलेट"
+
+[editor.voiceover]
+retry_save = "सहेजने की फिर कोशिश करें"
+follow_picture = "वीडियो के साथ रिकॉर्ड करें"
+audio_only = "केवल ऑडियो"
+selected_clip = "चुना हुआ हिस्सा"
+from_playhead = "प्लेहेड से"
+muted_picture = "प्लेबैक म्यूट है"
+get_ready = "तैयार हो जाएँ"
+starting_picture = "वीडियो शुरू हो रहा है…"
+start_synced = "वॉइसओवर रिकॉर्ड करें"
+finish_take = "रिकॉर्डिंग रोकें"
+retake = "फिर रिकॉर्ड करें"
+picture_stopped = "वीडियो प्लेबैक रुक गया। रिकॉर्ड किया हिस्सा देखें या फिर रिकॉर्ड करें।"
+replace_title = "वॉइसओवर फिर रिकॉर्ड करें"
+input_level = "इनपुट स्तर"
+level_low = "स्तर जाँचने के लिए बोलें। कम रहने पर माइक्रोफ़ोन के पास जाएँ या सिस्टम इनपुट वॉल्यूम बढ़ाएँ।"
+level_good = "स्तर सही है। दूरी समान रखें।"
+level_high = "आवाज़ विकृत हो सकती है। इनपुट वॉल्यूम कम करें।"
+input_settings = "सिस्टम इनपुट वॉल्यूम बदलें"
+review_hint = "टाइमलाइन में जोड़ने से पहले सुनें। मूल रिकॉर्डिंग सुरक्षित रहेगी।"
+normalize = "रिकॉर्डिंग वॉल्यूम समायोजित करें"
+add_to_timeline = "टाइमलाइन में जोड़ें"
+audition_take = "यह रिकॉर्डिंग सुनें"
+title = "वॉइसओवर रिकॉर्ड करें"
+hint = "रिकॉर्डिंग से पहले माइक्रोफ़ोन का स्तर जाँचें। लंबी रिकॉर्डिंग से टाइमलाइन बढ़ती है।"
+position = "शुरुआत {time} · ऑडियो ट्रैक {track}"
+move_playhead = "वॉइसओवर रिकॉर्ड करने के लिए टाइमलाइन पर मान्य स्थान चुनें।"
+choose_microphone = "माइक्रोफ़ोन चुनें"
+microphone_unavailable = "माइक्रोफ़ोन अभी तैयार नहीं है। कोई डिवाइस चुनकर फिर कोशिश करें।"
+microphone_changed = "चुना हुआ माइक्रोफ़ोन बदल गया है। डिवाइस की पुष्टि करके फिर शुरू करें।"
+ready = "रिकॉर्डिंग के लिए तैयार"
+preparing = "माइक्रोफ़ोन तैयार हो रहा है…"
+recording = "रिकॉर्डिंग जारी है"
+paused = "रुका हुआ"
+saving = "रिकॉर्डिंग सहेजी जा रही है…"
+recovering = "रिकॉर्डिंग वापस लाई जा रही है…"
+save_pending = "रिकॉर्ड हो गया — जोड़ने से पहले सुनें"
+added = "ऑडियो ट्रैक में जोड़ दिया गया"
+stopped = "रिकॉर्डिंग रुक गई"
+recording_ended = "रिकॉर्डिंग समाप्त हो गई है। सहेजा गया भाग नीचे से वापस ला सकते हैं।"
+wait_hint = "रिकॉर्डिंग पूरी करके फ़ाइल जाँची जा रही है। कृपया थोड़ा इंतज़ार करें।"
+start = "रिकॉर्डिंग शुरू करें"
+pause = "रोकें"
+resume = "जारी रखें"
+finish = "रोकें और जाँचें"
+discard = "यह रिकॉर्डिंग हटा दें"
+play_here = "रिकॉर्डिंग के स्थान से चलाएँ"
+stop_playback = "प्लेबैक बंद करें"
+cancel_title = "यह वॉइसओवर हटा दें?"
+cancel_message = "रिकॉर्डिंग रुक जाएगी और इस रिकॉर्डिंग की फ़ाइल हट जाएगी। प्रोजेक्ट का मौजूदा ऑडियो सुरक्षित रहेगा।"
+keep_recording = "रिकॉर्डिंग रखें"
+busy = "पहले मौजूदा वॉइसओवर पूरा करें या हटा दें।"
+asset_name = "वॉइसओवर {time}"
+recover_count = "अधूरी रिकॉर्डिंग ({count})"
+unknown_take = "अज्ञात रिकॉर्डिंग"
+take_active = "अभी भी रिकॉर्ड हो रहा है"
+take_missing = "ऑडियो फ़ाइल नहीं मिली"
+take_invalid = "रिकॉर्डिंग का विवरण अमान्य है"
+take_cancelled = "रद्द किया गया"
+recover = "वापस लाकर जोड़ें"
+take_empty = "माइक्रोफ़ोन से कोई ऑडियो नहीं मिला"
+
+[settings.automations.template.reveal_recording]
+description = "Studio रकरग समप हन पर रकरग Finder म दखए।"
+name = "पर हई रकरग दखए"
+
+[settings.about]
+tagline = "सदर सन रकरग, ज आपक Mac पर ह रहत ह।"
+report_issue = "समस रपर कर"
+guide = "उपयगकर गइड"
+source = "सत कड"
+wechat_title = "WeChat पर फल कर"
+wechat_hint = "向阳乔木推荐看 खज"
+reward_title = "मझ कफ पलए"
+link_blog = "बग"
+link_picks = "चयन"
+reward_hint = "WeChat स सन कर"
+privacy = "रिकॉर्डिंग इस Mac पर सहेजी जाती हैं और स्थानीय मॉडल यहीं चलते हैं। क्लाउड पहचान या AI प्रोसेसिंग चालू करने पर संबंधित सामग्री आपके चुने हुए सेवा प्रदाता को भेजी जाती है। मीडिया खोजने के लिए इंटरनेट चाहिए।"
+license = "© {year} 向阳乔木 · AGPL-3.0 · Cap पर आधरत"
+advanced = "उन्नत सेटिंग्स दिखाएँ"
+advanced_hint = "CLI पेज और सामान्य में रिकॉर्डिंग के और विकल्प जोड़ता है।"
+advanced_recording = "रिकॉर्डिंग के और विकल्प"
+advanced_recording_hint = "ये डिफ़ॉल्ट ज़्यादातर रिकॉर्डिंग के लिए ठीक हैं। ज़रूरत हो तभी बदलें।"
+
+[settings.ai]
+account_note = "अपने {name} प्लान के उपयोग के लिए ब्राउज़र में साइन इन करें। API कुंजी की ज़रूरत नहीं।"
+advanced = "उन्नत"
+authorize = "साइन इन से पाएँ"
+check = "जाँचें"
+cloud_description = "ऑडय सव पर अपलड हत ह और उपयग क अनसर बल हत ह। API कजय आपक कचन म रहत ह।"
+cloud_setup = "अभी सेट नहीं है · क्लाउड पहचान में इसकी API कुंजी जोड़ें"
+cloud_tag = "कउड"
+cloud_title = "कउड पहचन"
+common_models = "मडल"
+configure = "सट कर"
+default_cloud_note = "ऑडय अपलड हत ह · उपयग क अनसर बल"
+default_label = "डफल"
+default_local_note = "सनय रप स चलत ह · ऑडय आपक कपटर पर ह रहत ह"
+default_tag = "डिफ़ॉल्ट"
+delete = "हटए"
+disk_total = "कुल {size}"
+disk_used = "{size} उपयोग में"
+download = "डउनलड कर"
+downloaded = "डउनलड ह गय"
+downloading = "डउनलड ह रह ह {percent}%"
+edit = "सपदत कर"
+field_account = "खाता"
+field_address = "पत"
+field_key = "API कज"
+field_model = "मडल"
+get_key = "API कज पप कर"
+group_account = "साइन इन"
+group_provider = "पदत"
+group_relay = "रल"
+key_optional = "सनय सव क लए समनत आवशक नह"
+key_placeholder = "API कज पस कर"
+key_saved = "{tail} सहज गय · बनए रखन क लए खल छड"
+key_unverified = "कुंजी की जाँच नहीं हुई"
+llm_add = "पदत जड…"
+llm_default = "डफल मडल"
+llm_description = "कपन समक, अनवद और टलपमर सप एक ह डफल मडल सझ करत ह।"
+llm_empty = "अभ कई बड भष मडल नह ह।"
+llm_title = "टक मडल"
+local_description = "एक बर डउनलड करन क बद मडल आपक कपटर पर चलत ह। Qwen Apple silicon वल Mac पर चलत ह; अन डवइस पर Whisper चन।"
+local_tag = "सनय"
+local_title = "सनय मडल"
+model_placeholder = "मडल नम"
+needs_download = "एक बार डाउनलोड करें ({size}), फिर ऑफ़लाइन चलता है"
+not_set = "सट नह ह"
+not_signed_in = "साइन इन नहीं"
+ready = "तयर"
+ready_ms = "तयर · {ms} ms"
+recognizer_description = "कैप्शन डिफ़ॉल्ट रूप से यही तरीका इस्तेमाल करते हैं। स्थानीय Qwen अनुशंसित है: मुफ़्त, ऑफ़लाइन और चीनी वर्णन में बेहतर। रिकॉर्डिंग के बाद स्वचालित कैप्शन केवल डाउनलोड किए गए स्थानीय मॉडल उपयोग करते हैं।"
+recognizer_title = "कपन"
+recommended = "अनशसत"
+remove = "हटए"
+retired_name = "पुराना Parakeet मॉडल"
+retired_note = "अब उपयोग नहीं होता, हटाया जा सकता है · {size} उपयोग में"
+save = "सहेजें"
+save_settings_failed = "सेवा का पता और मॉडल सेव नहीं हो सके। फिर से कोशिश करें।"
+saving = "जाँच कर सहेज रहे हैं…"
+sign_in_again = "फिर से साइन इन"
+sign_in_with = "{name} से साइन इन करें"
+sign_out = "साइन आउट"
+signed_in = "साइन इन है"
+signed_in_as = "{account} के रूप में साइन इन"
+signing_in = "ब्राउज़र में साइन इन पूरा करें…"
+test = "कनेक्शन जाँचें"
+test_failed = "कनेक्शन विफल"
+test_passed = "कनेक्ट हुआ · {ms} ms"
+testing = "जच ह रह ह…"
+
+[settings.review]
+title = "AI से सबटाइटल सुधारें"
+enabled = "कपन बनन क बद समक कर"
+description = "डफल भष मडल स पहचन क सष गलतय सधर और अरहन भरव शब छपए। कवल कपन क पठ भज जत ह; ऑडय नह बदलत। मजद पजक म यह जच आपक अनरध करन पर ह चलत ह।"
+edit_rules = "समक नरश सपदत कर"
+save = "नरश सहज"
+restore = "डफल नरश पनरपत कर"
+saved = "सहज गय"
+save_failed = "सहज नह ज सक। नरश म 1–12,000 अकर हन चहए।"
+
+[settings.stock]
+title = "सक मडय"
+description = "फट और वडय सत कनक कर। कजय इस Mac क ससम कचन म रहत ह। कज सहजन स ऑनलइन पहच सतपत नह हत।"
+unsplash_description = "फटगफ · Unsplash Access Key उपयग करत ह"
+pixabay_description = "फट और वडय"
+configured = "कनगर कय गय"
+not_configured = "कनगर नह कय गय"
+configure = "कज सट कर"
+edit = "बदल"
+unsplash_placeholder = "अपन Unsplash Access Key पस कर"
+pixabay_placeholder = "अपन Pixabay API कज पस कर"
+save = "कज सहज"
+remove = "कज हटए"
+get_key = "कज पप कर"
+saved = "ससम कचन म सहज गय। ऑनलइन पहच क जच नह हई ह।"
+removed = "कज इस डवइस स हट द गई।"
+invalid_key = "पर API कज दर कर (8–512 ASCII अकर, बन सस य लइन बक)।"
+save_failed = "कज सहज नह ज सक। ससम कचन पहच जच और पन पयस कर।"
+remove_failed = "कज हटई नह ज सक। ससम कचन पहच जच और पन पयस कर।"
+
+[onboarding.customize.captions]
+description = "आपक Mac पर मफ, ऑफलइन Qwen3-ASR, य Doubao और अन कउड सवए"
+title = "AI कपन"
+
+[onboarding.faq.captions]
+answer = "एडटर क कपन टब स उन बनए। डफल रप स Qwen3-ASR आपक Mac पर मफ चलत ह और ऑडय उस कभ नह छडत; Doubao जस कउड सवए सटग → AI मडल म सट क ज सकत ह।"
+question = "कपन कस बनत ह?"
+
+[transcription]
+qwen_missing_server = "Changlu क इस पत म llama-server सहयक अनपसत ह; Changlu पन इसल कर।"
+qwen_name = "Qwen3-ASR (सनय)"
+qwen_not_installed = "पहल सटग → AI मडल म Qwen3-ASR डउनलड कर।"
+
+[editor.panel.audio_ducking]
+title = "बलत समय सगत धम कर"
+description = "मइकफन म बलत समय इस कप क वलम 12 dB कम हत ह, फर धर-धर पहल क सर पर लटत ह।"
+no_microphone = "इस रकरग म मइकफन टक नह ह। बलत समय सगत क वलम कम करन क लए मइकफन स रकर क गई आवज चहए।"
+microphone_muted = "मइकफन मट ह। मइकफन क आवज चल हन तक इस कप क वलम नह बदलग।"
+
+[editor.export.captions]
+current_note_idle = "अभी सहेजे गए उपशीर्षक निर्यात होंगे। अधूरी उपशीर्षक प्रक्रिया इस वीडियो में शामिल नहीं होगी।"
+waiting = "नरत स पहल कपन तयर ह रह ह"
+needs_attention = "कपन पर धन आवशक ह"
+recognizing = "बल गई बत क पठ म बदल ज रह ह…"
+aligning = "कपन क समय मलय ज रह ह…"
+reviewing = "कपन क समक ह रह ह…"
+translating = "कपन क अनवद ह रह ह…"
+current = "वरमन कपन क सथ नरत कर"
+current_note = "नरत अब वरमन म सहज गए कपन उपयग करग। कपन पससग पषभम म जर रहग।"
+cancel_wait = "पतक रद कर"
+check = "कपन जच"
+setup_required = "कपन क पतक स पहल रकरग सटअप पर कर।"
+not_started = "कपन पससग शर नह हई। इसक सटग जच य वरमन ससरण नरत कर।"
+project_changed = "नरत तयर करत समय पजक बदल गय। नवनतम ससरण उपयग करन क लए नरत फर शर कर।"
+
+[editor.review]
+action = "AI से सबटाइटल सुधारें"
+running = "सबटाइटल सुधारे जा रहे हैं…"
+proofreading = "सबटाइटल की जाँच · {completed}/{total} पंक्तियाँ"
+reflow = "सबटाइटल की पंक्तियाँ व्यवस्थित हो रही हैं · {completed}/{total} बैच"
+saving = "सबटाइटल सेव हो रहे हैं…"
+request_timeout = "AI ने एक बैच की जाँच में बहुत समय लिया। मूल सबटाइटल सुरक्षित हैं। फिर से कोशिश करें।"
+cancel = "रद कर"
+hidden = "कपन स छप"
+invalid = "समक पतकय सतपन म वफल रह। मल कपन रख गए; पन पयस कर।"
+changed = "कपन य अनवद बदल गए। आपक सपदन बनए रखन क लए सचलत पससग रक गई; आप नई समक क अनरध कर सकत ह।"
+setup = "कपन क समक क लए सटग म भष मडल कनगर कर।"
+interrupted = "पछल कपन समक बधत हई। जर रखन क लए फर समक कर।"
+waiting_save = "कपन अभ सहज नह गए ह। पकय जर रखन क लए फर स सहज।"
+retry_processing = "पन पयस कर और जर रख"
+translation_failed = "अगज कपन पर नह हए। मजद अनवद बनए रखत हए जर रखन क लए पन पयस कर।"
+recovery_notice = "मजद कपन रख गए। सचलत पससग जर नह रख ज सक।"
+record_missing = "पछल कपन कर नह मल।"
+record_damaged = "पछल कपन कर म अमन डट ह।"
+record_unreadable = "कपन सत पढ नह ज सक: {error}"
+retain_current = "वरमन कपन रख"
+retain_note = "यह सचलत रन समप कर। बद म आप कपन क मनअल समक य अनवद कर सकत ह।"
+recheck = "फर जच"
+summary = "AI ने {count} जगह बदलाव किए, नीचे चिह्नित"
+next = "अगला"
+revert = "वापस करें"
+clean = "AI को बदलने लायक कुछ नहीं मिला"
+settled = "AI के सभी बदलाव देखे जा चुके हैं"
+
+[editor.setup]
+notice = "आपक रकरग सहज गई। सचलत तयर पर नह हई।"
+retry = "तयर जर रख"
+keep = "वरमन सपदन रख"
+keep_note = "इस रकरग क लए सचलत तयर समप कर। आप इस मनअल रप स सपदत कर सकत ह।"
+changed = "यह रकरग बदल गई। वरमन सपदन रख गए; सचलत सटग फर लग नह हई।"
+unsupported = "सहज गय तयर कर सरकत रप स पढ नह ज सकत।"
+not_persisted = "पन आरभ क बद पनरप क लए तयर सहज नह ज सक: {error}"
+cleanup_failed = "तयर पनरप सत अपडट नह ह सक। कपय पन पयस कर।"
+
+[brand]
+name = "Changlu"
+alt_name = "畅录"
+
+[asr]
+auth_failed = "{service} न API कज असकर क। कज जच और यह भ क सव उसक लए सकम ह।"
+connection_failed = "{service} तक नह पहच सक: {detail}"
+failed = "{service} वफल ({code}): {detail}"
+invalid_key = "API कज म सस ह।"
+keychain_failed = "कज कचन म सहज नह ज सक"
+no_key = "पहल सटग → AI मडल म {service} सट कर।"
+quota = "{service} क कट समप ह गय ह य खत म भगतन बकय ह: {detail}"
+unreadable = "{service} न ऐस पतकय लटई जस Changlu पढ नह सक।"
+
+[ai]
+fewer_speech_services = "कम वक पहचन सवए दखए"
+more_speech_services = "अन वक पहचन सवए ({count})"
+discovery_fetch = "मडल पप कर"
+discovery_choices = "पप मडल"
+discovery_loading = "मडल नम पप ह रह ह…"
+discovery_found = "{count} मडल नम पप हए। एक चन य अपन टइप कय नम रख; उपलबत सहजत समय जच जत ह।"
+discovery_empty = "कई मलत-जलत मडल नह लट। आप फर भ मडल नम टइप कर सकत ह।"
+discovery_unsupported = "यह पत सचलत मडल खज क समरन नह करत। इसक बजय मडल नम टइप कर।"
+discovery_missing_key = "मडल पप करन स पहल API कज दर कर।"
+discovery_authentication = "सव न API कज य पहच अनमत असकर क। कज जच, य मडल नम टइप कर।"
+discovery_http = "मडल सच अनरध वफल (HTTP {status})। आप फर भ मडल नम टइप कर सकत ह।"
+discovery_connection = "मडल सव तक नह पहच सक। पत जच य पन पयस कर। मनअल पवष अभ भ उपलब ह।"
+discovery_timeout = "मडल पप करन क समय समप। पन पयस कर य मडल नम टइप कर।"
+discovery_response = "सव न अपठनय मडल सच लटई। इसक बजय मडल नम टइप कर।"
+discovery_limit = "मडल सच समरत आकर स अधक ह गई। इसक बजय मडल नम टइप कर।"
+address_invalid = "पत म https इसमल कर। कवल इस कपटर पर चलन वल सव क लए http इसमल कर सकत ह।"
+model_missing = "मडल नम चन य टइप कर।"
+oauth_failed = "साइन इन विफल ({status}): {detail}"
+oauth_network = "साइन इन सेवा से कनेक्ट नहीं हो सका: {detail}"
+oauth_cancelled = "साइन इन रद्द किया गया।"
+oauth_timeout = "साइन इन का समय समाप्त। फिर से कोशिश करें।"
+oauth_done = "साइन इन हो गया। अब Changlu पर लौट सकते हैं।"
+oauth_port_busy = "इस Mac का पोर्ट {port} उपयोग में है। साइन इन कर रहे दूसरे ऐप (जैसे Codex CLI) बंद करके फिर कोशिश करें।"
+oauth_state = "साइन इन इस अनुरोध से मेल नहीं खाता। फिर से कोशिश करें।"
+oauth_incomplete = "साइन इन पूरा नहीं हुआ।"
+oauth_no_plan = "यह ChatGPT खाता अभी API से अपना प्लान इस्तेमाल नहीं कर सकता। इसके बजाय Codex से साइन इन करें।"
+oauth_expired = "{name} साइन इन की अवधि समाप्त हो गई। सेटिंग्स में फिर से साइन इन करें।"
+
+[ai.asr.doubao]
+name = "Doubao Speech"
+note = "शब समय क सथ कउड पहचन। ऑडय अपलड हत ह; सव शल लग।"
+
+[ai.asr.siliconflow]
+name = "SiliconFlow"
+note = "Qwen3-ASR, SenseVoice और अन कउड भषण मडल म स चन।"
+
+[ai.asr.glm]
+name = "Zhipu GLM"
+note = "लब रकरग छट हस म वभजत हकर कपन म जड जत ह।"
+
+[ai.asr.stepfun]
+name = "StepFun"
+note = "Step ASR स अपलड क गई रकरग क टसकपन कर। पदत शल लग।"
+
+[ai.asr.mimo]
+name = "Xiaomi MiMo"
+note = "कटनज, व, हकएन और सचआनज सभलत ह।"
+
+[ai.asr.groq]
+name = "Groq (Whisper)"
+note = "वक समय लटत ह। यह अभ जच नह गय।"
+
+[ai.asr.openai]
+name = "OpenAI"
+note = "whisper-1 वक समय लटत ह। यह अभ जच नह गय।"
+
+[ai.asr.local_server]
+name = "सनय सरर (OpenAI-सगत)"
+note = "आपक इस Mac पर चलन वल पहचन सरर, जस mlx-qwen3-asr। ऑडय इस कभ नह छडत।"
+
+[ai.asr.custom]
+name = "कसम (OpenAI-सगत)"
+note = "कई भ सव जसम /audio/transcriptions ह।"
+
+[ai.llm]
+doubao = "Doubao (Ark)"
+hunyuan = "Tencent Hunyuan"
+mimo = "Xiaomi MiMo"
+qianfan = "Baidu Qianfan"
+qwen = "Qwen"
+siliconflow = "SiliconFlow"
+stepfun = "StepFun"
+tokendance = "Tokendance"
+zhipu = "Zhipu GLM"
+
+[settings.cover]
+title = "AI कवर चित्र (वैकल्पिक)"
+description = "आपके कॉन्फ़िगर किए गए चित्र प्रदाता से पृष्ठभूमि बनाएँ। शीर्षक इस Mac पर संपादन योग्य रहेंगे। अलग चित्र कुंजी सेट करें; टेक्स्ट या आवाज़ की कुंजियाँ अपने आप उपयोग नहीं होतीं। सेटिंग सहेजने से चित्र नहीं बनता।"
+not_configured = "कॉन्फ़िगर नहीं किया गया"
+model = "चित्र मॉडल ID"
+key = "API Key"
+key_hint = "सहेजी गई चित्र कुंजी रखने के लिए खाली छोड़ें"
+invalid_model = "मान्य चित्र मॉडल ID दर्ज करें।"
+saved = "सहेजा गया। कोई चित्र नहीं बनाया गया।"
+save_failed = "सहेज नहीं सके। चित्र कुंजी जाँचकर फिर कोशिश करें।"
+removed = "चित्र कॉन्फ़िगरेशन हटाया गया"
+remove = "कॉन्फ़िगरेशन हटाएँ"
+fetch_models = "मॉडल के नाम प्राप्त करें"
+models_found = "लौटाया गया चित्र मॉडल चुनें या ID लिखें। सूची में होना चित्र निर्माण का परीक्षण नहीं है।"
+models_empty = "कोई चित्र मॉडल नहीं मिला। आप मॉडल या एंडपॉइंट ID लिख सकते हैं।"
+models_failed = "मॉडल के नाम नहीं मिले। चित्र कुंजी जाँचें या मॉडल ID खुद दर्ज करें।"
+
+provider_ark = "Doubao · Volcengine Ark"
+provider_custom = "कस्टम (OpenAI संगत)"
+provider = "प्रदाता"
+address = "API का मूल URL"
+auth_failed = "प्रमाणीकरण विफल। कुंजी, प्रदाता और URL का मिलान जाँचें।"
+permission_failed = "इस कुंजी को पहुँच की अनुमति नहीं है।"
+network_failed = "कनेक्शन विफल। API URL और नेटवर्क जाँचें।"
+listing_unavailable = "यह एंडपॉइंट मॉडल सूची नहीं देता। मॉडल ID दर्ज करें।"
+rate_limited = "बहुत अधिक अनुरोध। बाद में फिर कोशिश करें।"
+invalid_address = "मान्य HTTPS URL दर्ज करें। स्थानीय सेवाओं के लिए HTTP उपलब्ध है।"
+choose_model = "मॉडल प्राप्त करें या ID दर्ज करें"
+choose_from_list = "सूची से चुनें"
+edit_model = "मॉडल ID संपादित करें"
+
+[editor.cover]
+model_not_activated = "यह इमेज मॉडल आपके खाते में सक्रिय नहीं है। इसे Volcengine Ark कंसोल में सक्रिय करें या पहले से सक्रिय मॉडल चुनें।"
+open = "AI पृष्ठभूमि"
+configure = "पहले सेटिंग → AI मॉडल में AI कवर चित्र कॉन्फ़िगर करें।"
+description_hint = "पृष्ठभूमि, रंग और माहौल का वर्णन करें। शीर्षक स्थानीय रूप से जोड़े जाएँगे।"
+description_required = "पृष्ठभूमि का विवरण लिखें (अधिकतम 8,000 बाइट)।"
+generating = "बनाया जा रहा है…"
+asset_name = "AI पृष्ठभूमि"
+authentication = "सेटिंग में चित्र API कुंजी और सेवा की अनुमति जाँचें।"
+changed = "प्रोजेक्ट या कार्ड बदल गया है। वर्तमान कार्ड के लिए फिर बनाएँ।"
+unsupported_size = "चित्र मॉडल इस कैनवास आकार का समर्थन नहीं करता।"
+timeout = "अनुरोध का समय समाप्त हुआ। फिर कोशिश करने से नया निर्माण अनुरोध भेजा जाएगा।"
+rate_limited = "चित्र सेवा व्यस्त है। दोबारा बनाने से पहले प्रतीक्षा करें।"
+http_error = "चित्र सेवा ने HTTP {status} लौटाया। फिर कोशिश करने से पहले सेटिंग जाँचें।"
+rejected = "चित्र सेवा ने अनुरोध अस्वीकार किया। विवरण बदलें या मॉडल जाँचें।"
+network_error = "चित्र सेवा से संपर्क नहीं हुआ। नेटवर्क जाँचें।"
+invalid_image = "लौटे चित्र का सत्यापन नहीं हो सका। कोई पृष्ठभूमि लागू नहीं हुई।"
+save_failed = "पृष्ठभूमि सहेजी नहीं जा सकी। बना चित्र सुरक्षित है; लागू करने या सहेजने का फिर प्रयास करें।"
+
+[dialog.teleprompter.follow]
+title = "आवाज़ के साथ चलें"
+privacy = "आवाज़ का अनुसरण चालू होने पर केवल माइक्रोफ़ोन का ऑडियो Doubao को जाता है; स्क्रिप्ट इस Mac पर रहती है। आपके Doubao प्लान के अनुसार शुल्क लगेगा।"
+connecting = "Doubao से जुड़ रहे हैं…"
+listening = "आपकी आवाज़ का अनुसरण हो रहा है"
+manual = "हाथ से नियंत्रण के लिए रोका गया। अब ऑडियो नहीं भेजा जाता।"
+recording_paused = "रिकॉर्डिंग रुकी है। तैयार होने पर आवाज़ का अनुसरण जारी करें।"
+muted = "माइक्रोफ़ोन म्यूट है। जारी रखने से पहले अनम्यूट करें।"
+microphone = "आवाज़ का अनुसरण शुरू करने से पहले रिकॉर्डिंग विंडो में माइक्रोफ़ोन चुनें।"
+transition = "रिकॉर्डिंग इनपुट बदला है। फिर जुड़ने के लिए जारी रखें।"
+key_missing = "पहले सेटिंग में आधिकारिक Doubao आवाज़ सेवा कॉन्फ़िगर करें।"
+endpoint = "आवाज़ का अनुसरण केवल आधिकारिक Doubao आवाज़ सेवा का उपयोग करता है। सेटिंग में उसका पता जाँचें।"
+permission = "Doubao ने कनेक्शन अस्वीकार किया। कुंजी और स्ट्रीमिंग आवाज़ पहचान की अनुमति जाँचें।"
+network = "कनेक्शन समाप्त हुआ। फिर कोशिश करने के लिए जारी रखें।"
+audio_lag = "माइक्रोफ़ोन ऑडियो समय पर नहीं पहुँचा। फिर जुड़ने के लिए जारी रखें।"
+service = "Doubao इस सत्र को संसाधित नहीं कर सका। सेवा जाँचकर फिर कोशिश करें।"
+script = "शुरू करने से पहले स्क्रिप्ट जोड़ें। बहुत लंबे अनुच्छेदों में पंक्ति विराम डालने पड़ सकते हैं।"
+layout = "स्क्रिप्ट के लेआउट की प्रतीक्षा है। फिर कोशिश करें।"
+settings = "सेटिंग खोलें"
+choose_microphone = "माइक्रोफ़ोन चुनें"
+apple_privacy = "Apple की डिवाइस पर होने वाली वाक् पहचान से अपनी आवाज़ का अनुसरण करें। क्लाउड खाते की ज़रूरत नहीं है।"
+apple_connecting = "Apple की वाक् पहचान शुरू हो रही है…"
+apple_permission = "सिस्टम सेटिंग्स में Changlu को वाक् पहचान की अनुमति दें।"
+apple_unavailable = "इस भाषा या Mac पर डिवाइस की वाक् पहचान उपलब्ध नहीं है।"
+apple_interrupted = "वाक् पहचान बाधित हुई। फिर से कोशिश करने के लिए प्ले दबाएँ।"
+apple_manual = "वाक् अनुसरण रुका है। जारी रखने के लिए स्पेस दबाएँ।"
+waiting = "पढ़ने के लिए तैयार"
+pause_action = "रोकें"
+start_action = "वाक् अनुसरण शुरू करें"
+scroll_action = "स्क्रॉल शुरू करें"
+previous_sentence = "पिछला वाक्य"
+next_sentence = "अगला वाक्य"
+use_steady = "स्थिर गति वाली स्क्रॉलिंग पर जाएँ"
+
+[editor.workbench]
+captions_hidden = "पूर्वावलोकन और निर्यात में उपशीर्षक छिपे हुए हैं।"
+content = "सामग्री"
+translation = "अनुवाद"
+previous = "पिछला"
+next = "अगला"
+back_audio = "ऑडियो पर वापस जाएँ"
+added_audio = "जोड़ा गया ऑडियो"
+audio_empty = "ऊपर दिए बटनों से वॉइसओवर रिकॉर्ड करें या संगीत जोड़ें।"
+adjust = "समायोजित करें"
+recognize_again = "फिर से पहचानें"
+text_video_edit = "टेक्स्ट से वीडियो संपादित करें"
+video_edit_hint = "यहाँ टेक्स्ट हटाने पर संबंधित वीडियो भी कट जाएगा।"
+caption_empty = "संपादन शुरू करने के लिए रिकॉर्डिंग से उपशीर्षक बनाएँ।"
+adjust_style = "शैली संपादित करें"
+original_audio = "मूल रिकॉर्डिंग का ऑडियो"
+no_microphone = "इस रिकॉर्डिंग में माइक्रोफ़ोन ऑडियो नहीं है।"
+voice_enhance = "आवाज़ बेहतर करें"
+edit_all_captions = "सभी सबटाइटल संपादित करें"
+caption_editor_hint = "संपादन के लिए किसी भी सबटाइटल पर क्लिक करें। टेक्स्ट चुनकर उसे राइट-क्लिक से हटाएँ। सिर्फ़ सबटाइटल बदलेंगे।"
+delete_selected_text = "चुना गया टेक्स्ट हटाएँ"
+caption_text_placeholder = "सबटाइटल का टेक्स्ट लिखें"
+setup_ai = "AI प्रूफ़रीडिंग सेट करें"
+more_actions = "और कार्रवाइयाँ"
+show_captions = "उपशीर्षक दिखाएँ"
+my_styles = "मेरी शैलियाँ"
+
+[settings.ai_tabs]
+narration = "वाक् संश्लेषण"
+recognition = "उपशीर्षक पहचान"
+content = "कॉन्टेंट निर्माण"
+cover = "कवर निर्माण"
+
+[settings.teleprompter]
+launcher = "प्रॉम्प्टर"
+launcher_active = "टेलीप्रॉम्प्टर खुला है"
+scrolling = "स्क्रॉल"
+mode = "डिफ़ॉल्ट मोड"
+mode_help = "अगली बार टेलीप्रॉम्प्टर खोलने पर लागू होगा।"
+steady = "स्थिर स्क्रॉल"
+speed = "स्क्रॉल की गति"
+speed_help = "स्थिर स्क्रॉल के लिए। पढ़ते समय भी गति बदल सकते हैं।"
+auto_start = "रिकॉर्डिंग के साथ शुरू करें"
+auto_start_help = "टेलीप्रॉम्प्टर खुला और तैयार होने पर काउंटडाउन के बाद स्क्रॉल शुरू होता है।"
+writing = "AI लेखन"
+writing_help = "स्क्रिप्ट के मसौदे के लिए पहले से कॉन्फ़िगर किया गया मॉडल चुनें।"
+model = "लेखन मॉडल"
+use_content_model = "डिफ़ॉल्ट कंटेंट मॉडल इस्तेमाल करें"
+model_unavailable_short = "मॉडल उपलब्ध नहीं है"
+model_unavailable = "लेखन मॉडल उपलब्ध नहीं है। सेटिंग → टेलीप्रॉम्प्टर में दूसरा मॉडल चुनें।"
+narration = "आवाज़ में पढ़ें"
+narration_help = "macOS की सिस्टम आवाज़ स्क्रिप्ट की शुरुआत या छोटा नमूना पढ़ती है।"
+narration_speed = "पढ़ने की गति"
+read_sample = "सुनें"
+stop_reading = "रोकें"
+read_failed = "नमूना नहीं चला। macOS की आवाज़ सेटिंग जाँचें।"
+save_failed = "सेटिंग सेव नहीं हुई। फिर कोशिश करें।"
+
+[settings.speech]
+checking = "सहेजी गई API कुंजी खोज रहे हैं…"
+disconnected = "कोई API कुंजी सहेजी नहीं गई है"
+recognition_key = "सबटाइटल पहचान की Doubao कुंजी इस्तेमाल हो रही है"
+dedicated_key = "वाक् संश्लेषण की अलग कुंजी इस्तेमाल हो रही है"
+recognition_permission = "अगर पहचान की कुंजी को संश्लेषण की अनुमति नहीं है, तो संश्लेषण की अलग कुंजी इस्तेमाल करें।"
+replace_key = "दूसरी API कुंजी इस्तेमाल करें"
+default_model = "Doubao वाक् संश्लेषण 2.0"
+cloned_model = "Doubao आवाज़ क्लोनिंग 2.0"
+custom_voice = "कस्टम आवाज़"
+advanced = "उन्नत सेटिंग"
+title = "Doubao वाक् संश्लेषण"
+description = "CLI नैरेशन बनाने के लिए इस मॉडल और आवाज़ का उपयोग करता है। API कुंजी macOS कीचेन में रखी जाती है।"
+key = "Doubao वाक् API कुंजी"
+key_hint = "अपनी Doubao वाक् API कुंजी चिपकाएँ"
+model = "मॉडल संसाधन ID"
+voice_label = "आवाज़"
+stop_preview = "रोकें"
+voice = "आवाज़ ID"
+voice_list = "आवाज़ों की सूची"
+preview_failed = "Doubao यह नमूना नहीं बना सका। फिर कोशिश करें या कोई दूसरी आवाज़ चुनें।"
+preview = "नमूना सुनें"
+working = "प्रक्रिया जारी है…"
+sample = "नमस्ते, यह आपकी Changlu नैरेशन आवाज़ का नमूना है।"
+preview_done = "नमूना चलाया गया।"
+saved = "सहेजा गया। CLI इस मॉडल और आवाज़ का उपयोग करेगा।"
+save_failed = "वाक् सेटिंग सहेजी नहीं जा सकी। फिर से कोशिश करें।"
+key_required = "Doubao वाक् API कुंजी डालें।"
+invalid_settings = "मॉडल संसाधन ID और आवाज़ ID जाँचें।"
+play_failed = "नमूना चलाया नहीं जा सका। ऑडियो आउटपुट जाँचें।"
+
+[settings.export_folder]
+save_failed = "निर्यात फ़ोल्डर सेव नहीं हुआ। फिर कोशिश करें।"
+title = "निर्यात फ़ोल्डर"
+description = "वीडियो, उपशीर्षक और कवर का डिफ़ॉल्ट फ़ोल्डर चुनें। निर्यात के समय इसे बदल सकते हैं।"
+default_location = "सिस्टम का पिछला सेव स्थान उपयोग करें"
+
+[editor.assistant]
+no_changes = "बदलने के लिए कोई मिलती सामग्री नहीं है। प्रोजेक्ट अपरिवर्तित है।"
+favorites = "पसंदीदा"
+custom_model = "कस्टम मॉडल: {model}"
+skills = "कौशल"
+skill_search = "स्थानीय कौशल खोजें…"
+skill_notice = "चुना हुआ कौशल मॉडल को भेजा जाता है। Changlu बदलावों का पूर्वावलोकन दिखाता है; कौशल की स्क्रिप्ट नहीं चलाता।"
+skill_none = "कोई कौशल नहीं"
+skill_import = "SKILL.md आयात करें"
+skill_loading = "कौशल लोड हो रहे हैं…"
+skill_empty = "कोई कौशल नहीं मिला। SKILL.md आयात करें।"
+skill_invalid = "मान्य SKILL.md फ़ाइल चुनें (अधिकतम 64 KB)।"
+welcome = "What would you like to create?"
+copy_reply = "Copy response"
+details = "View details"
+edit_request = "Edit and retry"
+send_shortcut = "⌘ Enter to send"
+caption_edits = "Caption text changes"
+translate = "Translate captions"
+suggest_rewrite = "Rewrite captions"
+suggest_fillers = "Remove filler words"
+model_search = "Search models…"
+model_settings = "Model settings"
+model_empty = "No matching models"
+default_agent = "Agent default"
+new_chat = "नई बातचीत"
+working = "संपादन प्रस्ताव तैयार हो रहा है…"
+suggest_cover = "कवर बनाएं"
+title = "AI सहायक"
+notice = "आपका अनुरोध, टाइमलाइन सेटिंग और अधिकतम 80 उपशीर्षक कॉन्फ़िगर किए गए टेक्स्ट मॉडल को भेजता है। लागू करने से पहले बदलाव जाँचें।"
+placeholder = "संपादन या कवर का विचार लिखें…"
+configure = "सेटिंग में सामग्री जनरेशन मॉडल कॉन्फ़िगर करें।"
+request_limit = "अधिकतम 8,000 बाइट का अनुरोध लिखें।"
+invalid = "प्रस्ताव में अमान्य या असमर्थित बदलाव है। अनुरोध अधिक स्पष्ट करें।"
+cut_blocked = "यह कट ट्रांज़िशन, टाइटल कार्ड या अंतिम क्लिप से टकराता है। दूसरा भाग चुनें।"
+failed = "अनुरोध विफल हुआ। फिर कोशिश करें।"
+changed = "प्रोजेक्ट बदल गया है। नया प्रस्ताव बनाएँ।"
+applied = "बदलाव लागू हुए। पिछला संस्करण पाने के लिए पूर्ववत करें।"
+apply = "बदलाव लागू करें"
+send = "भेजें"
+stop = "रोकें"
+duration = "अवधि"
+cut = "क्लिप से हटाएँ"
+zoom = "ज़ूम जोड़ें"
+audio = "ऑडियो आवाज़"
+camera = "कैमरा"
+captions = "उपशीर्षक"
+visible = "दिखाएँ"
+hidden = "छिपाएँ"
+
+[settings.agents]
+models_no_matches = "कोई मेल खाता मॉडल नहीं"
+search_models = "मॉडल खोजें"
+content_default = "सामग्री का डिफ़ॉल्ट"
+prepare = "डाउनलोड करें और जोड़ें"
+preparing = "सहायक तैयार हो रहा है…"
+prepare_failed = "सहायक तैयार नहीं हो सका। अपना कनेक्शन जाँचकर फिर कोशिश करें।"
+use_for_content = "सामग्री मॉडल चुनें"
+choose_model = "मॉडल चुनें"
+show_unavailable = "अनुपलब्ध सहायक दिखाएँ"
+hide_unavailable = "अनुपलब्ध सहायक छिपाएँ"
+title = "Local AI agents (ACP)"
+description = "इंस्टॉल किए गए सहायक को जोड़ें या उसका अडैप्टर डाउनलोड करें। जुड़े मॉडल कैप्शन, अनुवाद और टेलीप्रॉम्प्टर के मसौदों में उपलब्ध हैं।"
+save_failed = "Could not save the agent."
+invalid_command = "Choose an executable using an absolute path. Arguments must be a JSON array of strings."
+launch_failed = "Could not start this agent. Check its installation and command."
+protocol_error = "This agent returned an unsupported ACP response. Check its adapter version."
+disconnected = "The agent disconnected before completing the request."
+login_required = "Sign in using this agent’s CLI, then reconnect."
+timeout = "The agent did not respond in time."
+cancelled = "The agent cancelled this request."
+empty_reply = "The agent returned no text."
+connect = "कनेक्ट करें"
+refresh = "Refresh models"
+remove = "Disconnect"
+detect = "सहायक खोजें"
+not_found = "Not detected"
+connected = "Connected"
+custom = "कस्टम सहायक जोड़ें"
+name = "Display name"
+command = "Executable path"
+args = "Arguments (JSON array)"
+connecting = "Connecting…"
+
+[camera.avatar]
+title = "अवतार"
+camera = "कैमरा"
+cat = "बिल्ली"
+bear = "भालू"
+fox = "लोमड़ी"
+raven = "काला कौआ"
+retro_robot = "रेट्रो रोबोट"
+silver_presenter = "सफ़ेद बालों वाला प्रस्तुतकर्ता"
+studio_live = "मीना (2.5D)"
+cyber_neko = "साइबर नेको (2.5D)"
+sakura_live = "साकुरा (2.5D)"
+kaito_live = "काइटो (2.5D)"
+haru_live = "हारू (2.5D)"
+ren_live = "रेन (2.5D)"
+copy_prompt = "AI अवतार प्रॉम्प्ट कॉपी करें"
+import_image = "AI अवतार छवि या पैक आयात करें…"
+open_folder = "अवतार फ़ोल्डर खोलें"
+prompt_copied = "AI अवतार प्रॉम्प्ट कॉपी हो गया"
+importing = "2.5D अवतार तैयार हो रहा है…"
+imported = "अवतार इंस्टॉल हुआ:"
+import_failed = "अवतार आयात नहीं हो सका"
+import_dialog_prompt = "AI अवतार छवि (2x1 शीट या पोर्ट्रेट) या पैक फ़ोल्डर चुनें"
+manage_avatars = "अवतार प्रबंधित करें…"
+
+[settings.avatars]
+studio_title = "AI से बनाएं"
+studio_description = "2×1 एक्सप्रेशन शीट (या फ्रंट पोर्ट्रेट) बनाने के लिए प्रॉम्प्ट को Gemini, GPT या Midjourney में कॉपी करें, फिर स्थानीय 2.5D अवतार बनाने के लिए यहाँ आयात करें।"
+show_prompt = "प्रॉम्प्ट देखें"
+hide_prompt = "प्रॉम्प्ट छिपाएं"
+custom_title = "मेरे कस्टम अवतार"
+custom_description = "इस Mac पर इंस्टॉल किए गए 2.5D अवतार पैक।"
+custom_empty = "अभी कोई कस्टम अवतार नहीं है। ऊपर से AI प्रॉम्प्ट कॉपी करें और बनाई गई छवि यहाँ आयात करें।"
+builtin_title = "अंतर्निहित अवतार"
+builtin_description = "किसी भी समय लाइव कैमरा और अंतर्निहित 2.5D अवतार के बीच स्विच करें।"
+active = "सक्रिय"
+use_avatar = "उपयोग करें"
+delete = "हटाएं"
+confirm_delete = "हटाने की पुष्टि करें"
+cancel = "रद्द करें"
+deleted = "अवतार हटाया गया:"
+delete_failed = "अवतार हटाया नहीं जा सका"
+
+[editor.cover_templates]
+canvas_hint = "खिसकाने के लिए खींचें · टेक्स्ट बदलने के लिए डबल-क्लिक करें"
+cover = "कवर"
+outro = "अंत"
+workspace = "कवर"
+create_cover = "कवर बनाएँ"
+create_outro = "अंत जोड़ें"
+intro_hint = "वीडियो की शुरुआत डिज़ाइन करें। इसे PNG के रूप में भी निर्यात कर सकते हैं।"
+outro_hint = "आखिरी क्लिप के बाद अंत जोड़ें।"
+preview_card = "कैनवास पर दिखाएँ"
+elements = "तत्व"
+
+[settings.general.app_icon]
+about_egg_unlocked = "हिडन ईस्टर एग अनलॉक हो गया: सभी ऐप आइकन उपलब्ध हैं।"
+banner_apply = "अभी बदलें"
+banner_dismiss = "बाद में"
+banner_unlocked_title = "नया ऐप आइकन अनलॉक हुआ: {name}"
+description = "अपने डॉक और मेनू बार आइकन को बदलें। क्रिएटर माइलस्टोन पूरे कर छिपे आइकन अनलॉक करें।"
+lens_rule_exports = "एक्सपोर्ट {done}/{total}"
+lens_rule_features = "AI टूल {done}/{total}"
+lens_rule_minutes = "रिकॉर्डिंग {done}/{total} मि."
+owl_rule_exports = "{done}/{total} प्रोजेक्ट एक्सपोर्ट करें"
+owl_rule_night = "या रात 23:00–05:00 के बीच मिलें"
+owl_share_action = "शेयर कार्ड कॉपी करें और अनलॉक करें"
+owl_share_copied = "कार्ड कॉपी हो गया · वाइज़ आउल अनलॉक"
+owl_share_copied_again = "शेयर कार्ड क्लिपबोर्ड पर कॉपी हो गया"
+reason_director = "तीनों डायरेक्टर माइलस्टोन पूरे हुए"
+reason_easter_egg = "हिडन ईस्टर एग मिला"
+reason_exports = "एक्सपोर्ट माइलस्टोन पूरा हुआ"
+reason_night_owl = "नाइट आउल अचीवमेंट अनलॉक हुआ"
+reason_share_card = "Changlu कार्ड शेयर करने के लिए धन्यवाद"
+share_card_exports = "एक्सपोर्ट"
+share_card_minutes = "रिकॉर्डिंग"
+status_active = "सक्रिय"
+status_locked = "लॉक"
+status_unlocked = "अनलॉक"
+title = "ऐप आइकन"
+
+[settings.general.app_icon.classic]
+subtitle = "मुख्य लोगो"
+title = "क्लासिक फ्रेम"
+
+[settings.general.app_icon.lens]
+subtitle = "डायरेक्टर्स कट"
+title = "ओब्सीडियन लेंस"
+
+[settings.general.app_icon.owl]
+subtitle = "नाइट आउल साथी"
+title = "वाइज़ आउल"
+
+[dialog.teleprompter.library]
+scripts = "स्क्रिप्ट"
+untitled = "बिना शीर्षक की स्क्रिप्ट"
+title = "शीर्षक (वैकल्पिक)"
+search = "शीर्षक या पाठ खोजें"
+new_script = "नई"
+empty = "कोई स्क्रिप्ट नहीं मिली"
+blank = "अभी कोई पाठ नहीं"
+duplicate = "कॉपी बनाएँ"
+copy_title = "{title} (कॉपी)"
+delete = "हटाएँ"
+confirm = "इसे वापस नहीं ला सकते"
+transparency = "पारदर्शिता"

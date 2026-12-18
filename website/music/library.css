@@ -1,0 +1,399 @@
+/*
+ * [INPUT]: 接收音乐库页面的曲目、搜索和操作区。
+ * [OUTPUT]: 定义官网深色主题、试听状态和触摸控件。
+ * [POS]: 配乐库与曲目页共用样式。
+ * [PROTOCOL]: Update this header on change, then check AGENTS.md
+ */
+@font-face {
+	font-family: Inter;
+	src: url(/fonts/inter-500.woff2) format("woff2");
+	font-weight: 500;
+	font-display: swap;
+}
+@font-face {
+	font-family: Inter;
+	src: url(/fonts/inter-700.woff2) format("woff2");
+	font-weight: 700;
+	font-display: swap;
+}
+:root {
+	color-scheme: dark;
+	--ink: #f7f8f8;
+	--muted: #afb1c1;
+	--line: #ffffff1c;
+	color: var(--ink);
+	background: #08090a;
+	font:
+		500 16px / 1.55 Inter,
+		-apple-system,
+		"PingFang SC",
+		"Segoe UI",
+		sans-serif;
+}
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	background:
+		radial-gradient(ellipse 650px 300px at 72% 90px, #35306368, transparent),
+		radial-gradient(ellipse 480px 220px at 35% 0, #14285b70, transparent);
+}
+a {
+	color: inherit;
+	text-underline-offset: 4px;
+}
+.frame {
+	width: min(100% - 40px, 1184px);
+	margin-inline: auto;
+}
+.site-bar {
+	background: #09090bf5;
+	border-bottom: 1px solid var(--line);
+}
+.site-bar .frame,
+.site-bar nav,
+.brand,
+.track-controls,
+.track,
+.tools,
+.download,
+.preview {
+	display: flex;
+	align-items: center;
+}
+.site-bar .frame {
+	min-height: 76px;
+	justify-content: space-between;
+}
+.site-bar nav {
+	font-size: 14px;
+	gap: clamp(12px, 3vw, 38px);
+}
+.brand {
+	font-size: 20px;
+	font-weight: 700;
+	gap: 10px;
+	letter-spacing: -0.045em;
+}
+.brand img {
+	width: 38px;
+	height: 38px;
+}
+.site-bar a,
+.track a {
+	text-decoration: none;
+}
+.site-bar nav a:last-child {
+	padding: 9px 17px;
+	border-radius: 10px;
+	background: var(--ink);
+	color: #101014;
+	font-size: 13px;
+	font-weight: 700;
+}
+.site-bar nav a:hover,
+.track h2 a:hover,
+.back:hover,
+.license a:hover {
+	color: #b8c6ff;
+}
+.site-bar nav a:last-child:hover {
+	background: #dbe2ff;
+	color: #161829;
+}
+h1,
+h2,
+p {
+	margin: 0;
+}
+.intro {
+	padding: clamp(43px, 5vw, 72px) 0 34px;
+	text-align: center;
+}
+.intro h1 {
+	font-size: clamp(44px, 5.5vw, 76px);
+	line-height: 1.16;
+	letter-spacing: -0.06em;
+	background: linear-gradient(155deg, #fff 42%, #c4c8ff 65%);
+	background-clip: text;
+	color: transparent;
+}
+.intro p {
+	margin-top: 16px;
+	color: var(--muted);
+	font-size: clamp(14px, 1.4vw, 17px);
+}
+.tools {
+	position: sticky;
+	z-index: 1;
+	top: 0;
+	gap: 14px;
+	background: #090a0df5;
+	backdrop-filter: blur(18px);
+	padding: 17px 0;
+	border-bottom: 1px solid var(--line);
+	font-size: 14px;
+}
+.tools input {
+	min-width: 0;
+	flex: 0 1 365px;
+	font: inherit;
+	border-radius: 24px;
+	border: 1px solid #ffffff26;
+	background: #17181e;
+	padding: 11px 18px;
+}
+.tools input::placeholder {
+	color: #9699a9;
+}
+.tools label,
+.result {
+	white-space: nowrap;
+}
+.result {
+	color: var(--muted);
+	margin-left: auto;
+	font-variant-numeric: tabular-nums;
+}
+[hidden] {
+	display: none;
+}
+.track {
+	justify-content: space-between;
+	gap: 14px 24px;
+	padding: 20px 24px;
+	border-bottom: 1px solid var(--line);
+	scroll-margin-top: 94px;
+}
+.track:hover {
+	background: #ffffff05;
+}
+.track.playing {
+	background: linear-gradient(100deg, #222647, #19192b 67%, #231b3b);
+	box-shadow: inset 0 0 0 1px #a89aff52;
+	border-color: transparent;
+	border-radius: 16px;
+}
+.track-info {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+.track h2 {
+	font-size: 18px;
+	line-height: 1.4;
+	letter-spacing: -0.025em;
+}
+.track h1 {
+	font-size: clamp(24px, 4vw, 42px);
+}
+.track-info p,
+.license p,
+.site-foot,
+#music-empty {
+	color: var(--muted);
+}
+.track-info p {
+	font-size: 14px;
+	margin-top: 4px;
+	font-variant-numeric: tabular-nums;
+}
+.tags {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+.tags:not(:empty) {
+	margin-top: 9px;
+}
+.tags span {
+	background: #ffffff0d;
+	border-radius: 6px;
+	padding: 2px 8px;
+	font-size: 12px;
+	color: #c3c5d4;
+}
+.track-controls {
+	gap: 12px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	max-width: 100%;
+}
+.download,
+.preview {
+	height: 44px;
+	justify-content: center;
+	gap: 8px;
+	padding: 0 17px;
+	border: 1px solid #ffffff2b;
+	font: inherit;
+	font-size: 14px;
+	border-radius: 24px;
+	white-space: nowrap;
+	cursor: pointer;
+}
+.download:before {
+	content: "↓";
+	font-size: 18px;
+}
+.preview {
+	background: #f4f5ff;
+	color: #111216;
+	min-width: 100px;
+	font-weight: 700;
+}
+.preview:hover {
+	background: #d4dcff;
+}
+.download:hover {
+	border-color: #b3beff;
+	background: #ffffff0a;
+}
+.playing .preview {
+	background: #cbd3ff;
+}
+.preview > span:first-child {
+	display: block;
+	width: 12px;
+	height: 14px;
+	background: currentColor;
+	clip-path: polygon(8% 0, 100% 50%, 8% 100%);
+	font-size: 0;
+}
+.playing .preview > span:first-child {
+	clip-path: polygon(
+		0 0,
+		36% 0,
+		36% 100%,
+		64% 100%,
+		64% 0,
+		100% 0,
+		100% 100%,
+		0 100%
+	);
+}
+.preview[hidden],
+.tools[hidden],
+.track[hidden] {
+	display: none;
+}
+.seek {
+	order: -1;
+	width: clamp(115px, 14vw, 190px);
+	margin: 0;
+	accent-color: #d8dcff;
+	height: 32px;
+	cursor: pointer;
+}
+audio {
+	width: min(245px, 100%);
+	height: 44px;
+}
+:focus-visible {
+	outline: 2px solid #abbcff;
+	outline-offset: 4px;
+}
+.back {
+	display: inline-block;
+	margin: 48px 0 20px;
+}
+main > .track {
+	border-radius: 18px;
+	border: 1px solid var(--line);
+	background-color: #16161e;
+}
+.license {
+	margin-top: 32px;
+	max-width: 66ch;
+}
+.license h2 {
+	font-size: 20px;
+}
+.license p {
+	margin-top: 10px;
+	line-height: 1.8;
+}
+.license a {
+	color: #d4dcff;
+}
+#music-empty {
+	padding: 48px 0;
+	text-align: center;
+}
+.site-foot {
+	border-top: 1px solid var(--line);
+	margin-top: 48px;
+	padding: 26px 0 42px;
+	font-size: 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.download,
+	.preview,
+	.track {
+		transition:
+			background-color 0.2s,
+			border-color 0.2s;
+	}
+	.preview:active,
+	.download:active {
+		transform: scale(0.96);
+	}
+}
+@media (max-width: 760px) {
+	.site-bar .frame {
+		min-height: 64px;
+	}
+	.brand {
+		font-size: 16px;
+		gap: 7px;
+	}
+	.brand img {
+		width: 30px;
+		height: 30px;
+	}
+	.site-bar nav a:last-child {
+		padding: 8px 12px;
+	}
+	.tools {
+		gap: 8px 12px;
+	}
+	.tools input {
+		flex: 1;
+		width: 100%;
+	}
+	.tools label {
+		position: absolute;
+		clip-path: inset(100%);
+	}
+	.track {
+		align-items: stretch;
+		flex-direction: column;
+		padding: 18px 12px;
+	}
+	.track-controls {
+		justify-content: flex-start;
+	}
+	.seek {
+		order: 1;
+		flex-basis: 100%;
+	}
+	.intro p {
+		font-size: 14px;
+	}
+	.download,
+	.preview {
+		height: 44px;
+		padding: 0 14px;
+	}
+	.track-controls audio {
+		width: 100%;
+	}
+}
+@media (max-width: 380px) {
+	.site-bar nav a:first-child {
+		display: none;
+	}
+	.frame {
+		width: calc(100% - 28px);
+	}
+}

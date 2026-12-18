@@ -1,0 +1,4200 @@
+[common]
+add = "Ajouter"
+back = "Retour"
+cancel = "Annuler"
+choose_allow_prompt = "Choisissez « Autoriser » dans la demande de macOS."
+close = "Fermer"
+copied = "Copié"
+dismiss = "Fermer"
+go_back = "Retour"
+loading = "Chargement..."
+no = "Non"
+ok = "OK"
+reset = "Réinitialiser"
+reset_to_default = "Rétablir par défaut"
+save = "Enregistrer"
+search = "Rechercher"
+yes = "Oui"
+
+[menu.app]
+about = "À propos de Changlu"
+hide = "Masquer Changlu"
+hide_others = "Masquer les autres"
+quit = "Quitter Changlu"
+services = "Services"
+settings = "Réglages…"
+
+[menu.about]
+licensed = "Sous licence AGPL-3.0"
+website = "Site web"
+commit = "Commit"
+
+[menu.file]
+open_prompt = "Ouvrir un projet .cap"
+close_window = "Fermer la fenêtre"
+title = "Fichier"
+open_file = "Ouvrir un fichier…"
+open_recent = "Ouvrir l'élément récent"
+import_media = "Importer des médias…"
+open_failed_title = "Impossible d’ouvrir le projet"
+open_unsupported = "Choisissez un projet Changlu au format .cap. Pour ajouter des médias, utilisez les commandes d’importation de l’éditeur."
+open_missing = "Ce projet ne se trouve plus à cet emplacement. Retrouvez son dossier .cap et ouvrez-le à nouveau."
+open_unreadable = "Ce projet n’a pas pu être lu. Vérifiez que son dossier .cap est complet et que vous disposez des droits d’accès."
+open_instant_missing = "La vidéo locale de cet enregistrement est introuvable et aucune version partagée n’est disponible. Restaurez l’enregistrement depuis une sauvegarde ou ouvrez un autre projet."
+open_dialog_failed = "La sélection du fichier a échoué. Veuillez réessayer."
+
+[menu.edit]
+copy = "Copier"
+cut = "Couper"
+paste = "Coller"
+redo = "Rétablir"
+select_all = "Tout sélectionner"
+title = "Édition"
+undo = "Annuler"
+
+[menu.view]
+enter_full_screen = "Passer en mode plein écran"
+title = "Présentation"
+
+[menu.window]
+recorder = "Fenêtre d’enregistrement"
+close_window = "Fermer la fenêtre"
+minimize = "Placer dans le Dock"
+title = "Fenêtre"
+zoom = "Réduire/agrandir"
+
+[menu.help]
+title = "Aide"
+feedback = "Donner son avis…"
+changelog = "Nouveautés"
+documentation = "Documentation"
+
+[tray]
+import_media = "Importer des médias..."
+no_recent_items = "Aucun élément récent"
+open_main_window = "Ouvrir la fenêtre principale"
+previous = "Récents"
+recording_mode = "Mode d'enregistrement"
+quit = "Quitter Changlu"
+record_area = "Enregistrer une zone"
+record_display = "Enregistrer l'écran"
+record_window = "Enregistrer une fenêtre"
+request_permissions = "Demander les autorisations"
+screenshot_area = "Capturer une zone"
+screenshot_display = "Capturer l'écran"
+screenshot_window = "Capturer une fenêtre"
+select_mode = "Choisir le mode"
+settings = "Paramètres"
+tooltip_recording = "Changlu - Arrêter l'enregistrement"
+version = "Changlu v{version}"
+view_all_recordings = "Voir tous les enregistrements"
+
+[tray.mode]
+instant = "Instant"
+screenshot = "Capture d'écran"
+studio = "Studio"
+
+[settings.nav]
+avatars = "Avatars"
+automations = "Automatisations"
+changelog = "Nouveautés"
+cli = "CLI"
+experimental = "Expérimental"
+feedback = "Commentaires"
+general = "Général"
+integrations = "Intégrations"
+license = "Offre et licence"
+quality = "Enregistrement et export"
+recordings = "Projets"
+screenshots = "Captures d'écran"
+shortcuts = "Raccourcis"
+transcription = "Transcription"
+about = "À propos"
+
+[settings.general.language]
+description = "Choisissez la langue d'affichage de Changlu."
+label = "Langue de l'app"
+system_default = "Langue du système ({language})"
+title = "Langue"
+
+[settings.general.appearance]
+dark = "Sombre"
+description = "Adaptez Changlu au thème de votre système ou choisissez une apparence fixe."
+light = "Clair"
+system = "Système"
+title = "Apparence"
+
+[settings.general.app]
+description = "Choisissez comment Changlu apparaît sur votre système."
+title = "App"
+
+[settings.general.app.dock_icon]
+description = "Garder Changlu dans le Dock même lorsqu'aucune fenêtre n'est ouverte."
+label = "Toujours afficher l'icône dans le Dock"
+
+[settings.general.app.notifications]
+description = "Afficher des notifications pour les copies dans le presse-papiers, les fichiers enregistrés, etc. Vous devrez peut-être autoriser Changlu dans les réglages de notifications de votre système."
+label = "Notifications système"
+
+[settings.general.recording]
+description = "Comportement pendant l'enregistrement et après l'arrêt."
+title = "Enregistrement"
+
+[settings.general.recording.countdown]
+description = "Délai avant le début de l'enregistrement."
+label = "Compte à rebours"
+off = "Désactivé"
+seconds_10 = "10 secondes"
+seconds_3 = "3 secondes"
+seconds_5 = "5 secondes"
+
+[settings.general.recording.confirm_without_mic]
+description = "Demander une confirmation si aucun micro n'est sélectionné ou si le micro sélectionné est indisponible."
+label = "Confirmer avant d'enregistrer sans micro"
+
+[settings.general.recording.studio_sound]
+description = "Nettoie automatiquement l'audio du micro. Vous pouvez toujours le désactiver pour n'importe quel enregistrement dans l'éditeur."
+label = "Studio Sound sur les nouveaux enregistrements"
+
+[settings.general.recording.main_window_start]
+description = "Ce que devient la fenêtre principale lorsqu'un enregistrement commence."
+label = "Fenêtre principale au début de l'enregistrement"
+
+[settings.general.recording.window_capture]
+description = "Le mode focus enregistre uniquement la fenêtre sélectionnée et la suit quand elle se déplace. Le centrage est facultatif. La zone d’écran inclut aussi les fenêtres superposées et les panneaux flottants. Instant avec caméra utilise la zone d’écran."
+label = "Capture de fenêtre"
+
+[settings.general.recording.post_deletion]
+description = "Indique si la fenêtre d'enregistrement doit se rouvrir."
+label = "Après la suppression d'un enregistrement"
+
+[settings.general.recording.crash_recovery]
+description = "Enregistrer par fragments récupérables après un plantage ou une coupure de courant. Fichiers légèrement plus volumineux pendant la capture."
+label = "Enregistrement récupérable après un plantage"
+
+[settings.general.recording.custom_cursor]
+description = "Capturer l'état du curseur séparément pour pouvoir ajuster sa taille et son lissage dans l'éditeur."
+label = "Capture séparée du curseur (Studio)"
+
+[settings.general.recording.auto_zoom]
+description = "Ajouter automatiquement des segments de zoom autour des clics de souris dans les enregistrements Studio."
+label = "Zoom automatique sur les clics"
+
+[settings.general.recording.default_zoom]
+description = "Niveau de zoom des segments de zoom créés manuellement ou automatiquement."
+label = "Niveau de zoom par défaut"
+
+[settings.general.recording.capture_keyboard]
+description = "Enregistrer les frappes au clavier pour pouvoir ajouter des incrustations de touches dans l'éditeur."
+label = "Capturer les frappes au clavier"
+
+[settings.general.recording.notch_overlay]
+description = "Restaure automatiquement l'encoche pour les nouveaux enregistrements d'écran et de zone lorsque la région sélectionnée contient toute l'encoche. Les écrans externes, les zones partielles et les enregistrements de fenêtre ne sont pas modifiés. Chaque enregistrement peut remplacer ce réglage dans l'éditeur."
+label = "Afficher l'encoche du MacBook dans les enregistrements d'écran"
+
+[settings.general.recording.max_fps]
+description = "Fréquence d'images maximale de la capture d'écran."
+description_high = "Fréquence d'images maximale de la capture d'écran. Des valeurs plus élevées peuvent provoquer des pertes d'images ou une hausse de l'utilisation du processeur sur certains systèmes."
+fps_120 = "120 i/s"
+fps_24 = "24 i/s"
+fps_25 = "25 i/s"
+fps_30 = "30 i/s"
+fps_60 = "60 i/s (recommandé)"
+label = "Fréquence d'images maximale"
+
+[settings.general.recording.marker_sound]
+description = "Émet un son bref lorsque vous ajoutez un repère pendant un enregistrement Studio. Votre micro ou le son du système peuvent l'enregistrer."
+label = "Émettre un son pour les repères"
+
+[settings.general.storage]
+choose_folder = "Choisir un dossier"
+default_location = "Par défaut (Application Support)"
+description = "Le dossier où Changlu sauvegarde vos enregistrements."
+title = "Stockage"
+
+[settings.general.project_name]
+available_placeholders = "Variables disponibles"
+description = "Modèle utilisé pour les nouveaux enregistrements et les fichiers exportés."
+title = "Nom de projet par défaut"
+
+[settings.general.project_name.placeholders]
+date_time = "Date et heure"
+date_values = "la date de l'enregistrement"
+mode_values = "\"studio\", \"instant\" ou \"screenshot\""
+random = "Aléatoire"
+random_values = "10 caractères hexadécimaux compatibles avec les noms de fichier ; utilisez {{random:N}} pour 1–32."
+recording_mode = "Mode d'enregistrement"
+recording_mode_values = "\"Studio\", \"Instant\" ou \"Screenshot\""
+target = "Cible"
+target_kind_values = "\"Display\", \"Window\" ou \"Area\""
+target_name_values = "Nom de l'écran ou titre de la fenêtre."
+time_values = "l'heure de l'enregistrement"
+
+[settings.general.excluded_windows]
+description = "Masquer des fenêtres dans les enregistrements."
+empty = "Aucune fenêtre n'est exclue pour le moment."
+missing_body = "Les fenêtres de caméra, de paramètres ou d'enregistrement peuvent apparaître comme des rectangles noirs dans les enregistrements d'écran. Manquantes : {names}."
+missing_title = "Des fenêtres Changlu recommandées ne sont pas exclues"
+restore = "Restaurer"
+title = "Fenêtres exclues"
+
+[settings.general.self_host]
+confirm_change = "Voulez-vous vraiment remplacer l'URL du serveur par « {origin} » ? Vous devrez vous reconnecter."
+description = "Ne modifiez ce réglage que si vous hébergez votre propre instance de Changlu Web."
+server_url = "URL du serveur Changlu"
+title = "Auto-hébergement"
+update = "Mettre à jour"
+
+[settings.general.privacy]
+title = "Confidentialité"
+
+[settings.general.privacy.telemetry]
+description = "Changlu utilise une télémétrie anonyme pour améliorer sa fiabilité et corriger des bugs. Nous ne collectons jamais le contenu des enregistrements, les titres de fenêtres, les chemins de fichiers ni aucune information personnelle."
+label = "Partager la télémétrie anonyme"
+[settings.prompt]
+ok = "OK"
+
+[settings.sidebar]
+account = "Compte"
+cancel_sign_in = "Annuler la connexion"
+check_for_updates = "Rechercher des mises à jour"
+checking_for_updates = "Recherche de mises à jour…"
+click_to_sign_in = "Connectez-vous"
+downloading = "Téléchargement de la v{version}…"
+downloading_progress = "Téléchargement de la v{version}… {percent} %"
+installing = "Installation de la v{version}…"
+previous_versions = "Voir les versions précédentes"
+restart_to_update = "Redémarrer pour passer à la v{version}"
+sign_in = "Se connecter"
+sign_out = "Se déconnecter"
+signed_in = "Connecté"
+
+[settings.recordings]
+delete_failed = "Impossible de terminer la suppression du projet. Ouvrez son dossier, vérifiez les fichiers et réessayez. Détails : {error}"
+corrupted_body = "L'enregistrement a échoué, ce fichier risque de poser problème dans l'éditeur ! Si vous n'arrivez pas à récupérer le fichier, contactez le support !"
+corrupted_title = "L'enregistrement est peut-être corrompu"
+delete = "Supprimer"
+description = "Gérez les projets enregistrés et importés."
+edit = "Modifier"
+empty_library = "Aucun projet"
+failed = "Échec de l'enregistrement"
+import = "Importer"
+in_progress = "Enregistrement en cours"
+load_more = "Afficher plus"
+open_bundle = "Ouvrir le dossier de l'enregistrement"
+open_link = "Ouvrir le lien"
+retry_upload = "Relancer la mise en ligne"
+show_all = "Tout afficher"
+title = "Projets"
+
+[settings.recordings.empty]
+all = "Aucun projet"
+all_matching = "Aucun enregistrement correspondant"
+instant = "Aucun enregistrement Instant"
+instant_matching = "Aucun enregistrement Instant correspondant"
+studio = "Aucun enregistrement Studio"
+studio_matching = "Aucun enregistrement Studio correspondant"
+
+[settings.screenshots]
+save_failed = "Impossible d’enregistrer la capture. Choisissez un autre dossier et réessayez. Détails : {error}"
+delete_failed = "Impossible de terminer la suppression de la capture. Ouvrez son dossier, vérifiez les fichiers et réessayez. Détails : {error}"
+copy = "Copier dans le presse-papiers"
+delete = "Supprimer"
+description = "Gérez vos captures d'écran et effectuez des actions."
+empty = "Aucune capture d'écran"
+empty_library = "Aucune capture d'écran trouvée"
+empty_matching = "Aucune capture d'écran correspondante"
+import = "Importer une image"
+load_more = "Afficher plus"
+open_folder = "Ouvrir le dossier"
+save_as = "Enregistrer sous"
+title = "Captures d'écran"
+
+[settings.quality]
+save_failed = "Impossible de sauvegarder vos paramètres d'enregistrement. Veuillez réessayer."
+
+[settings.quality.studio]
+balanced = "Équilibré"
+balanced_description = "Des détails nets pour une taille de fichier raisonnable. Idéal pour la plupart des enregistrements."
+compatibility = "Fichiers plus légers"
+compatibility_description = "Économise de l'espace disque. Les détails fins peuvent s'adoucir, surtout sur la caméra."
+description = "Enregistrés sur votre ordinateur pour être modifiés. Vous choisirez la taille d'exportation plus tard, dans l'éditeur."
+recommended = "Recommandé"
+title = "Enregistrements Studio"
+ultra = "Détail maximal"
+ultra_description = "Conserve un maximum de détails pour les retouches poussées. Utilise le plus d'espace disque."
+
+[settings.quality.instant]
+description = "Mis en ligne pendant l'enregistrement, le lien est prêt dès que vous arrêtez. Pour une qualité optimale, utilisez le mode Studio : il enregistre dans la meilleure qualité permise par votre écran et vous pouvez exporter jusqu'en 4K."
+free_plan = "720p avec l'offre gratuite. Changlu Pro enregistre jusqu'en 4K."
+max_resolution = "Résolution maximale"
+res_1080p = "Texte net pour une taille de mise en ligne raisonnable."
+res_1440p = "Plus de détails pour les grands écrans haute résolution."
+res_4k = "Le plus de détails. Idéal avec une connexion rapide."
+res_720p = "Mises en ligne les plus légères, les liens sont prêts plus vite."
+title = "Enregistrements Instant"
+
+[settings.options.studio_quality]
+balanced = "Équilibré"
+compatibility = "Compatibilité"
+ultra = "Ultra"
+
+[settings.options.main_window_start]
+close = "Fermer"
+minimise = "Réduire"
+
+[settings.options.window_capture]
+focused_window = "Fenêtre ciblée"
+screen_region = "Zone de l'écran"
+
+[settings.options.post_studio]
+do_nothing = "Ne rien faire"
+open_editor = "Ouvrir l'éditeur"
+show_cap = "Afficher Changlu"
+
+[settings.options.post_screenshot]
+copy = "Copier dans le presse-papiers"
+copy_and_open_editor = "Copier et ouvrir l'éditeur"
+do_nothing = "Ne rien faire"
+open_editor = "Ouvrir l'éditeur"
+
+[settings.options.post_deletion]
+do_nothing = "Ne rien faire"
+reopen = "Rouvrir l'enregistreur"
+
+[settings.options.preview_quality]
+full = "Pleine"
+half = "Moitié"
+quarter = "Quart"
+
+[settings.shortcuts]
+blocked_while_recording = "Impossible de modifier les raccourcis tant que cet enregistrement utilise sa touche d'arrêt. Arrêtez d'abord l'enregistrement."
+cancelling_title = "Annulation"
+needs_modifier_macos = "Incluez ⌘, ⌃ ou ⌥ pour que le raccourci ne gêne pas la saisie."
+needs_modifier_other = "Incluez Ctrl, Alt ou Win pour que le raccourci ne gêne pas la saisie."
+record_shortcut = "Définir un raccourci"
+recording_description = "Lancez un enregistrement sans ouvrir Changlu au préalable."
+recording_hint = "Appuyez sur les touches à utiliser. Échap annule, Suppr retire le raccourci."
+recording_title = "Enregistrement"
+saved = "Enregistré. Appuyez sur {keys} dans n'importe quelle app pour {effect}."
+saved_moved = "Enregistré. Appuyez sur {keys} dans n'importe quelle app pour {effect}. Retiré de « {shortcut} »."
+type_shortcut = "Saisissez un raccourci…"
+unavailable = "Une autre app ou le système utilise déjà ce raccourci. Cliquez pour en choisir un autre."
+unsupported_key = "Cette touche ne peut pas être utilisée dans un raccourci. Essayez une lettre, un chiffre ou une touche F."
+while_recording_title = "Pendant l'enregistrement"
+cancelling_description = "S'applique aux enregistrements lancés par un raccourci ou depuis l'icône Changlu dans la barre des menus."
+
+[settings.shortcuts.after_studio]
+hint = "À l'arrêt"
+title = "Après un enregistrement Studio"
+
+[settings.shortcuts.on_cancel]
+hint = "Esc ou fermeture du sélecteur"
+title = "Quand vous annulez"
+
+[settings.shortcuts.outcome]
+cancel_show_cap = "Afficher Changlu"
+cancel_show_cap_hint = "Retour à l'enregistreur"
+cancel_stay_hidden = "Rester masqué"
+cancel_stay_hidden_hint = "Sauf si Changlu était ouvert"
+saved_to_library = "Enregistré dans la bibliothèque"
+studio_do_nothing = "Ne rien faire"
+studio_open_editor = "Ouvrir l'éditeur"
+studio_open_editor_hint = "Modifier tout de suite"
+studio_show_cap = "Afficher Changlu"
+studio_show_cap_hint = "Retour à l'enregistreur"
+
+[settings.shortcuts.label]
+add_marker = "Ajouter un repère"
+cycle_mode = "Changer de mode d'enregistrement"
+fallback = "Raccourci"
+open_picker = "Ouvrir le sélecteur d'enregistrement"
+pause = "Mettre en pause ou reprendre"
+record_area = "Enregistrer une zone"
+record_display = "Enregistrer un écran"
+record_window = "Enregistrer une fenêtre"
+restart = "Recommencer l'enregistrement"
+screenshot_area = "Capturer une zone"
+screenshot_display = "Capturer l'écran"
+screenshot_window = "Capturer une fenêtre"
+start_instant = "Démarrer un enregistrement Instant"
+start_studio = "Démarrer un enregistrement Studio"
+stop = "Arrêter l'enregistrement"
+
+[settings.shortcuts.effect]
+add_marker = "marquer ce moment dans un enregistrement Studio"
+cycle_mode = "passer d'un mode à l'autre : Studio, Instant et Capture d'écran"
+instant_copy = "enregistrer l'écran ou la fenêtre sélectionnés en mode Instant, puis copier le lien de partage à l'arrêt"
+instant_copy_and_open = "enregistrer l'écran ou la fenêtre sélectionnés en mode Instant, puis copier et ouvrir le lien de partage à l'arrêt"
+open_picker = "ouvrir Changlu pour choisir ce que vous voulez enregistrer"
+pause = "mettre en pause l'enregistrement en cours, ou le reprendre"
+picker_area_instant = "sélectionner une zone, puis l'enregistrer en mode Instant"
+picker_area_screenshot = "sélectionner une zone, puis en faire une capture d'écran"
+picker_area_studio = "sélectionner une zone, puis l'enregistrer en mode Studio"
+picker_display_instant = "choisir un écran, puis l'enregistrer en mode Instant"
+picker_display_screenshot = "choisir un écran, puis en faire une capture d'écran"
+picker_display_studio = "choisir un écran, puis l'enregistrer en mode Studio"
+picker_window_instant = "choisir une fenêtre, puis l'enregistrer en mode Instant"
+picker_window_screenshot = "choisir une fenêtre, puis en faire une capture d'écran"
+picker_window_studio = "choisir une fenêtre, puis l'enregistrer en mode Studio"
+restart = "abandonner la prise en cours et recommencer"
+screenshot_area_copy = "sélectionner une zone et copier la capture dans le presse-papiers"
+screenshot_area_copy_and_open_editor = "sélectionner une zone, copier la capture et ouvrir l'éditeur"
+screenshot_area_open_editor = "sélectionner une zone et ouvrir la capture dans l'éditeur"
+screenshot_area_save = "sélectionner une zone et enregistrer la capture dans votre bibliothèque sans rien ouvrir"
+screenshot_display_copy = "capturer l'écran sous votre pointeur et copier la capture dans le presse-papiers"
+screenshot_display_copy_and_open_editor = "capturer l'écran sous votre pointeur, copier la capture et ouvrir l'éditeur"
+screenshot_display_open_editor = "capturer l'écran sous votre pointeur et ouvrir la capture dans l'éditeur"
+screenshot_display_save = "capturer l'écran sous votre pointeur et enregistrer la capture dans votre bibliothèque sans rien ouvrir"
+screenshot_window_copy = "capturer la fenêtre sous votre pointeur et copier la capture dans le presse-papiers"
+screenshot_window_copy_and_open_editor = "capturer la fenêtre sous votre pointeur, copier la capture et ouvrir l'éditeur"
+screenshot_window_open_editor = "capturer la fenêtre sous votre pointeur et ouvrir la capture dans l'éditeur"
+screenshot_window_save = "capturer la fenêtre sous votre pointeur et enregistrer la capture dans votre bibliothèque sans rien ouvrir"
+stop = "arrêter l'enregistrement en cours"
+studio = "enregistrer l'écran ou la fenêtre sélectionnés en mode Studio"
+studio_open_editor = "enregistrer l'écran ou la fenêtre sélectionnés en mode Studio, puis ouvrir l'éditeur à l'arrêt"
+
+[settings.shortcuts.sentence]
+add_marker = "Marquer ce moment dans un enregistrement Studio."
+cycle_mode = "Passer d'un mode à l'autre : Studio, Instant et Capture d'écran."
+instant_copy = "Enregistrer l'écran ou la fenêtre sélectionnés en mode Instant, puis copier le lien de partage à l'arrêt."
+instant_copy_and_open = "Enregistrer l'écran ou la fenêtre sélectionnés en mode Instant, puis copier et ouvrir le lien de partage à l'arrêt."
+open_picker = "Ouvrir Changlu pour choisir ce que vous voulez enregistrer."
+pause = "Mettre en pause l'enregistrement en cours, ou le reprendre."
+picker_area_instant = "Sélectionner une zone, puis l'enregistrer en mode Instant."
+picker_area_screenshot = "Sélectionner une zone, puis en faire une capture d'écran."
+picker_area_studio = "Sélectionner une zone, puis l'enregistrer en mode Studio."
+picker_display_instant = "Choisir un écran, puis l'enregistrer en mode Instant."
+picker_display_screenshot = "Choisir un écran, puis en faire une capture d'écran."
+picker_display_studio = "Choisir un écran, puis l'enregistrer en mode Studio."
+picker_window_instant = "Choisir une fenêtre, puis l'enregistrer en mode Instant."
+picker_window_screenshot = "Choisir une fenêtre, puis en faire une capture d'écran."
+picker_window_studio = "Choisir une fenêtre, puis l'enregistrer en mode Studio."
+restart = "Abandonner la prise en cours et recommencer."
+screenshot_area_copy = "Sélectionner une zone et copier la capture dans le presse-papiers."
+screenshot_area_copy_and_open_editor = "Sélectionner une zone, copier la capture et ouvrir l'éditeur."
+screenshot_area_open_editor = "Sélectionner une zone et ouvrir la capture dans l'éditeur."
+screenshot_area_save = "Sélectionner une zone et enregistrer la capture dans votre bibliothèque sans rien ouvrir."
+screenshot_display_copy = "Capturer l'écran sous votre pointeur et copier la capture dans le presse-papiers."
+screenshot_display_copy_and_open_editor = "Capturer l'écran sous votre pointeur, copier la capture et ouvrir l'éditeur."
+screenshot_display_open_editor = "Capturer l'écran sous votre pointeur et ouvrir la capture dans l'éditeur."
+screenshot_display_save = "Capturer l'écran sous votre pointeur et enregistrer la capture dans votre bibliothèque sans rien ouvrir."
+screenshot_window_copy = "Capturer la fenêtre sous votre pointeur et copier la capture dans le presse-papiers."
+screenshot_window_copy_and_open_editor = "Capturer la fenêtre sous votre pointeur, copier la capture et ouvrir l'éditeur."
+screenshot_window_open_editor = "Capturer la fenêtre sous votre pointeur et ouvrir la capture dans l'éditeur."
+screenshot_window_save = "Capturer la fenêtre sous votre pointeur et enregistrer la capture dans votre bibliothèque sans rien ouvrir."
+stop = "Arrêter l'enregistrement en cours."
+studio = "Enregistrer l'écran ou la fenêtre sélectionnés en mode Studio."
+studio_open_editor = "Enregistrer l'écran ou la fenêtre sélectionnés en mode Studio, puis ouvrir l'éditeur à l'arrêt."
+
+[settings.cli]
+command = "Commande"
+copy = "Copier"
+description = "Installez la commande Changlu pour les terminaux, les agents, les scripts et l'automatisation locale."
+install = "Installer la CLI"
+installed = "Installée"
+installing = "Installation..."
+installs_command = "L'app de bureau installe une commande locale\u00A0{command}\u00A0qui renvoie vers la CLI intégrée."
+load_failed = "Impossible de charger l'état de la CLI : {error}"
+not_installed = "Non installée"
+path_configured = "cap a été ajouté à votre PATH. Redémarrez votre terminal pour l'utiliser, ou exécutez ceci maintenant :"
+path_missing = "Ajoutez {path} à votre PATH pour utiliser cap depuis un nouveau terminal."
+remove = "Supprimer"
+removing = "Suppression..."
+repair = "Réparer"
+repairing = "Réparation..."
+retry = "Réessayer"
+target = "Cible"
+title = "Ligne de commande"
+
+[settings.transcription]
+active_title = "Indications actives"
+applied_note = "Ces indications sont appliquées lorsque vous générez des sous-titres dans l'éditeur."
+clear = "Effacer"
+count = { one = "{count} élément", many = "{count} d'éléments", other = "{count} éléments" }
+description = "Ajoutez les noms, orthographes, domaines et préférences de majuscules que la génération des sous-titres doit prendre en compte."
+fillers_description = "Les mots que vous dites par habitude. Les sous-titres les masquent automatiquement ; la vidéo et le son restent inchangés."
+fillers_note = "Masqués uniquement en début de phrase ou après une pause. Les emplois porteurs de sens sont conservés."
+fillers_placeholder = "Ajoutez des mots, séparés par des espaces"
+fillers_reset = "Rétablir les valeurs par défaut"
+fillers_save_failed = "Impossible d’enregistrer les mots de remplissage. Réessayez."
+fillers_title = "Mes mots de remplissage"
+placeholder = "Ajouter un terme"
+saved = "Enregistré"
+saving = "Enregistrement..."
+terms_description = "Ajoutez un terme à la fois pour limiter les fautes de frappe et de mise en forme."
+terms_title = "Termes mémorisés"
+title = "Transcription"
+
+[settings.experimental]
+muxer = "Multiplexeur hors processus"
+muxer_description = "Exécute le multiplexeur MP4 fragmenté dans un sous-processus isolé pour que ses plantages ne fassent pas échouer votre enregistrement. Nécessite le binaire cap-muxer fourni."
+reliability = "Fiabilité"
+
+[settings.feedback]
+app_version = "Version de l'app"
+capture_support = "Prise en charge de la capture"
+capture_supported = "Capture d'écran : prise en charge"
+capture_unsupported = "Capture d'écran : non prise en charge"
+community_description = "Des questions, des idées à partager, ou simplement envie de discuter ? Rejoignez la communauté Discord de Changlu."
+community_title = "Rejoindre la communauté"
+debug_description = "Envoyez vos journaux pour nous aider à diagnostiquer les problèmes de Changlu. Aucune information personnelle n'est incluse."
+debug_title = "Informations de débogage"
+description = "Aidez-nous à améliorer Changlu en envoyant vos commentaires ou en signalant des bugs. Nous nous en occupons tout de suite."
+join_discord = "Rejoindre Discord"
+operating_system = "Système d'exploitation"
+placeholder = "Dites-nous ce que vous pensez de Changlu..."
+submit = "Envoyer les commentaires"
+submit_failed = "Échec de l'envoi des commentaires"
+submitting = "Envoi..."
+system_loading = "Chargement des informations système..."
+system_title = "Informations système"
+thanks = "Merci pour vos commentaires !"
+title = "Commentaires"
+upload_interrupted = "L'envoi a été interrompu"
+upload_logs = "Envoyer les journaux"
+upload_sent = "Envoyé. Merci, cela nous aide à trouver le problème."
+uploading = "Envoi..."
+
+[settings.feedback.diagnostic]
+confirm_body = "Changlu va occuper votre écran avec un motif clignotant et émettre des bips forts pendant environ {seconds} secondes par chaîne de traitement. Retirez votre casque, laissez le volume audible et ne touchez pas à l'ordinateur jusqu'à la fin."
+confirm_title = "Lancer le diagnostic ?"
+description = "Enregistre une courte mire clignotante et sonore, mesure le décalage entre l'image et le son, et relève vos écrans, caméras, micros, espace disque et paramètres d'enregistrement. Rien n'est envoyé tant que vous ne le décidez pas."
+mic_description = "Enregistre aussi votre micro et vérifie qu'il capte les bips à temps. Nécessite des haut-parleurs que le micro peut réellement entendre."
+mic_label = "Tester le micro"
+mode_description = "La chaîne de traitement à tester. « Les deux » exécute d'abord la partie Studio, puis la partie Instant."
+mode_label = "Mode d'enregistrement"
+no_cli = "L'outil en ligne de commande Changlu est introuvable à côté de cette version, le rapport ne couvrira donc que votre environnement."
+no_cli_sync = "L'outil en ligne de commande Changlu est introuvable à côté de cette version, le test de synchronisation n'a donc pas pu s'exécuter."
+run = "Lancer le diagnostic"
+run_again = "Relancer"
+send = "Envoyer à Changlu"
+sending = "Envoi..."
+show_file = "Afficher le fichier"
+stop_recording_first = "Arrêtez l'enregistrement en cours avant de lancer un diagnostic."
+title = "Rapport de diagnostic"
+try_again = "Réessayer"
+warning_body = "Une fenêtre plein écran clignote en noir et blanc pendant que des bips à 1 kHz sortent de vos haut-parleurs ; Changlu l'enregistre et mesure le décalage entre l'image et le son. Ne touchez pas à l'ordinateur pendant le test. Les deux modes prennent quelques minutes au total."
+warning_title = "Le test occupe votre écran et fait du bruit."
+
+[settings.feedback.diagnostic.verdict]
+environment_only = "ENVIRONNEMENT SEUL"
+fail = "ÉCHEC"
+inconclusive = "NON CONCLUANT"
+pass = "RÉUSSI"
+warn = "AVERTISSEMENT"
+
+[settings.sign_in_required]
+body = "Connectez-vous pour continuer. Vous pouvez aussi écrire à hello@cap.so ou rejoindre notre Discord sur cap.link/discord"
+title = "Connexion requise"
+
+[settings.changelog]
+fetch_failed = "Impossible de récupérer les nouveautés"
+loading = "Chargement des nouveautés..."
+new = "NOUVEAU"
+version = "Version {version} - {date}"
+
+[settings.license]
+activate = "Activer la licence"
+activating = "Activation..."
+active_title = "Licence de bureau"
+checking = "Vérification…"
+deactivate = "Désactiver la licence"
+description = "Votre offre Changlu et votre licence de bureau, au même endroit."
+desktop_description = "Votre licence de bureau couvre l'enregistrement et le montage à usage commercial. Changlu Pro ajoute le partage dans le cloud et les fonctionnalités collaboratives."
+desktop_name = "Licence de bureau"
+expires = "Expire le"
+explore_description = "Comparez les tarifs actuels et tout ce qui est inclus sur notre site."
+explore_desktop = "Licence de bureau · Usage commercial de l'enregistreur et de l'éditeur de bureau."
+explore_pro = "Changlu Pro · Une licence de bureau, plus le partage dans le cloud, les fonctionnalités IA et la collaboration."
+explore_title = "Découvrir les offres"
+free_description = "Enregistrez et montez en local pour un usage personnel. Choisissez une offre payante pour un usage commercial ou plus de fonctionnalités cloud."
+have_key = "Vous avez une clé de licence ?"
+key = "Clé de licence"
+no_instance = "Aucun identifiant d'instance trouvé"
+opens_pricing = "Ouvre cap.so/pricing dans votre navigateur."
+placeholder = "Clé de licence"
+plan_title = "Votre offre"
+pro_description = "Votre compte inclut le partage dans le cloud, les fonctionnalités Pro et une licence de bureau pour un usage commercial."
+refresh = "Actualiser l'offre"
+refresh_failed = "Impossible d'actualiser votre offre. Veuillez réessayer."
+save_failed = "Impossible d'enregistrer la licence"
+sign_in_hint = "Vous avez déjà Changlu Pro ? Connectez-vous à votre compte depuis la barre latérale."
+title = "Offre et licence"
+view_pricing = "Voir les offres et tarifs ↗"
+
+[settings.integrations]
+configure = "Configurer"
+description = "Configurez des intégrations pour étendre les fonctionnalités de Changlu et le connecter à des services tiers."
+google_drive_description = "Connectez Google Drive pour les nouvelles mises en ligne avec lien de partage. Changlu stocke les nouvelles vidéos dans un dossier Changlu privé de votre Drive et continue de les diffuser via Changlu après les vérifications d'accès habituelles."
+managed = "Géré par votre organisation"
+managed_by = "Géré par votre organisation : {organization}"
+request_timed_out = "La requête a expiré"
+s3_description = "Connectez votre propre bucket S3 pour garder la maîtrise totale du stockage de vos données. Toutes les nouvelles mises en ligne avec lien de partage iront automatiquement dans le bucket S3 configuré, pour que vous restiez propriétaire de votre contenu et en gardiez le contrôle. Idéal pour les organisations qui exigent la souveraineté des données et des politiques de stockage personnalisées."
+s3_name = "Configuration S3"
+title = "Intégrations"
+upgrade = "Passer à Pro"
+
+[settings.integrations.s3]
+access_key = "ID de clé d'accès"
+bucket = "Nom du bucket"
+configuration = "Configuration"
+delete_failed = "Impossible de supprimer la configuration S3"
+deleted = "Configuration S3 supprimée"
+endpoint = "Point de terminaison"
+fetch_failed = "Impossible de récupérer la configuration S3"
+guide = "guide de configuration du stockage"
+guide_intro = "La configuration et la connexion de votre bucket à Changlu devraient prendre moins de 10 minutes. Consultez le\u00A0{guide}\u00A0pour commencer."
+other_provider = "Autre compatible S3"
+provider = "Fournisseur de stockage"
+region = "Région"
+remove = "Supprimer la configuration"
+removing = "Suppression..."
+save_failed = "Impossible d'enregistrer la configuration S3"
+saved = "Configuration S3 enregistrée"
+saving = "Enregistrement..."
+secret_key = "Clé d'accès secrète"
+test = "Tester la connexion"
+test_failed = "Échec du test de connexion S3. Vérifiez votre configuration et votre connexion réseau."
+test_ok = "Test de la configuration S3 réussi ! La connexion fonctionne."
+test_timeout = "Le test de connexion a expiré au bout de 5 secondes. Vérifiez l'URL du point de terminaison et votre connexion réseau."
+testing = "Test..."
+
+[settings.integrations.gdrive]
+active = "Actif"
+active_for_uploads = "Actif pour les nouvelles mises en ligne"
+cached = "En cache depuis le {time}"
+connect = "Connecter Google Drive"
+connect_failed = "Impossible de lancer la connexion à Google Drive"
+connected_inactive = "Connecté mais inactif"
+connection_description = "Google Drive stocke les nouvelles mises en ligne dans un dossier Changlu privé de votre Drive. Les vidéos existantes hébergées par Changlu ou sur S3 restent sur leur stockage actuel."
+connection_title = "Connexion"
+disconnect = "Déconnecter"
+disconnect_failed = "Impossible de déconnecter Google Drive"
+disconnected = "Google Drive déconnecté"
+drive_files = "Fichiers Drive"
+finish_in_browser = "Terminez la connexion à Google Drive dans votre navigateur, puis revenez ici et actualisez."
+not_connected = "Non connecté"
+opening = "Ouverture..."
+refresh = "Actualiser"
+refreshing = "Actualisation..."
+remaining = "Restant"
+set_active_failed = "Impossible de changer de fournisseur de stockage actif"
+storage = "Stockage"
+test = "Tester"
+test_failed = "Échec du test de connexion Google Drive"
+testing = "Test..."
+trash = "Corbeille"
+updated = "Mis à jour le {time}"
+use_drive = "Utiliser Google Drive"
+use_s3 = "Utiliser S3"
+used = "{usage} utilisés"
+used_of = "{usage} utilisés sur {limit}"
+waiting = "En attente..."
+working = "La connexion Google Drive fonctionne"
+working_for = "La connexion Google Drive fonctionne pour {email}"
+
+[settings.automations]
+action_no_effect = "Cette action n'a aucun effet avec le déclencheur sélectionné."
+add_action = "Ajouter une action"
+add_condition = "Ajouter une condition"
+auto_name_empty = "Automatisation {trigger}"
+browse = "Parcourir"
+check_compatibility = "Vérifier la compatibilité"
+compatibility_checked = "Compatibilité vérifiée : cette automatisation ne s'exécute pas encore dans Changlu. Les règles enregistrées restent disponibles pour la CLI Changlu. Aucune action n'a été exécutée."
+condition_never_matches = "Cette condition ne correspond jamais au déclencheur sélectionné."
+copy_link = "Copier le lien dans le presse-papiers"
+dangerous = "Dans la CLI Changlu, cette automatisation exécute des commandes ou envoie des requêtes réseau avec vos autorisations. N'utilisez que des valeurs de confiance."
+delete = "Supprimer"
+description = "Les règles sont partagées avec la CLI Changlu. Changlu enregistre ces règles mais n'exécute pas encore les automatisations."
+empty_description = "Choisissez un modèle ci-dessous pour démarrer en un clic, ou créez la vôtre de zéro."
+empty_title = "Aucune automatisation pour l'instant"
+enabled = "Activée"
+match_all = "Toutes les conditions"
+match_any = "Au moins une condition"
+name = "Nom"
+new = "Nouvelle automatisation"
+no_presets = "Aucun préréglage pour l'instant : créez-en un d'abord dans l'éditeur."
+only_if = "UNIQUEMENT SI"
+open_in_browser = "Ouvrir dans le navigateur"
+retry_save = "Réessayer l'enregistrement"
+run_through_shell = "Exécuter via le shell"
+save_failed = "Impossible d'enregistrer les automatisations. Vos modifications n'ont pas été enregistrées."
+start_from_scratch = "Partir de zéro"
+summary_empty = "{trigger} → aucune action pour l'instant"
+templates_description = "Un clic pour ajouter une automatisation toute prête. Ajustez ce que vous voulez ensuite."
+templates_title = "Modèles"
+then = "ALORS FAIRE CECI"
+title = "Automatisations"
+when = "QUAND CECI SE PRODUIT"
+
+[settings.automations.status]
+disabled_saved = "Désactivée · Enregistrée"
+disabled_unsaved = "Désactivée · Non enregistrée"
+enabled_saved = "Activée · Enregistrée"
+enabled_unsaved = "Activée · Non enregistrée"
+
+[settings.automations.field]
+arguments = "Arguments (séparés par des espaces)"
+body = "Corps"
+body_template = "Modèle de corps (facultatif)"
+compression = "Compression"
+destination = "Dossier de destination (facultatif, vide = dossier du projet)"
+filename = "Modèle de nom de fichier (facultatif)"
+folder = "Dossier"
+format = "Format"
+frame_rate = "Fréquence d'images"
+method = "Méthode"
+organization = "ID de l'organisation (facultatif)"
+preset = "Préréglage"
+program = "Programme"
+resolution = "Résolution"
+source = "Source"
+title = "Titre"
+url = "URL"
+
+[settings.automations.placeholder]
+organization_id = "ID de l'organisation"
+project_folder = "Dossier du projet"
+window_title = "ex. : Slack"
+
+[settings.automations.clipboard]
+original = "Capture d'origine"
+rendered = "Modifiée / rendue"
+
+[settings.automations.target]
+area = "Zone"
+display = "Écran"
+window = "Fenêtre"
+
+[settings.automations.compression]
+maximum = "Maximale"
+potato = "Patate"
+social = "Réseaux sociaux"
+web = "Web"
+
+[settings.automations.trigger.screenshot_taken]
+label = "À chaque capture d'écran"
+noun = "capture d'écran"
+phrase = "Capture d'écran prise"
+runs = "S'exécute à chaque capture d'écran."
+
+[settings.automations.trigger.studio_finished]
+label = "À la fin d'un enregistrement Studio"
+noun = "enregistrement Studio"
+phrase = "Fin d'un enregistrement Studio"
+runs = "S'exécute à la fin de chaque enregistrement Studio."
+
+[settings.automations.trigger.instant_finished]
+label = "À la fin d'un enregistrement Instant"
+noun = "enregistrement Instant"
+phrase = "Fin d'un enregistrement Instant"
+runs = "S'exécute à la fin de chaque enregistrement Instant."
+
+[settings.automations.trigger.recording_started]
+label = "Au début d'un enregistrement"
+noun = "début d'enregistrement"
+phrase = "Début d'un enregistrement"
+runs = "S'exécute au début de chaque enregistrement."
+
+[settings.automations.trigger.upload_completed]
+label = "À la fin d'une mise en ligne"
+noun = "mise en ligne"
+phrase = "Fin d'une mise en ligne"
+runs = "S'exécute à la fin de chaque mise en ligne."
+
+[settings.automations.trigger.video_imported]
+label = "À chaque import de vidéo"
+noun = "import"
+phrase = "Vidéo importée"
+runs = "S'exécute à chaque import de vidéo."
+
+[settings.automations.trigger.recording_deleted]
+label = "À chaque suppression d'enregistrement"
+noun = "suppression"
+phrase = "Enregistrement supprimé"
+runs = "S'exécute à chaque suppression d'enregistrement."
+
+[settings.automations.action.copy_to_clipboard]
+label = "Copier dans le presse-papiers"
+noun = "Presse-papiers"
+short = "Copier dans le presse-papiers"
+
+[settings.automations.action.save_to_location]
+label = "Enregistrer à un emplacement"
+noun = "Dossier"
+short = "Enregistrer dans un dossier"
+
+[settings.automations.action.export]
+label = "Exporter avec un profil"
+noun = "Export"
+short = "Exporter"
+
+[settings.automations.action.upload]
+label = "Mettre en ligne + copier le lien"
+noun = "Mise en ligne"
+short = "Mettre en ligne et copier le lien"
+
+[settings.automations.action.reveal]
+label = "Afficher dans le gestionnaire de fichiers"
+noun = "Affichage"
+short = "Afficher dans le gestionnaire de fichiers"
+
+[settings.automations.action.open_file]
+label = "Ouvrir le fichier"
+noun = "Ouverture"
+short = "Ouvrir le fichier"
+
+[settings.automations.action.ocr]
+label = "Copier le texte reconnu (OCR) dans le presse-papiers"
+noun = "Texte"
+short = "Copier le texte (OCR)"
+
+[settings.automations.action.notify]
+label = "Afficher une notification"
+noun = "Notification"
+short = "Notifier"
+
+[settings.automations.action.open_editor]
+label = "Ouvrir l'éditeur"
+noun = "Éditeur"
+short = "Ouvrir l'éditeur"
+
+[settings.automations.action.skip_editor]
+label = "Ignorer l'éditeur (sans interface)"
+noun = "Sans éditeur"
+short = "Ignorer l'éditeur"
+
+[settings.automations.action.apply_preset]
+label = "Appliquer un préréglage de l'éditeur"
+noun = "Préréglage"
+short = "Appliquer un préréglage"
+
+[settings.automations.action.run_command]
+label = "Exécuter une commande"
+noun = "Commande"
+short = "Exécuter une commande"
+
+[settings.automations.action.webhook]
+label = "Envoyer un webhook"
+noun = "Webhook"
+short = "Envoyer un webhook"
+
+[settings.automations.action.delete_local_files]
+label = "Supprimer les fichiers locaux"
+noun = "Suppression"
+short = "Supprimer les fichiers locaux"
+
+[settings.automations.condition]
+capture_target = "La cible de capture est"
+duration_at_least = "Durée minimale (secondes)"
+duration_at_most = "Durée maximale (secondes)"
+organization = "L'organisation est"
+recording_mode = "Le mode d'enregistrement est"
+window_title = "Le titre de la fenêtre contient"
+
+[settings.automations.template.export_studio]
+description = "Générez un MP4 dès la fin d'un enregistrement Studio."
+name = "Exporter automatiquement en fin d'enregistrement"
+
+[main]
+delete_recording_confirm = "Voulez-vous vraiment supprimer cet enregistrement ?"
+delete_screenshot_confirm = "Voulez-vous vraiment supprimer cette capture d'écran ?"
+import_video = "Importer une vidéo…"
+
+[main.clean_capture]
+title = "Gardez votre capture propre"
+
+[main.clip]
+add_to_project = "Ajouter à votre projet actuel"
+record_new = "Enregistrer un nouveau clip"
+
+[main.studio_layout]
+editor_layout = "Disposition"
+framing = "Cadrage caméra"
+framing_fill = "Remplir"
+framing_relaxed = "Plan élargi"
+framing_fit = "Image entière"
+at_playhead = "S’applique à la tête de lecture"
+side_by_side = "Côte à côte"
+round = "Cercle"
+square = "Carré"
+source = "Format d’origine"
+heading = "Mise en page vidéo"
+pip = "Image dans l’image"
+screen_left = "Écran à gauche"
+camera_left = "Caméra à gauche"
+
+[main.device]
+camera = "Caméra"
+fallback_camera = "Caméra"
+heading = "Choisissez votre caméra et votre micro"
+microphone = "Micro"
+no_camera = "Aucune caméra"
+no_cameras = "Aucune caméra trouvée"
+no_matching_cameras = "Aucune caméra correspondante"
+no_matching_microphones = "Aucun micro correspondant"
+no_microphone = "Aucun micro"
+no_microphones = "Aucun micro trouvé"
+system_audio = "Audio système"
+
+[main.device.access]
+allow_access = "Autoriser l'accès"
+camera_denied = "Changlu ne peut pas utiliser votre caméra. Activez-la dans Réglages Système."
+camera_needed = "Changlu a besoin de votre accord pour utiliser votre caméra."
+microphone_denied = "Changlu ne peut pas utiliser votre micro. Activez-le dans Réglages Système."
+microphone_needed = "Changlu a besoin de votre accord pour utiliser votre micro."
+open_system_settings = "Ouvrir Réglages Système"
+turn_on_in_settings = "Activer dans Réglages"
+
+[main.device.format]
+apply_failed = "Impossible d'appliquer le format de l'appareil : {error}"
+applying = "Application du format..."
+available = "Disponible : {format}"
+camera_changed = "La caméra a changé ou a été déconnectée. Rouvrez ses réglages de format."
+channels = { one = "{count} canal", many = "{count} de canaux", other = "{count} canaux" }
+current = "Actuel : {format}"
+default = "Par défaut"
+loading = "Chargement des formats..."
+mono = "Mono"
+preferred = "Format préféré"
+save_failed = "Impossible d'enregistrer le format préféré de l'appareil. Réessayez."
+stereo = "Stéréo"
+
+[main.device.pill]
+allow = "Autoriser"
+allow_in_settings = "Activer dans Réglages"
+asking = "Demande…"
+not_connected = "Déconnecté"
+off = "Non"
+on = "Oui"
+
+[main.error]
+camera_only_needs_camera = "L'enregistrement caméra seule nécessite une caméra sélectionnée."
+camera_unavailable = "La caméra sélectionnée est indisponible. Reconnectez-la ou choisissez une autre caméra."
+copy = "Copier l'erreur"
+devices_not_ready = "Les appareils d'enregistrement ne sont pas prêts. Ouvrez l'enregistreur et réessayez."
+microphone_unavailable = "Le microphone sélectionné « {name} » est indisponible. Reconnectez-le ou choisissez un autre microphone."
+title = "Un problème est survenu"
+
+[main.header]
+changelog = "Nouveautés"
+help = "Aide et visite guidée"
+recordings = "Enregistrements"
+screenshots = "Captures d'écran"
+settings = "Paramètres"
+teleprompter = "Prompteur"
+
+[main.library]
+clips = { one = "{count} clip", many = "{count} de clips", other = "{count} clips" }
+copy_screenshot_failed = "Impossible de copier la capture d'écran"
+import_recordings = "Importer"
+import_screenshots = "Importer une image"
+importing = "Importation"
+no_matching_recordings = "Aucun enregistrement correspondant"
+no_matching_screenshots = "Aucune capture d'écran correspondante"
+no_recordings = "Aucun enregistrement pour l'instant"
+no_screenshots = "Aucune capture d'écran pour l'instant"
+recordings_description = "Vos enregistrements d'écran apparaîtront ici. Lancez un enregistrement pour commencer !"
+screenshots_description = "Vos captures d'écran apparaîtront ici. Prenez une capture d'écran pour commencer !"
+view_all_recordings = "Voir tous les enregistrements"
+view_all_screenshots = "Voir toutes les captures d'écran"
+
+[main.mic_warning]
+body = "Cet enregistrement n'inclura pas votre voix. Sélectionnez un micro ou continuez sans."
+dont_show_again = "Ne plus afficher"
+record_without = "Enregistrer sans micro"
+save_failed = "Impossible d'enregistrer votre préférence. Réessayez ou laissez la case décochée."
+title = "Aucun micro détecté"
+
+[main.mode]
+info_tooltip = "Infos sur les modes d'enregistrement"
+
+[main.mode.header]
+instant = "Mode Instant"
+screenshot = "Mode Capture d'écran"
+studio = "Mode Studio"
+
+[main.mode.hover]
+instant = "Mode Instant"
+instant_description = "Aucun rendu nécessaire : la mise en ligne se fait en direct pour partager le lien dès l'arrêt."
+quality_settings = "Réglages de qualité"
+screenshot = "Mode Capture d'écran"
+screenshot_description = "Capturez et annotez des images fixes."
+studio = "Mode Studio"
+studio_description = "Enregistre sur votre ordinateur et ouvre l'éditeur à l'arrêt. Choisissez la qualité d'enregistrement dans les paramètres."
+
+[main.mode.info]
+current = "Actuel"
+title = "Modes d'enregistrement"
+
+[main.mode.name]
+instant = "Instant"
+screenshot = "Capture d'écran"
+studio = "Studio"
+
+[main.plan]
+commercial = "Commercial"
+personal = "Personnel"
+
+[main.recording]
+cancel = "Annuler l'enregistrement"
+paused_notice = "Enregistrement en pause. Changlu se masquera avant de reprendre."
+resume = "Reprendre"
+starting = "Démarrage..."
+starts_in = "L'enregistrement commence dans {remaining}"
+stop = "Arrêter l'enregistrement"
+stopping = "Arrêt..."
+
+[main.recovery]
+discard = "Supprimer"
+duration_minutes = "~{minutes} min"
+duration_minutes_seconds = "~{minutes} min {seconds} s"
+duration_seconds = "~{seconds} s"
+recover = "Récupérer"
+segments = { one = "{count} segment", many = "{count} de segments", other = "{count} segments" }
+segments_with_duration = { one = "{count} segment · {duration}", many = "{count} de segments · {duration}", other = "{count} segments · {duration}" }
+title = "Enregistrement incomplet"
+
+[main.recovery.error]
+nothing_saved = "Aucune vidéo n'a été enregistrée avant l'arrêt de cet enregistrement, il n'y a donc rien à récupérer. Ses fichiers se trouvent toujours dans {path}."
+rebuild_failed = "Changlu n'a pas pu reconstruire cet enregistrement ({error}). Rien n'a été supprimé et les fichiers d'origine se trouvent dans {path}."
+storage = "L'espace libre est insuffisant pour récupérer cet enregistrement ({error}). Libérez de l'espace puis cliquez à nouveau sur Récupérer. Rien n'a été supprimé et les fichiers se trouvent dans {path}."
+
+[main.storage]
+blocked = "Seulement {available} Go disponibles sur le disque d'enregistrement. Libérez de l'espace pour avoir au moins 512 Mo disponibles avant d'enregistrer."
+can_start = "Seulement {available} Go disponibles sur le disque d'enregistrement. Changlu s'arrêtera automatiquement si l'espace devient trop faible, en préservant votre enregistrement."
+check_failed = "Impossible de vérifier l'espace d'enregistrement : {error}"
+record_anyway = "Enregistrer quand même"
+title = "Espace de stockage faible"
+
+[main.target]
+area = "Zone"
+camera_only = "Caméra seule"
+choose_display = "Choisir un écran"
+choose_window = "Choisir une fenêtre"
+display = "Écran"
+heading = "Choisissez une source de capture"
+no_displays = "Aucun écran trouvé"
+no_matching_displays = "Aucun écran correspondant"
+no_matching_windows = "Aucune fenêtre correspondante"
+no_windows = "Aucune fenêtre trouvée"
+window = "Fenêtre"
+
+[controls]
+disk_full_resume = "Espace disque insuffisant pour reprendre. Libérez de l'espace et réessayez, ou appuyez sur Arrêter pour enregistrer."
+low_storage = "Espace de stockage faible. Changlu va bientôt s'arrêter pour préserver votre enregistrement."
+paused_for_sleep = "L'enregistrement a été mis en pause car votre Mac s'est mis en veille. Reprenez-le quand vous êtes prêt, ou cliquez sur Arrêter pour l'enregistrer."
+
+[controls.confirm]
+delete = "Supprimer"
+delete_message = "Voulez-vous vraiment supprimer l'enregistrement ?"
+delete_title = "Confirmer la suppression"
+restart = "Recommencer"
+restart_message = "Voulez-vous vraiment recommencer l'enregistrement ? L'enregistrement actuel sera supprimé."
+restart_title = "Confirmer le redémarrage"
+
+[controls.pause]
+pause = "Mettre en pause"
+pausing = "Mise en pause…"
+resume = "Reprendre l'enregistrement"
+resuming = "Reprise de l'enregistrement…"
+unconfirmed = "L'état de la capture n'est pas confirmé. Utilisez Arrêter."
+
+[controls.stop]
+error = "Erreur"
+paused = "En pause"
+pausing = "Pause…"
+resuming = "Reprise…"
+saving = "Arrêt…"
+starting = "Début"
+
+[controls.marker]
+add = "Ajouter un repère"
+
+[camera]
+waiting_title = "En attente de l'accès à la caméra"
+
+[camera.effects]
+blur_message = "Votre caméra n'est pas floutée."
+blur_title = "Flou d'arrière-plan indisponible"
+both_message = "Votre caméra n'est ni floutée ni en miroir."
+both_title = "Effets de caméra indisponibles"
+mirror_message = "L'aperçu de votre caméra n'est pas en miroir."
+mirror_title = "Miroir indisponible"
+skin_smoothing_message = "L'aperçu de votre caméra n'est pas retouché."
+skin_smoothing_title = "Lissage de la peau indisponible"
+
+[camera.issue]
+access_message = "Cliquez pour autoriser Changlu à utiliser votre caméra dans Réglages Système."
+access_title = "Accès à la caméra requis"
+generic = "La caméra sélectionnée n'a pas pu démarrer. Choisissez une autre caméra ou reconnectez celle-ci."
+invalid_format = "Cette caméra n'a signalé aucun format de capture utilisable."
+not_found = "Cette caméra n'est plus disponible. Vérifiez qu'elle est connectée et autorisée dans les autorisations du système."
+start_failed = "Le système n'a pas pu démarrer cette caméra. Elle est peut-être indisponible ou utilisée par une autre app."
+timeout = "Aucune image n'a été reçue de cette caméra. Elle est peut-être fermée, déconnectée, masquée ou utilisée par une autre app."
+unavailable_title = "Caméra indisponible"
+
+[camera.blur]
+light = "Léger"
+heavy = "Fort"
+cutout = "Détouré"
+
+[onboarding.customize]
+footer = "Vous pouvez modifier tout cela à tout moment dans les paramètres"
+subtitle = "Personnalisez tout, des raccourcis clavier au stockage. Changlu s'adapte à votre façon de travailler."
+title = "Faites de Changlu le vôtre"
+
+[onboarding.customize.preferences]
+description = "FPS, qualité, compte à rebours, effets de curseur, etc."
+title = "Préférences d'enregistrement"
+
+[onboarding.customize.shortcuts]
+title = "Raccourcis clavier"
+description = "Raccourcis globaux pour démarrer, mettre en pause et arrêter l'enregistrement"
+
+[onboarding.demo]
+background = "ARRIÈRE-PLAN"
+copied = "Copié !"
+copied_to_clipboard = "Copié dans le presse-papiers"
+copy = "Copier"
+editor = "Éditeur Changlu"
+export = "Exporter"
+export_complete = "Exportation terminée !"
+exporting = "Exportation..."
+save = "Enregistrer"
+start_recording = "Lancer l'enregistrement"
+stopped = "Arrêté"
+style = "STYLE"
+link_ready = "Enregistré sur votre Mac"
+
+[onboarding.demo.steps]
+beautify = "Embellir"
+edit = "Monter"
+record = "Enregistrer"
+select_area = "Choisir une zone"
+stop = "Arrêter"
+share_link = "Exporter"
+
+[onboarding.error]
+save_progress = "Impossible d'enregistrer votre progression. Veuillez réessayer."
+save_sound = "Impossible d'enregistrer la préférence de son."
+
+[onboarding.faq]
+subtitle = "Tout ce qu'il faut savoir pour bien démarrer."
+title = "Questions fréquentes"
+source = "Voir le code source sur GitHub ↗"
+
+[onboarding.faq.free]
+answer = "Oui. L'application est gratuite et open source (AGPL-3.0), sans compte ni offre payante."
+question = "Changlu est-il gratuit ?"
+
+[onboarding.faq.sharing]
+question = "Comment exporter ?"
+answer = "Exportez un MP4 ou un GIF depuis l'éditeur, ou copiez-le dans le presse-papiers, puis partagez-le où vous voulez."
+
+[onboarding.faq.shortcuts]
+answer = "Rendez-vous dans Paramètres → Raccourcis à tout moment pour personnaliser tous vos raccourcis clavier."
+question = "Puis-je modifier mes raccourcis plus tard ?"
+
+[onboarding.faq.storage]
+question = "Où sont stockés mes enregistrements ?"
+answer = "Les enregistrements sont stockés sur votre ordinateur et les modèles locaux s'y exécutent. Si vous activez la reconnaissance dans le cloud ou le traitement par IA, le contenu concerné est envoyé au service choisi ; la recherche de médias nécessite une connexion. Modifiez le dossier des enregistrements dans Réglages → Général."
+
+[onboarding.modes.instant]
+description = "Votre enregistrement est mis en ligne pendant la capture. Arrêtez et obtenez aussitôt un lien de partage, sans attendre."
+feature_1 = "Lien de partage instantané"
+feature_2 = "Mise en ligne en arrière-plan"
+feature_3 = "Transcription et résumé par IA"
+feature_4 = "Lecture dans le navigateur"
+tagline = "Enregistrez et partagez en quelques secondes"
+title = "Mode Instant"
+
+[onboarding.modes.screenshot]
+description = "Prenez des captures d'écran avec un seul raccourci, ajoutez des annotations et de beaux arrière-plans, puis partagez ou copiez instantanément."
+feature_1 = "Capture par raccourci"
+feature_2 = "Outils d'annotation et de dessin"
+feature_3 = "De beaux arrière-plans"
+feature_4 = "Copier, enregistrer ou partager"
+tagline = "Capturez et embellissez en un instant"
+title = "Mode Capture d'écran"
+
+[onboarding.modes.studio]
+description = "Enregistrez localement en pleine qualité, puis utilisez l'éditeur intégré pour ajouter arrière-plans, marges, effets de curseur et plus encore."
+feature_1 = "Enregistrement local en pleine qualité"
+feature_2 = "Éditeur et effets intégrés"
+feature_3 = "Arrière-plans et marges personnalisés"
+feature_4 = "Exportez en MP4 ou GIF en un clic"
+tagline = "Enregistrez, puis exportez"
+title = "Enregistrer, monter, exporter"
+
+[onboarding.nav]
+back = "←  Retour"
+continue_to_cap = "Continuer vers Changlu"
+keyboard_hint = "Appuyez sur Entrée ↵ ou utilisez les flèches ← →"
+next = "Continuer"
+permissions_needed = "Accordez les autorisations requises pour continuer"
+relaunch = "Relancer Changlu"
+skip = "Passer la visite"
+start = "Commencer à utiliser Changlu"
+
+[onboarding.welcome]
+click_or_press = "Cliquez ici ou appuyez sur"
+get_started = "Commencer"
+space_key = "Espace"
+tagline = "De belles captures vidéo qui restent sur votre Mac."
+
+[menu.update]
+badge_progress = "v{version} · {percent} %"
+badge_version = "v{version}"
+check = "Rechercher des mises à jour"
+download = "Télécharger la mise à jour…"
+checking = "Recherche de mises à jour…"
+downloading = "Téléchargement de la mise à jour…"
+restart = "Redémarrer pour mettre à jour…"
+
+[settings.general.updates.download_policy]
+auto = "Automatique"
+description = "Choisissez si Changlu télécharge les mises à jour automatiquement."
+label = "Téléchargements de mises à jour"
+manual = "Demander d'abord"
+never = "Jamais"
+
+[auth]
+sign_in_failed = "Échec de la connexion"
+
+[diagnostics]
+already_running = "Un diagnostic est déjà en cours."
+mode_both = "Les deux"
+
+[diagnostics.error]
+create_folder = "Impossible de créer le dossier de diagnostic : {error}"
+exited = "L'autotest s'est arrêté avec {status}"
+no_output = "L'autotest n'a produit aucun flux de sortie"
+serialize = "Impossible de sérialiser le rapport : {error}"
+start_failed = "Impossible de lancer {program} : {error}"
+upload_logs = "Impossible d'envoyer les journaux : {error}"
+upload_status = "Échec de l'envoi, statut : {status}"
+wait_failed = "Impossible d'attendre la fin de l'autotest : {error}"
+write_failed = "Impossible d'écrire {path} : {error}"
+
+[diagnostics.stage]
+analyzing = "Analyse de l'enregistrement..."
+analyzing_instant = "Analyse de l'enregistrement Instant..."
+analyzing_studio = "Analyse de l'enregistrement Studio..."
+cancelling = "Annulation..."
+collecting = "Collecte des informations système..."
+done = "Finalisation du test de synchronisation..."
+exporting = "Exportation de l'enregistrement..."
+exporting_instant = "Exportation de l'enregistrement Instant..."
+exporting_studio = "Exportation de l'enregistrement Studio..."
+finalizing = "Finalisation de l'enregistrement..."
+finalizing_instant = "Finalisation de l'enregistrement Instant..."
+finalizing_studio = "Finalisation de l'enregistrement Studio..."
+pattern = "Lecture de la mire de test..."
+pattern_instant = "Lecture de la mire de test (Instant)..."
+pattern_studio = "Lecture de la mire de test (Studio)..."
+preparing = "Préparation du test..."
+preparing_instant = "Préparation du test Instant..."
+preparing_studio = "Préparation du test Studio..."
+recording = "Enregistrement du test..."
+recording_instant = "Enregistrement du test Instant..."
+recording_studio = "Enregistrement du test Studio..."
+starting = "Démarrage du diagnostic..."
+
+[dialog]
+no_microphone_body = "Cet enregistrement n'inclura pas votre voix."
+open_recording_failed = "Impossible d'ouvrir cet enregistrement : {error}"
+
+[dialog.capture]
+approve_shortcut = "Approuvez un raccourci d'enregistrement, ou activez l'icône d'arrêt de Changlu dans la zone de notification lorsqu'elle apparaît. L'enregistrement n'a pas commencé."
+area_unavailable = "La zone sélectionnée a changé ou n'est plus disponible. Sélectionnez-la à nouveau."
+camera_needs_x11 = "Sous Linux, les incrustations de caméra en mode Instant nécessitent un bureau X11"
+camera_notice = "Changlu masquera son aperçu de caméra et ses commandes d'enregistrement. La caméra sélectionnée continuera d'être enregistrée sur une piste distincte modifiable."
+camera_notice_instant = "Changlu masquera son aperçu et ses commandes. La caméra sélectionnée apparaîtra à l'emplacement de son aperçu, avec la forme et les effets choisis. Gardez tout l'aperçu dans la zone de capture. Ouvrir Changlu arrêtera cet enregistrement Instant avant d'afficher ses commandes."
+camera_outside_area = "Placez tout l'aperçu de la caméra dans la zone de capture avant de lancer l'enregistrement Instant"
+camera_preview_closed = "Ouvrez l'aperçu de la caméra sélectionnée avant l'enregistrement Instant"
+cleanup_incomplete = "Le nettoyage de l'enregistrement est incomplet : {error}. Un nouvel enregistrement est bloqué."
+devices_changed = "Les appareils sélectionnés ont changé. Recommencez pour confirmer les nouvelles entrées d'enregistrement."
+devices_changed_before_start = "Les appareils sélectionnés ont changé avant le début de l'enregistrement. Recommencez pour confirmer les entrées."
+shortcut_conflict = "Ctrl+Shift+F9 est attribué à une autre action de Changlu. Modifiez ce raccourci avant d'enregistrer."
+shortcut_description = "Lancer ou arrêter cet enregistrement Changlu"
+shortcut_hint = "Appuyez sur {shortcut} puis relâchez pour démarrer. Utilisez le même raccourci pour arrêter. Ce raccourci temporaire ne modifie pas vos réglages."
+tray_stop_hint = "Activez l'icône d'arrêt de Changlu dans la zone de notification pour démarrer. Activez-la à nouveau pour arrêter. L'enregistrement ne commencera pas tant que vous n'aurez pas utilisé cette commande."
+window_unavailable = "La fenêtre sélectionnée n'est plus disponible. Sélectionnez-la à nouveau."
+
+[dialog.clipboard]
+copy_file = "Impossible de copier le fichier dans le presse-papiers : {error}"
+copy_file_failed = "Impossible de copier le fichier dans le presse-papiers"
+copy_image = "Impossible de copier l'image dans le presse-papiers : {error}"
+copy_image_failed = "Impossible de copier l'image dans le presse-papiers"
+not_a_file = "Seuls des fichiers peuvent être copiés dans le presse-papiers"
+unavailable = "Presse-papiers indisponible"
+unavailable_error = "Presse-papiers indisponible : {error}"
+
+[dialog.delete_recording]
+already_deleting = "Cet enregistrement est déjà en cours de suppression."
+close_failed = "Impossible de fermer l'éditeur : {error}"
+editor_changed = "L'éditeur a changé pendant la confirmation de la suppression. L'enregistrement n'a pas été supprimé."
+editor_closed = "L'éditeur est déjà fermé. L'enregistrement n'a pas été supprimé."
+failed = "La suppression de l'enregistrement a échoué : {error}"
+failed_title = "Impossible de supprimer l'enregistrement"
+finishing_body = "Changlu attend la fin du nettoyage de l'enregistrement avant de terminer cette suppression."
+finishing_title = "La suppression est toujours en cours"
+in_use = "Cet enregistrement est encore utilisé. Terminez ou annulez son envoi, puis réessayez : {error}"
+outside_library = "Cet enregistrement se trouve hors de la bibliothèque d'enregistrements. Ses fichiers n'ont pas été modifiés."
+recording_active = "Terminez ou annulez l'enregistrement avant de supprimer ce projet."
+retained_title = "Enregistrement conservé"
+
+[dialog.file]
+audio_filter = "Audio"
+busy = "Une boîte de dialogue de fichier est déjà ouverte. Terminez-la ou annulez-la avant de réessayer."
+export_filter = "Export"
+failed = "La boîte de dialogue de fichier n'a pas pu aboutir : {error}"
+images_filter = "Images"
+unavailable_title = "Boîte de dialogue de fichier indisponible"
+unconfirmed = "Changlu n'a pas pu confirmer la fermeture de la boîte de dialogue de fichier. Fermez toute boîte de dialogue restante et redémarrez Changlu avant de réessayer."
+
+[dialog.mode_select]
+instant = "Partagez instantanément avec un lien. L'envoi se fait pendant l'enregistrement."
+screenshot = "Prenez et annotez des captures d'écran instantanément."
+studio = "Enregistrement local en qualité maximale, à modifier plus tard."
+subtitle = "Choisissez comment capturer votre écran"
+title = "Choisir le mode d'enregistrement"
+
+[dialog.storage]
+stopped_kept = "L'enregistrement s'est arrêté, car l'espace de stockage est faible. Vos fichiers ont été conservés. Libérez de l'espace, puis récupérez l'enregistrement ci-dessous."
+stopped_saved = "L'enregistrement s'est arrêté, car l'espace de stockage est faible. Votre enregistrement a été sauvegardé."
+stopping = "Espace de stockage faible. Arrêt et sauvegarde de votre enregistrement…"
+
+[dialog.teleprompter]
+hidden = "Cette fenêtre est masquée dans les enregistrements Changlu"
+paused = "Défilement en pause avec l'enregistrement"
+placeholder = "Collez ou saisissez votre script…"
+words_per_minute = "{wpm} mots/min"
+
+[import]
+error_title = "Erreur d'importation"
+image_failed = "Impossible d'importer l'image : {error}"
+unsupported = "Fichier multimédia non pris en charge."
+video_failed = "Impossible d'importer la vidéo : {error}"
+
+[import.filter]
+image = "Fichiers image"
+media = "Fichiers multimédias"
+video = "Fichiers vidéo"
+
+[import.progress]
+analyzing = "Analyse du fichier vidéo..."
+complete = "Importation terminée !"
+converting = "Conversion de la vidéo... {percent} %"
+image = "Importation de l'image..."
+metadata = "Création des métadonnées du projet..."
+starting = "Démarrage de la conversion..."
+
+[overlay]
+display_fallback = "Écran {id}"
+countdown_title = "Compte à rebours de l'enregistrement"
+countdown_body = "Laisser quelques secondes entre le clic sur Lancer l'enregistrement et le début de la capture."
+
+[overlay.area]
+split_ratio = "5:4 · Partagé"
+draw = "Dessinez une zone"
+free_ratio = "Libre"
+hint = "Cliquez et faites glisser pour sélectionner une zone"
+minimum_size = "La taille minimale est de {width} x {height}"
+too_small = "{width} x {height} est trop petit"
+more_ratios_title = "Autres formats"
+more_ratios_body = "Verrouiller la zone sur un format comme 4:3, 9:16 ou 21:9."
+reset_title = "Réinitialiser la sélection"
+reset_body = "Effacer la zone pour en dessiner une nouvelle."
+fill_title = "Remplir l'écran"
+fill_body = "Agrandir la zone jusqu'à couvrir l'écran en conservant son format."
+fit_window_hint = "Ou cliquez sur une fenêtre pour y ajuster la zone"
+drag_to_move = "Faites glisser pour déplacer"
+locked = "Verrouillée"
+lock_title = "Verrouiller la zone"
+lock_body = "Conserver cette zone pour la prochaine fois et éviter qu'un glissement accidentel ne la modifie."
+lock_needs_area = "Dessinez d'abord une zone, puis verrouillez-la."
+unlock_title = "Déverrouiller la zone"
+unlock_body = "Permettre de déplacer, redimensionner ou redessiner la zone."
+locked_title = "Zone verrouillée"
+locked_body = "Cliquez pour la déverrouiller afin de pouvoir la déplacer, la redimensionner ou la redessiner."
+
+[overlay.camera_only]
+description = "Enregistrez uniquement avec votre caméra et votre micro"
+select_camera = "Veuillez choisir une caméra"
+
+[overlay.device]
+camera_allow = "Autoriser l'accès à la caméra…"
+camera_turn_on = "Activer l'accès à la caméra dans Réglages Système…"
+microphone_allow = "Autoriser l'accès au micro…"
+microphone_turn_on = "Activer l'accès au micro dans Réglages Système…"
+
+[overlay.start]
+start_recording = "Lancer l'enregistrement"
+
+[overlay.window]
+size_title = "Modifier la taille de la fenêtre"
+size_body = "Redimensionner la fenêtre selon un format ou une taille exacte avant d'enregistrer."
+size_needs_accessibility_title = "Le redimensionnement nécessite l'accès Accessibilité"
+size_needs_accessibility_body = "Activez Changlu dans Accessibilité, dans Réglages Système, pour redimensionner les fenêtres des autres apps."
+size_unavailable_title = "Redimensionnement indisponible"
+size_unavailable_body = "Wayland ne permet pas aux apps de redimensionner les fenêtres d'autres apps."
+focus_title = "Mode focus"
+focus_on = "Seule cette fenêtre sera enregistrée"
+focus_off = "La zone d’écran sera enregistrée"
+focus_enable = "Activer le mode focus"
+focus_disable = "Désactiver le mode focus"
+focus_body = "Seul le contenu de cette fenêtre est enregistré. Les autres fenêtres, même celles placées devant, et le reste de l'écran restent hors de la vidéo."
+focus_body_instant_camera = "Avec une caméra, Instant enregistre la zone d’écran pour inclure la caméra, ainsi que les fenêtres superposées et les panneaux flottants."
+center_title = "Centrer à l'écran"
+center_description = "Déplace la fenêtre au centre quand vous la choisissez"
+
+region_body = "Cette zone fixe de l’écran est enregistrée, y compris les autres fenêtres et les panneaux flottants qui la recouvrent."
+
+[permission.guide]
+accessibility_body = "Déposez-le dans la liste « Accessibilité » ci-dessus, puis vérifiez que son interrupteur est activé."
+screen_body = "Déposez-le dans la liste « Enregistrement de l'écran et des sons du système » ci-dessus, puis vérifiez que son interrupteur est activé."
+title = "Faites glisser Changlu dans la liste"
+
+[permission.name]
+accessibility = "Accessibilité"
+camera = "Caméra"
+microphone = "Micro"
+screen_recording = "Enregistrement de l'écran"
+
+[permission.onboarding]
+open_settings_again = "Rouvrir Réglages Système"
+skip = "Ignorer pour l'instant"
+switch_on_title = "Activez Changlu dans Réglages Système"
+
+[permission.onboarding.accessibility]
+allow = "Autoriser l'accessibilité"
+body = "L'accessibilité permet à Changlu de voir vos clics et votre curseur, uniquement sur ce Mac, pour que le zoom automatique sache où regarder."
+done_body = "Le zoom automatique peut suivre vos clics."
+done_title = "L'accessibilité est activée"
+title = "Laissez Changlu suivre votre curseur"
+
+[permission.onboarding.all_set]
+body = "Changlu a tout ce qu'il lui faut. Voyons maintenant rapidement ce qu'il sait faire."
+regained = "Merci. Changlu peut de nouveau enregistrer."
+title = "Tout est prêt"
+
+[permission.onboarding.camera]
+allow = "Autoriser la caméra"
+body = "Apparaissez dans un coin de vos enregistrements. Ignorez cette étape si vous n'en avez pas besoin."
+done_body = "Vous pouvez ajouter votre caméra à n'importe quel enregistrement."
+done_title = "La caméra est activée"
+title = "Laissez Changlu vous voir"
+
+[permission.onboarding.checklist]
+lede = "macOS vous demande d'abord d'autoriser quelques éléments. Cela ne prend qu'une minute."
+regained_lede = "Un élément a été désactivé dans Réglages Système. Réactivez-le pour continuer à enregistrer."
+regained_title = "Changlu a besoin de récupérer une autorisation"
+title = "Préparons Changlu"
+
+[permission.onboarding.hint]
+drag_into_list = "Faites glisser Changlu depuis le panneau sous Réglages Système vers la liste. Déjà dans la liste ? Activez-le simplement."
+find_in_list = "Trouvez Changlu dans la liste et activez-le. Si macOS vous a d'abord posé la question, choisissez « Ouvrir Réglages Système »."
+no_prompt = "Aucune demande n'est apparue ? Activez Changlu dans Réglages Système."
+open_settings = "Ouvrez Réglages Système, trouvez Changlu dans la liste et activez-le."
+turned_off = "Cette autorisation a été désactivée auparavant : activez Changlu dans Réglages Système, ou ignorez cette étape pour l'instant."
+
+[permission.onboarding.microphone]
+allow = "Autoriser le micro"
+body = "Ajoutez votre voix à vos enregistrements. Vous pouvez ignorer cette étape et l'activer plus tard."
+done_body = "Votre voix peut figurer dans vos enregistrements."
+done_title = "Le micro est activé"
+title = "Laissez Changlu vous entendre"
+
+[permission.onboarding.relaunch]
+body = "macOS active l'enregistrement de l'écran une fois Changlu redémarré. Vous reprendrez ici même."
+button = "Relancer"
+hint = "Activé mais toujours en attente ? Redémarrez Changlu pour l'appliquer."
+later = "macOS l'applique après le redémarrage de Changlu. Vous pourrez le faire une fois terminé ici."
+title = "Un redémarrage et c'est prêt"
+
+[permission.onboarding.screen]
+allow = "Autoriser l'enregistrement de l'écran"
+body = "L'enregistrement de l'écran permet à Changlu de capturer vos écrans, vos fenêtres et l'audio du système."
+done_body = "Changlu peut capturer votre écran."
+done_title = "L'enregistrement de l'écran est activé"
+title = "Laissez Changlu voir votre écran"
+
+[permission.onboarding.status]
+allowed = "Autorisé"
+off = "Désactivé dans Réglages Système"
+optional = "Facultatif"
+required = "Obligatoire"
+skipped = "Ignoré pour l'instant"
+
+[permission.onboarding.waiting]
+prompt = "Choisissez « Autoriser » dans la demande de macOS"
+system_settings = "En attente de Réglages Système"
+
+[screenshot_editor]
+loading_preview = "Chargement de l'aperçu..."
+zoom_in = "Zoom avant"
+zoom_out = "Zoom arrière"
+
+[screenshot_editor.annotation]
+default_text = "Texte"
+done = "Terminé"
+fill = "Remplissage"
+intensity = "Intensité"
+mask_style = "Style"
+pixelate = "Pixeliser"
+stroke = "Contour"
+transparent = "Transparent"
+
+[screenshot_editor.aspect]
+auto = "Auto"
+classic = "Classique ⋅4:3"
+square = "Carré ⋅1:1"
+tall = "Portrait ⋅3:4"
+vertical = "Vertical ⋅9:16"
+wide = "Large ⋅16:9"
+
+[screenshot_editor.background]
+animated_gradient = "Le dégradé animé est rendu comme une image fixe dans les captures d'écran. Choisissez un autre arrière-plan pour le remplacer."
+blur_title = "Flou de l'arrière-plan"
+choose_image = "Cliquez pour choisir ou glissez-déposez une image"
+color = "Couleur"
+gradient = "Dégradé"
+image = "Image"
+image_files = "Image"
+image_title = "Image d'arrière-plan"
+wallpaper = "Fond d'écran"
+
+[screenshot_editor.corner]
+rounded = "Arrondi"
+squircle = "Squircle"
+style = "STYLE DES COINS"
+
+[screenshot_editor.crop]
+full = "Entier"
+loading_frame = "Chargement de l'image…"
+position = "Position"
+
+[screenshot_editor.error]
+encode = "Impossible d'encoder l'export de la capture d'écran : {error}"
+load_meta = "Impossible de charger les métadonnées de la capture d'écran : {error}"
+load_metadata = "Impossible de charger les métadonnées de la capture d'écran : {error}"
+no_image = "Aucun PNG trouvé dans {path}"
+not_screenshot = "Ce n'est pas un dossier de capture d'écran"
+open_image = "Impossible d'ouvrir l'image : {error}"
+renderer_failed = "Le moteur de rendu GPU n'a pas pu démarrer : {error}"
+renderer_not_running = "Le moteur de rendu des captures d'écran n'est pas lancé"
+renderer_stopped = "Le moteur de rendu s'est arrêté avant la fin de l'exportation"
+save_project = "Erreur lors de l'enregistrement du projet : {error}"
+serialize = "Impossible de sérialiser la configuration de la capture d'écran : {error}"
+sign_in_to_share = "Connectez-vous à Changlu dans votre navigateur, puis partagez à nouveau"
+too_large = "Les dimensions de l'image dépassent le maximum : {width}x{height}"
+upgrade_required = "Cette fonctionnalité nécessite une offre supérieure"
+upload_task = "La tâche d'envoi a échoué : {error}"
+
+[screenshot_editor.header]
+aspect_ratio = "Format d'image"
+copy = "Copier dans le presse-papiers"
+crop_image = "Recadrer l'image"
+more_actions = "Plus d'actions"
+
+[screenshot_editor.layers]
+empty = "Aucun calque pour l'instant"
+empty_hint = "Utilisez les outils ci-dessus pour ajouter des annotations"
+reorder_hint = "Glissez pour réorganiser • Haut = premier plan"
+title = "Calques"
+
+[screenshot_editor.menu]
+delete = "Supprimer"
+open_folder = "Ouvrir le dossier"
+
+[screenshot_editor.share]
+create_link = "Créer un lien de partage"
+preparing = "Préparation de l'envoi"
+rendering = "Rendu de la capture d'écran"
+uploading = "Envoi de la capture d'écran"
+
+[screenshot_editor.style]
+advanced_shadow = "Réglages avancés de l'ombre"
+background = "Arrière-plan"
+blur = "Flou"
+border = "Bordure"
+color = "Couleur"
+corner_rounding = "Arrondi des coins"
+opacity = "Opacité"
+padding = "Marge"
+rounding = "Arrondi"
+shadow = "Ombre"
+size_label = "Taille"
+width = "Largeur"
+
+[screenshot_editor.toast]
+copied = "Capture d'écran copiée dans le presse-papiers !"
+link_copied = "Lien de partage copié dans le presse-papiers"
+saved = "Capture d'écran enregistrée !"
+
+[screenshot_editor.tool]
+arrow = "Flèche"
+circle = "Cercle"
+draw = "Dessin"
+mask = "Masque"
+rectangle = "Rectangle"
+select = "Sélection"
+text_label = "Texte"
+
+[transcription.download]
+complete = "Téléchargement terminé"
+failed = "Échec du téléchargement : {error}"
+file_progress = "Téléchargement de {file} : {percent} %"
+preparing = "Préparation du téléchargement du modèle"
+progress = "Téléchargement du modèle : {percent} %"
+
+[transcription.error]
+no_speech = "Aucune voix détectée. Vérifiez que la piste du micro ou du son système contient une voix audible."
+intel_mac = "Les modèles Parakeet ne sont pas disponibles sur les Mac Intel. Utilisez plutôt un modèle Whisper"
+model_load = "Impossible de charger le modèle de sous-titres. Essayez de le télécharger à nouveau"
+model_missing = "Modèle de sous-titres introuvable. Téléchargez-le d'abord"
+no_audio = "Aucun audio trouvé dans le fichier vidéo"
+unsupported_language = "Les modèles Recommandé et Haute précision ne transcrivent que l'anglais et 24 autres langues européennes. Téléchargez le modèle Petit ou Moyen pour sous-titrer cette langue"
+
+[upload.status]
+failed = "L'envoi nécessite votre attention"
+paused = "Envoi en pause"
+prepared = "Envoi préparé"
+processing = "Traitement de l'envoi"
+retrying = "L'envoi va être relancé"
+sign_in = "Connectez-vous pour relancer l'envoi"
+uploaded = "Envoyé"
+uploading = "Envoi en cours"
+
+[editor.audio.library]
+audition_failed = "Impossible de lire le son. Vérifiez le fichier et le périphérique de sortie, puis réessayez."
+bundled_title = "Musique intégrée"
+add_title = "Ajouter de l'audio"
+change_title = "Changer l'audio"
+done = "Terminé"
+import = "Importer un fichier"
+placement_playhead = "Tête de lecture"
+placement_start = "Début"
+metadata_loading = "Lecture de la durée…"
+metadata_failed = "Impossible de lire la durée du morceau. Réessayez."
+retry_metadata = "Relire la durée"
+source_changed = "Le fichier musical a changé. Sélectionnez-le à nouveau."
+source_conflict = "Impossible de sauvegarder la musique en toute sécurité. Vérifiez les fichiers du projet et réessayez."
+timing_changed = "Le minutage de la vidéo a changé. Choisissez à nouveau le point d’insertion."
+
+[editor.color]
+camera_title = "Style d’image"
+apply_to_cursor = "Appliquer au curseur"
+fine_tune = "Ajuster les couleurs"
+title = "Correction colorimétrique"
+
+[editor.color.preset.cinematic]
+description = "Ombres bleu canard et hautes lumières orangées avec un léger grain"
+name = "Cinéma"
+
+[editor.color.preset.dreamy]
+description = "Pastels doux et aériens aux noirs relevés"
+name = "Onirique"
+
+[editor.color.preset.frost]
+description = "Tons froids et nets aux couleurs atténuées"
+name = "Givre"
+
+[editor.color.preset.golden]
+description = "Lueur chaude de l'heure dorée"
+name = "Doré"
+
+[editor.color.preset.midnight]
+description = "Bleu canard sombre et intense aux couleurs sourdes"
+name = "Minuit"
+
+[editor.color.preset.noir]
+description = "Noir et blanc très contrasté avec un grain prononcé"
+name = "Noir"
+
+[editor.color.preset.none]
+description = "Couleurs d'origine, sans étalonnage"
+name = "Aucun"
+
+[editor.color.preset.vintage]
+description = "Aspect pellicule chaude et délavée au contraste doux"
+name = "Vintage"
+
+[editor.color.preset.vivid]
+description = "Saturation et contraste renforcés"
+name = "Éclatant"
+
+[editor.color.slider]
+contrast = "Contraste"
+exposure = "Exposition"
+fade = "Délavé"
+grain = "Grain"
+saturation = "Saturation"
+split_tone = "Virage partiel"
+strength = "Intensité"
+temperature = "Température"
+tint = "Teinte"
+vignette = "Vignettage"
+
+[editor.crop]
+aspect_ratio = "Format d'image"
+center = "Centrer"
+dimensions = "Taille"
+editing_style = "Modification du style {number} uniquement"
+editing_style_override = "Modification du style {number} uniquement · L'enregistrement active son arrière-plan personnalisé"
+free = "Libre"
+full = "Entier"
+hint = "Faites glisser pour déplacer · Flèches pour ajuster · Maintenez {key} pour désactiver l'aimantation"
+loading_frame = "Chargement de l'image…"
+position = "Position"
+preview = "Aperçu"
+rendering_preview = "Rendu de l'aperçu…"
+snap_to_ratios = "Aligner sur les ratios"
+style_changed = "Ce style a changé pendant le recadrage. Annulez puis rouvrez Recadrer."
+title = "Recadrer"
+
+[editor.panel]
+duration = "Durée"
+edge_in = "Entrée"
+edge_out = "Sortie"
+enabled = "Activé"
+fade_duration = "Durée du fondu"
+flip_horizontally = "Retourner horizontalement"
+flip_vertically = "Retourner verticalement"
+name = "Nom"
+opacity = "Opacité"
+
+[editor.panel.audio]
+change = "Changer"
+fade_in = "Fondu d'entrée"
+fade_out = "Fondu de sortie"
+fallback_name = "Audio"
+volume = "Volume"
+
+[editor.panel.camera3d]
+already_still = "C'est déjà un plan fixe"
+amount = "Intensité"
+angles = "Angles"
+auto_scene = "Scène auto"
+auto_scene_tooltip = "Recrée tous les plans 3D de la piste"
+bokeh = "Bokeh"
+camera = "Caméra"
+depth_blur = "Flou de profondeur"
+distance = "Distance"
+drag_to_orbit = "Glisser pour orbiter"
+ease_in = "Entrée"
+ease_out = "Sortie"
+end_same_as_start = "Fin · identique au début"
+fine_tune = "Ajuster"
+focus = "Focus"
+header = "Plan 3D · {look} · {duration} s"
+hold_opening = "Garder la pose de départ pendant tout le plan"
+lens = "Objectif"
+look_title = "Cadrage"
+motion_style = "Style de mouvement"
+moves = "Mouvements"
+nothing_to_swap = "Rien à inverser sur un plan fixe"
+play_shot = "Lire"
+play_shot_tooltip = "Lire ce plan"
+pose_end = "Fin · {time}"
+pose_start = "Début · {time}"
+reset_camera = "Réinitialiser la caméra"
+roll = "Roulis"
+rotate_x = "Rotation X"
+rotate_y = "Rotation Y"
+shift_x = "Décalage X"
+shift_y = "Décalage Y"
+shots = { one = "{count} plan", other = "{count} plans" }
+still_shot = "Plan fixe"
+swap = "Inverser le début et la fin"
+timing_advanced = "Minutage et avancé"
+timing_summary = "{easing} · Objectif {fov}"
+
+[editor.panel.camera3d.blur]
+angle = "Angle"
+falloff = "Fondu"
+focus_size = "Zone nette"
+focus_x = "Point X"
+focus_y = "Point Y"
+position = "Position"
+scan = "Balayage"
+strength = "Intensité"
+
+[editor.panel.camera3d.easing]
+ease_in = "Accélération"
+ease_out = "Décélération"
+linear = "Linéaire"
+smooth = "Doux"
+
+[editor.panel.camera3d.focus_mode]
+directional = "Directionnel"
+radial = "Radial"
+tilt_shift = "Tilt-shift"
+
+[editor.panel.camera3d.look]
+center = "Centre"
+close_up = "Gros plan"
+drift_down = "Descente"
+glide_across = "Glissé latéral"
+low_angle = "Contre-plongée"
+perspective = "Perspective"
+pull_back = "Recul"
+rising_sweep = "Envolée"
+slide_by = "Passage"
+spotlight = "Projecteur"
+tilt_away = "Bascule"
+top_down = "Plongée"
+unfold = "Déploiement"
+
+[editor.panel.camera3d.sequence]
+product_tour = "Visite produit"
+punch_in = "Zoom avant"
+showcase = "Vitrine"
+
+[editor.panel.camera3d.shot]
+custom = "Mouvement personnalisé"
+still = "Plan fixe"
+
+[editor.panel.caption]
+
+[editor.panel.font]
+system_mono = "Mono système"
+system_sans = "Sans-serif système"
+system_serif = "Serif système"
+
+[editor.panel.font_weight]
+black = "Noir"
+bold = "Gras"
+custom = "Personnalisé ({weight})"
+extra_bold = "Extra-gras"
+light = "Léger"
+medium = "Moyen"
+regular = "Normal"
+semibold = "Demi-gras"
+
+[editor.panel.image]
+center = "Centrer"
+lock_aspect = "Verrouiller les proportions"
+missing = "Le fichier image est introuvable. Remplacez-le pour restaurer ce segment en conservant son minutage et ses transformations."
+replace = "Remplacer l'image"
+rotation = "Rotation"
+rounding = "Arrondi"
+
+[editor.panel.keyboard]
+
+[editor.panel.keyframes]
+add = "Ajouter une image clé"
+clear = "Effacer les images clés"
+hint_empty = "Ajoutez une image clé, déplacez la tête de lecture, puis faites une modification. L'animation se fait entre les deux."
+hold = "Maintenir"
+linear = "Linéaire"
+next = "Image clé suivante"
+previous = "Image clé précédente"
+remove = "Supprimer l'image clé"
+select_layer = "Sélectionnez une image, un texte, une forme, un masque ou un clip musical pour ajouter une image clé"
+smooth = "Fluide"
+title = "Images clés"
+transition = "Mouvement"
+
+[editor.panel.mask]
+blur = "Flou"
+highlight = "Mise en valeur"
+outside_darkness = "Assombrissement extérieur"
+pixel_size = "Taille des pixels"
+pixelate = "Pixeliser"
+
+[editor.panel.scene]
+fit_screen = "Afficher tout l’écran"
+camera_first = "Caméra en premier"
+camera_layout = "Disposition de la caméra"
+camera_position = "Position de la caméra"
+camera_zoom = "Zoom de la caméra"
+screen_position = "Position de l'écran"
+screen_zoom = "Zoom de l'écran"
+transition = "Transition"
+
+[editor.panel.scene.description]
+camera_only = "Affiche uniquement la caméra"
+default = "Affiche l'écran et la caméra"
+floating = "L'écran et la caméra flottent côte à côte en cartes arrondies au-dessus de l'arrière-plan"
+hide_camera = "Affiche uniquement l'enregistrement d'écran"
+split_screen = "Écran et caméra côte à côte (empilés automatiquement en portrait)"
+
+[editor.panel.scene.mode]
+camera_only = "Caméra seule"
+default = "Par défaut"
+floating = "Flottant"
+hide_camera = "Masquer la caméra"
+split_screen = "Écran partagé"
+
+[editor.panel.style]
+camera_only_background = "Arrière-plan caméra seule"
+camera_only_help = "Utilisez une scène Caméra seule. La marge laisse voir l'arrière-plan autour de la caméra."
+camera_only_padding = "Marge caméra seule"
+crop_height = "Hauteur"
+crop_left = "Gauche"
+crop_title = "Recadrage de l'écran (pixels source)"
+crop_top = "Haut"
+crop_width = "Largeur"
+edit_background = "Modifier l'arrière-plan et le cadre"
+edit_camera = "Modifier la caméra"
+edit_cursor = "Modifier le curseur"
+help = "Activez un groupe pour donner à ce segment ses propres réglages."
+reset_crop = "Réinitialiser le recadrage"
+edit = "Modifier"
+
+[editor.panel.style_presets]
+apply = "Appliquer"
+create = "Enregistrer"
+create_title = "Enregistrer le préréglage de style"
+custom = "Style personnalisé"
+default_badge = "Par défaut"
+delete = "Supprimer"
+delete_confirm = "Supprimer « {name} » ? Les éléments qui utilisent déjà ce style le conservent."
+delete_title = "Supprimer le préréglage de style"
+empty = "Aucun préréglage enregistré pour l'instant"
+empty_help = "Enregistrez un style pour le réutiliser dans n'importe quel projet."
+font_missing = "{font} n'est pas installée sur cet ordinateur, {fallback} est donc utilisée à la place."
+move_down = "Descendre"
+move_up = "Monter"
+remove_default = "Ne plus utiliser par défaut"
+rename = "Renommer"
+rename_title = "Renommer le préréglage de style"
+save = "Enregistrer le style comme préréglage"
+save_failed = "Impossible d'enregistrer les préréglages. Changlu ne peut pas écrire son fichier de réglages."
+set_default = "Définir par défaut"
+tooltip = "Préréglages de style"
+update = "Mettre à jour avec le style actuel"
+
+[editor.panel.style_presets.captions]
+default_name = "Mon style de sous-titres"
+use_for_new = "Utiliser pour les nouveaux sous-titres"
+used_for_new = "Les nouveaux sous-titres utilisent ce style"
+
+[editor.panel.style_presets.mask]
+applied_all = "Appliqué à tous les masques ({number})"
+apply_all = "Appliquer à tous les masques ({number})"
+default_name = "Mon style de masque"
+use_for_new = "Utiliser pour les nouveaux masques"
+used_for_new = "Les nouveaux masques utilisent ce style"
+
+[editor.panel.style_presets.shape]
+applied_all = "Appliqué à toutes les formes ({number})"
+apply_all = "Appliquer à toutes les formes ({number})"
+default_name = "Mon style de forme"
+use_for_new = "Utiliser pour les nouvelles formes"
+used_for_new = "Les nouvelles formes utilisent ce style"
+
+[editor.panel.style_presets.style]
+applied_all = "Appliqué à tous les segments de style ({number})"
+apply_all = "Appliquer à tous les segments de style ({number})"
+default_name = "Mon style"
+use_for_new = "Utiliser pour les nouveaux segments de style"
+used_for_new = "Les nouveaux segments de style utilisent ce style"
+
+[editor.panel.style_presets.text_segment]
+applied_all = "Appliqué à tous les segments de texte ({number})"
+apply_all = "Appliquer à tous les segments de texte ({number})"
+default_name = "Mon style de texte"
+use_for_new = "Utiliser pour le nouveau texte"
+used_for_new = "Le nouveau texte utilise ce style"
+
+[editor.panel.text_animation]
+bounce = "Rebond"
+fade = "Fondu"
+letters = "Lettres"
+none = "Aucune"
+pop = "Pop"
+slide_down = "Vers le bas"
+slide_left = "Vers la gauche"
+slide_right = "Vers la droite"
+slide_up = "Vers le haut"
+tracking = "Interlettrage"
+typewriter = "Machine à écrire"
+wipe = "Balayage"
+words = "Mots"
+zoom = "Zoom"
+
+[editor.panel.text_background]
+box_shape = "Boîte"
+highlight = "Surligné"
+none = "Aucun"
+pill = "Pastille"
+
+[editor.panel.text_layout]
+fullscreen = "Plein écran"
+overlay = "Superposé"
+
+[editor.panel.text_preset.group]
+all = "Tous"
+callouts = "Accroches"
+code = "Code"
+lower_thirds = "Bandeaux"
+statements = "Messages"
+titles = "Titres"
+
+[editor.panel.text_preset.name]
+caption = "Légende"
+cinematic = "Cinéma"
+code = "Code"
+gradient = "Dégradé"
+headline = "Gros titre"
+highlight = "Surligné"
+kicker = "Surtitre"
+label = "Étiquette"
+lower_third = "Bandeau"
+name_tag = "Badge nom"
+neon = "Néon"
+quote = "Citation"
+stat = "Gros chiffre"
+sticker = "Sticker"
+title = "Titre"
+typewriter = "Machine à écrire"
+
+[editor.panel.text_preset.sample]
+caption = "Enregistré avec Changlu"
+cinematic = "Chapitre un"
+gradient = "Un beau texte"
+headline = "Livrez plus vite"
+highlight = "le point important"
+kicker = "Nouveauté"
+label = "Astuce"
+name_tag = "Richie · Fondateur"
+neon = "Éclat"
+quote = "« Que tout paraisse facile »"
+sticker = "Boum !"
+title = "Voici Changlu"
+typewriter = "en train d'écrire…"
+
+[editor.panel.text_segment]
+default_content = "Saisir du texte"
+basic = "Base"
+alignment = "Alignement"
+more_typography = "Typographie avancée"
+italic = "Italique"
+uppercase = "Tout en majuscules"
+animation = "Animation"
+background = "Arrière-plan"
+color = "Couleur"
+font = "Police"
+font_size = "Taille"
+fullscreen_help = "Met la vidéo en pause pendant l'affichage du texte, puis reprend là où elle s'était arrêtée."
+glow = "Lueur"
+gradient = "Dégradé"
+layout = "Disposition"
+letter_spacing = "Espacement"
+line_height = "Interligne"
+look = "Apparence"
+outline = "Contour"
+screen_transition = "Transition d'écran"
+shadow = "Ombre"
+style = "Style"
+
+[editor.panel.timing]
+end = "Fin"
+start = "Début"
+title = "Minutage"
+to = "à"
+
+[editor.panel.zoom]
+amount = "Niveau de zoom"
+auto = "Auto"
+auto_help = "Le zoom automatique suit votre curseur à l'écran."
+auto_locked = "Le mode auto nécessite la capture du curseur. Activez « Capture séparée du curseur (Studio) » dans Paramètres → Général."
+how_it_works = "Comment ça marche ?"
+manual = "Manuel"
+manual_help = "Le zoom manuel reste sur le point fixe que vous choisissez ci-dessous."
+mixed = "Mixte"
+mode = "Mode de zoom"
+positions_mixed = "Les segments zooment sur des points différents. Faites glisser pour tous les placer au même endroit."
+title = "Zoom {number}"
+
+[editor.sidebar]
+desktop_import_failed = "Impossible d'importer votre fond d'écran"
+importing_image = "Importation de l'image…"
+
+[editor.sidebar.animated_gradient]
+add_colour = "Ajouter une couleur"
+colours = "Couleurs"
+delete = "Supprimer"
+delete_failed = "Impossible de supprimer ce dégradé. Réessayez."
+fine_tune = "Ajuster"
+limit_reached = { one = "Vous pouvez enregistrer jusqu'à {count} dégradé. Supprimez-en un pour en ajouter un autre.", other = "Vous pouvez enregistrer jusqu'à {count} dégradés. Supprimez-en un pour en ajouter un autre." }
+motion = "Mouvement"
+name_placeholder = "Nommez ce dégradé"
+name_required = "Saisissez un nom pour ce dégradé."
+presets = "Préréglages"
+randomize = "Aléatoire"
+remember_failed = "Impossible de mémoriser vos réglages de dégradé animé."
+remove_colour = "Retirer la couleur"
+reset_tooltip = "Réinitialiser les ajustements"
+save_failed = "Impossible d'enregistrer ce dégradé. Réessayez."
+save_tooltip = "Enregistrer le dégradé actuel"
+saved = "Enregistrés"
+still = "Immobile"
+
+[editor.sidebar.animated_gradient.control]
+contrast = "Contraste"
+curvature = "Courbure"
+detail = "Détail"
+direction = "Direction"
+exposure = "Exposition"
+flow_scale = "Échelle du flux"
+flow_strength = "Force du flux"
+grain_amount = "Quantité de grain"
+grain_size = "Taille du grain"
+highlights = "Hautes lumières"
+motion_speed = "Vitesse du mouvement"
+relief = "Relief"
+ripple_size = "Taille des ondulations"
+shading = "Ombrage"
+vibrance = "Vibrance"
+
+[editor.sidebar.animated_gradient.group]
+animation = "Animation"
+colour = "Couleur"
+flow = "Flux"
+lighting = "Éclairage"
+texture = "Texture"
+
+[editor.sidebar.background]
+title = "Arrière-plan"
+
+[editor.sidebar.border]
+color = "Couleur de la bordure"
+opacity = "Opacité de la bordure"
+title = "Bordure"
+width = "Épaisseur de la bordure"
+
+[editor.sidebar.corner]
+rounded = "Arrondi"
+squircle = "Squircle"
+title = "Style des coins"
+
+[editor.sidebar.cursor]
+circle = "Cercle"
+click_ripple = "Onde au clic"
+color = "Couleur"
+default = "Par défaut"
+description_circle = "Remplace toutes les formes de curseur par un cercle."
+description_default = "Conserve les formes et l'apparence du curseur de votre enregistrement."
+description_macos = "Apparence macOS classique. Les curseurs personnalisés gardent leur forme enregistrée."
+description_tahoe = "Apparence macOS Tahoe. Les curseurs personnalisés gardent leur forme enregistrée."
+description_windows = "Apparence Windows. Les curseurs personnalisés gardent leur forme enregistrée."
+duration = "Durée"
+recorded_tooltip = "Enregistré avec ce curseur"
+ripple_size = "Taille"
+strength = "Intensité"
+
+[editor.sidebar.desktop]
+import = "Importer le fond du bureau"
+importing = "Importation..."
+prompt = "Utiliser le fond d'écran de votre bureau"
+reimport = "Réimporter"
+
+[editor.sidebar.gradient]
+angle = "Angle"
+from = "De"
+grain_scale = "Taille du grain"
+noise = "Bruit"
+to = "À"
+
+[editor.sidebar.image]
+prompt = "Cliquez pour choisir ou glissez-déposez une image"
+
+[editor.sidebar.layout]
+background_blur = "Flou de l'arrière-plan"
+custom_position = "Position d'écran personnalisée (déplacée sur le canevas)"
+motion_blur = "Flou de mouvement"
+padding = "Marge"
+rounded_corners = "Coins arrondis"
+
+[editor.sidebar.notch]
+description = "Dessine une encoche de MacBook sur l'enregistrement. Les enregistrements faits sur un Mac à encoche utilisent leurs propres mesures ; sinon, partez de la taille ci-dessous et ajustez-la."
+height = "Hauteur de l'encoche"
+position = "Position de l'encoche"
+title = "Encoche du MacBook"
+width = "Largeur de l'encoche"
+
+[editor.sidebar.shadow]
+advanced = "Réglages avancés de l'ombre"
+blur = "Flou"
+opacity = "Opacité"
+shadow_size = "Taille"
+title = "Ombre"
+
+[editor.sidebar.source]
+animated = "Animé"
+color = "Couleur"
+desktop = "Bureau"
+gradient = "Dégradé"
+image = "Image"
+none = "Aucun"
+wallpaper = "Fond d'écran"
+
+[editor.sidebar.style_group]
+back = "Retour au style"
+background = "Arrière-plan et cadre"
+camera = "Caméra"
+cursor = "Curseur"
+editing_note = "Seul ce segment est modifié. Les paramètres globaux restent inchangés."
+title = "Style {number} · {group}"
+
+[editor.sidebar.tab]
+frame_background = "Arrière-plan"
+no_camera = "Cet enregistrement ne contient aucune image de caméra."
+audio = "Audio"
+background = "Image"
+camera = "Caméra"
+captions = "Sous-titres"
+cursor = "Curseur"
+
+[editor.sidebar.wallpaper_theme]
+blue = "Bleu"
+cities = "Villes"
+dark = "Sombre"
+orange = "Orange"
+purple = "Violet"
+
+[editor.canvas]
+edit_text = "Modifier sur le canevas"
+camera = "Caméra"
+camera_follows_zoom = "La taille de la caméra suit le zoom ; faites glisser pour la déplacer"
+captions = "Sous-titres"
+caption_hint = "Cliquez pour modifier, glissez pour déplacer"
+caption_translation = "Traduction"
+edit_zoom = "Modifier le zoom"
+image = "Image"
+mask = "Masque"
+screen = "Écran"
+screen_locked = "L'écran est verrouillé tant qu'un zoom est actif"
+shape = "Forme"
+text_item = "Texte"
+
+[editor.clips]
+append_error = "Impossible d'ajouter le clip : {message}"
+append_error_title = "Erreur d'enregistrement"
+back = "Retour à l'éditeur"
+cancel_import = "Annuler l’importation"
+cap_filter = "Enregistrement Changlu"
+clip = "Clip {number}"
+empty_description = "Enregistrez ou importez un clip et il apparaîtra ici."
+empty_title = "Aucun clip pour l'instant"
+import = "Importer"
+import_error = "Impossible d'importer le clip : {message}"
+import_error_title = "Erreur d'importation"
+import_existing = "Enregistrement existant"
+import_mp4 = "Vidéo MP4…"
+importing_progress = "Importation {percent} %"
+mp4_filter = "Vidéo MP4"
+prepare_controls_failed = "Impossible de préparer les commandes d'enregistrement : {error}"
+record_new = "Enregistrer un nouveau clip"
+save_before_recording_failed = "Impossible de sauvegarder le projet actuel avant l'enregistrement : {error}"
+split = "Partie {number}"
+title = "Clips"
+title_cards = "Intro et outro"
+
+[editor.clips.error]
+cancelled = "Importation annulée"
+cannot_decode = "Impossible de décoder la vidéo {path} : {error}"
+in_use = "Importation impossible tant que cet enregistrement est utilisé : {error}"
+instant_source = "Les enregistrements Instant ne peuvent pas encore être importés dans un projet"
+instant_target = "Les enregistrements en mode Instant ne peuvent pas être modifiés"
+into_itself = "Impossible d'importer un enregistrement dans lui-même"
+missing_video = "Fichier vidéo manquant : {path}"
+no_duration = "La vidéo importée n'a pas de durée valide"
+not_a_project = "Sélectionnez un dossier de projet Changlu"
+source_empty = "Le projet Changlu source n'a aucun segment d'enregistrement"
+source_failed = "Le projet Changlu source a échoué : {error}"
+source_recording = "Le projet Changlu source est encore en cours d'enregistrement"
+source_unimportable = "Le projet Changlu source n'a aucun segment d'enregistrement importable"
+unfinished_target = "Terminez ou récupérez cet enregistrement avant d'importer un clip"
+unsupported_video = "Fichier vidéo non pris en charge : {path}"
+
+[editor.export]
+review_settings = "Vérifier les réglages et réessayer"
+save_dialog_failed = "Impossible de choisir l’emplacement : {error}. Réessayez ou exportez vers le presse-papiers."
+back = "Retour à l'éditeur"
+existing_link_description = "Une nouvelle mise en ligne remplace la vidéo de ce lien par votre dernière modification. Toutes les personnes disposant du lien verront la version mise à jour."
+existing_link_title = "Mettre à jour votre lien existant"
+failed = "Échec de l'exportation"
+fps = "{fps} i/s"
+frames = { one = "{rendered} / {count} image", other = "{rendered} / {count} images" }
+generating_preview = "Génération de l'aperçu…"
+link_unavailable_cursor = "Les exportations du curseur seul ne peuvent être enregistrées que dans un fichier ou le presse-papiers."
+link_unavailable_transparent = "Les exportations transparentes ne peuvent être enregistrées que dans un fichier ou le presse-papiers."
+organization = "Organisation"
+preview = "Aperçu"
+preview_info = "Ceci est une image rendue de votre vidéo. Ajustez les paramètres pour voir la qualité de l'exportation finale."
+preview_unavailable = "Aperçu indisponible"
+reupload = "Remettre en ligne"
+reupload_tooltip = "Mettre en ligne votre dernière modification sur le même lien"
+reupload_transparent = "Les liens de partage nécessitent un arrière-plan sans transparence"
+sign_in_required = "Vous devez vous connecter pour partager des enregistrements"
+task_failed = "Échec de la tâche d'exportation"
+title = "Exporter"
+upgrade_message = "Cette fonctionnalité nécessite une offre supérieure"
+upgrade_title = "Mise à niveau requise"
+upload_failed = "Impossible de mettre en ligne l'enregistrement"
+
+[editor.export.advanced]
+bits_per_pixel = "Bits par pixel"
+cursor_only = "Exporter le curseur seul"
+cursor_only_description = "Conserve les mêmes mouvements et clics du curseur sur un arrière-plan transparent"
+custom_bitrate = "Débit personnalisé utilisé"
+force_ffmpeg = "Forcer le décodeur FFmpeg"
+force_ffmpeg_description = "Ignorer le décodeur matériel (repli automatique activé)"
+title = "Avancé"
+transparent_mov = "Exporte en MOV transparent. Les fichiers sont volumineux et conviennent surtout à la composition ou au montage."
+
+[editor.export.cta]
+cancel_sign_in = "Annuler la connexion"
+clipboard = "Exporter vers le presse-papiers"
+create_link = "Créer un lien de partage"
+file = "Exporter vers un fichier"
+reupload = "Remettre en ligne sur le même lien"
+sign_in = "Se connecter pour partager"
+
+[editor.export.destination]
+clipboard = "Presse-papiers"
+file = "Fichier"
+link = "Lien de partage"
+
+[editor.export.done]
+show_in_folder = "Afficher dans le dossier"
+copy_link = "Copier le lien"
+link_copied = "Lien copié"
+open_file = "Ouvrir le fichier"
+open_link = "Ouvrir le lien"
+retry_copy = "Réessayer la copie"
+reuploaded = "Votre dernière modification est disponible sur le même lien"
+uploaded = "Votre Changlu a bien été mis en ligne"
+
+[editor.export.estimate]
+gigabytes = "~{value} Go"
+gigabytes_range = "~{lower}–{upper} Go"
+hours = "~{value} h"
+hours_range = "~{lower}–{upper} h"
+megabytes = "~{value} Mo"
+megabytes_range = "~{lower}–{upper} Mo"
+minutes = "~{value} min"
+minutes_range = "~{lower}–{upper} min"
+seconds = "~{value} s"
+seconds_range = "~{lower}–{upper} s"
+under_megabyte = "< 1 Mo"
+under_second = "< 1 s"
+
+[editor.export.optimize]
+description = "Réencode par logiciel pour des fichiers bien plus petits (plus lent)"
+title = "Optimiser la taille du fichier"
+
+[editor.export.phase]
+clipboard_failed = "Exportation terminée ; échec de la copie dans le presse-papiers"
+complete = "Exportation terminée"
+copied = "Copié dans le presse-papiers"
+copying_to_clipboard = "Copie dans le presse-papiers"
+rendering_cursor = "Rendu de la piste du curseur"
+rendering_gif = "Rendu du GIF"
+rendering_video = "Rendu de la vidéo"
+reupload_complete = "Nouvelle mise en ligne terminée"
+reuploading = "Nouvelle mise en ligne sur votre lien"
+saving_to_file = "Enregistrement dans un fichier"
+starting = "Préparation de l'exportation"
+upload_complete = "Mise en ligne terminée"
+uploading = "Création du lien de partage"
+
+[editor.export.quality]
+larger = "Fichier plus lourd"
+maximum = "Maximale"
+potato = "Patate"
+smaller = "Fichier plus léger"
+social = "Réseaux"
+web = "Web"
+
+[editor.export.resources]
+proceed = "Continuer quand même"
+title = "Vérifier les ressources d'exportation"
+
+[editor.export.section]
+destination = "Destination"
+format = "Format"
+frame_rate = "Fréquence d'images"
+quality = "Qualité"
+resolution = "Résolution"
+
+[editor.export.stats]
+calculating = "Calcul…"
+duration = "Durée"
+estimated_size = "Taille estimée"
+export_time = "Durée d'exportation"
+output = "Sortie"
+output_value = "{width}×{height} · {fps} i/s"
+refining_size = "Affinage de la taille…"
+refining_time = "Affinage de la durée…"
+unavailable = "Indisponible"
+
+[editor.export.turbo]
+title = "Exportation turbo"
+description = "Exporte beaucoup plus vite en utilisant tous les cœurs du processeur et le GPU"
+warning = "Utilise tout votre processeur, le GPU et plusieurs fois plus de mémoire jusqu'à la fin de l'exportation. Les autres apps peuvent ralentir, et votre ordinateur peut chauffer et devenir bruyant."
+
+[editor.modal]
+cancel_export = "Annuler l'exportation"
+cancel_export_message = "Voulez-vous vraiment annuler l'exportation ?"
+cancel_export_title = "Annuler l'exportation ?"
+keep_exporting = "Continuer l'exportation"
+recording_retained = "Enregistrement conservé"
+
+[editor.tabs.audio]
+isolation_balanced = "Équilibrée"
+isolation_balanced_description = "Isolation plus nette avec des détails de voix naturels."
+isolation_light = "Légère"
+isolation_light_description = "Conserve davantage votre voix d'origine et le son de la pièce."
+isolation_strong = "Forte"
+isolation_strong_description = "Plus d'isolation pour les lieux bruyants. Peut modifier le timbre de la voix."
+mic_volume = "Volume du micro"
+mute = "Lire le son"
+stereo_mode = "Mode stéréo du micro"
+studio_sound_description = "Réduit le bruit de fond et équilibre le niveau de votre voix."
+studio_sound_save_failed = "Impossible d'enregistrer le réglage par défaut de Studio Sound"
+system_volume = "Volume de l'audio système"
+use_for_new = "Utiliser pour les nouveaux enregistrements"
+
+[editor.tabs.audio.stereo]
+mono_left = "Mono G"
+mono_right = "Mono D"
+stereo = "Stéréo"
+
+[editor.tabs.camera]
+advanced_shadow = "Réglages avancés de l'ombre"
+background = "Arrière-plan"
+corner_style = "Style des coins"
+custom_position = "Position personnalisée (déplacée sur le canevas)"
+keep_size_during_zoom = "Conserver la taille d'origine pendant le zoom"
+mirror = "Effet miroir"
+position = "Position"
+reset = "Réinitialiser"
+rounded_corners = "Coins arrondis"
+shadow = "Ombre"
+shadow_blur = "Flou"
+shadow_opacity = "Opacité"
+shape_label = "Format de caméra"
+skin_smoothing = "Lissage de la peau"
+size_during_zoom = "Taille pendant le zoom"
+size_label = "Taille"
+
+[editor.tabs.camera.blur]
+heavy = "Flou intense"
+light = "Flou léger"
+off = "Désactivé"
+remove = "Supprimer l'arrière-plan"
+
+[editor.tabs.camera.shape]
+circle = "Cercle"
+source = "Format d’origine"
+square = "Carré 1:1"
+
+[editor.tabs.camera.framing]
+wide = "Paysage 16:9"
+standard = "Standard 4:3"
+portrait = "Portrait 3:4"
+vertical = "Portrait 9:16"
+more = "Autres formats…"
+back = "‹ Formats courants"
+custom = "Format personnalisé"
+adjust = "Ajuster le cadrage"
+horizontal = "Cadrage horizontal"
+vertical_position = "Cadrage vertical"
+crop_hint = "Aperçu sur le canevas. Seul l’axe recadré change."
+width = "Largeur"
+height = "Hauteur"
+invalid = "Saisissez des entiers de 1 à 100. Rapport entre 1:4 et 4:1."
+done = "Terminé"
+apply = "Appliquer"
+
+[editor.tabs.captions]
+outline_color = "Couleur du contour"
+shadow_color = "Couleur de l’ombre"
+edit_style = "Modifier le style des sous-titres"
+style_live_note = "Les modifications s’appliquent immédiatement à cette vidéo. Enregistrez un préréglage pour les réutiliser."
+translation_gap = "Espacement bilingue"
+bottom_margin = "Marge inférieure"
+adjust_bottom_margin = "Ajuster…"
+spacing_scale_note = "Les espacements sont en pixels 1080p et suivent la taille de la vidéo."
+source_style = "Original"
+translation_style = "Traduction"
+active_word_highlight = "Surligner le mot actif"
+animation_section = "Animation"
+animation_style = "Style d'animation"
+background_color = "Couleur d'arrière-plan"
+background_opacity = "Opacité de l'arrière-plan"
+background_settings = "Paramètres d'arrière-plan"
+delete = "Supprimer"
+deleting = "Suppression..."
+download = "Télécharger le modèle {model}"
+download_note = "Téléchargement unique sur votre système. Tous les sous-titres sont stockés localement."
+downloading = "Téléchargement de {model}... {percent} %"
+fade_duration = "Durée du fondu"
+font_family = "Police"
+font_settings = "Paramètres de police"
+font_weight = "Graisse"
+generate = "Générer les sous-titres"
+generate_failed = "Impossible de générer les sous-titres : {reason}"
+generating = "Génération..."
+highlight_color = "Couleur de surlignage"
+highlight_note = "Ceci est la première version des sous-titres dans Changlu. Le surlignage du mot actif peut être imprécis dans certains cas. Nous travaillons à un correctif qui sera publié dans une prochaine version."
+highlight_style = "Style de surlignage"
+horizontal_position = "Position horizontale"
+keep_open = "Laissez Changlu ouvert pendant le téléchargement du modèle. Les rechargements de l'éditeur se reconnectent automatiquement."
+language_label = "Langue"
+model_downloaded = "Modèle {model} téléchargé"
+model_label = "Modèle"
+position = "Position des sous-titres"
+refining_word_timings = "Affinage du minutage des mots…"
+reset_position = "Réinitialiser la position"
+size_label = "Taille"
+style = "Style"
+text_color = "Couleur du texte"
+uppercase = "Majuscules"
+vertical_position = "Position verticale"
+outline_width = "Épaisseur du contour"
+shadow_opacity = "Intensité de l'ombre"
+shadow_size = "Étendue de l'ombre"
+more_styles = "Plus de styles"
+preview_original = "清晰表达每一步"
+preview_translation = "Make every step clear"
+outline = "Contour"
+shadow = "Ombre"
+show_background = "Arrière-plan"
+find_replace = "Rechercher et remplacer"
+manage_models = "Gérer les modèles…"
+cloud_ready = "Clé API enregistrée dans le trousseau"
+cloud_settings = "Réglages"
+cloud_setup = "Configurer la reconnaissance dans le cloud"
+
+[editor.tabs.captions.animation]
+bounce = "Rebond"
+none = "Aucune"
+pop = "Pop"
+
+[editor.tabs.captions.highlight]
+color = "Couleur"
+pill = "Pastille"
+
+[editor.tabs.captions.language]
+ar = "Arabe"
+auto = "Détection automatique"
+bn = "Bengali"
+de = "Allemand"
+en = "Anglais"
+es = "Espagnol"
+fa = "Persan"
+fr = "Français"
+gu = "Gujarati"
+he = "Hébreu"
+hi = "Hindi"
+it = "Italien"
+ja = "Japonais"
+ko = "Coréen"
+mr = "Marathi"
+nl = "Néerlandais"
+pa = "Pendjabi"
+pl = "Polonais"
+pt = "Portugais"
+ru = "Russe"
+sk = "Slovaque"
+ta = "Tamoul"
+te = "Télougou"
+tr = "Turc"
+ur = "Ourdou"
+zh = "Chinois"
+
+[editor.tabs.captions.model]
+medium = "Moyen"
+medium_description = "Plus lent, plus précis"
+small = "Petit"
+small_description = "Téléchargement le plus léger"
+qwen = "Qwen3-ASR 0.6B"
+qwen_description = "Pour la narration en chinois · exécution locale"
+
+[editor.tabs.captions.preset]
+screen_recording = "Capture d’écran"
+screen_recording_description = "Noto Sans SC et Inter avec un contour fin"
+tech_tutorial = "Tutoriel technique"
+tech_tutorial_description = "Sarasa Gothic SC et Montserrat avec un contour plus marqué"
+documentary = "Documentaire"
+documentary_description = "Noto Serif SC et Source Serif 4 avec un contour fin"
+dark_background = "Fond noir discret"
+light_background = "Fond blanc épuré"
+classic = "Fond noir discret"
+classic_description = "Texte blanc sur un fond noir discret"
+highlight = "Surligné"
+highlight_description = "Majuscules grasses avec une pastille derrière le mot actif."
+karaoke = "Karaoké"
+karaoke_description = "Les mots s'illuminent au rythme de la parole."
+minimal = "Minimal"
+minimal_description = "Texte discret avec contour, sans arrière-plan."
+pop = "Pop"
+pop_description = "Majuscules ludiques qui apparaissent avec une touche de couleur vive."
+white_outline = "Blanc · contour noir"
+black_outline = "Noir · contour blanc"
+
+[editor.tabs.corner]
+rounded = "Arrondi"
+squircle = "Squircle"
+
+[editor.tabs.cursor]
+friction = "Friction"
+hide_when_idle = "Masquer en cas d'inactivité"
+inactivity_delay = "Délai d'inactivité"
+mass = "Masse"
+movement_style = "Style de mouvement du curseur"
+show = "Afficher le curseur"
+size_label = "Taille"
+smooth_movement = "Mouvement fluide"
+style_label = "Style du curseur"
+svg_cursors = "Curseurs SVG haute qualité"
+tension = "Tension"
+tilt = "Inclinaison"
+
+[editor.tabs.cursor.style]
+fast = "Rapide"
+fast_description = "Vif, suivi au plus près"
+mellow = "Doux"
+mellow_description = "Mouvement équilibré et naturel"
+slow = "Lent"
+slow_description = "Mouvement long et glissant"
+smooth = "Fluide"
+smooth_description = "Mouvement souple et flottant"
+
+[editor.tabs.keyboard]
+animation = "Animation"
+background_color = "Couleur d'arrière-plan"
+background_opacity = "Opacité de l'arrière-plan"
+background_settings = "Paramètres d'arrière-plan"
+behavior = "Comportement"
+changed_during_generation = "La timeline ou les paramètres du clavier ont changé pendant la génération. Réessayez."
+fade_duration = "Durée du fondu"
+font_family = "Police"
+font_settings = "Paramètres de police"
+font_weight = "Graisse"
+generating = "Génération des segments clavier..."
+grouping_threshold = "Seuil de regroupement"
+linger_duration = "Durée d'affichage"
+load_failed = "Impossible de charger les données d'enregistrement : {error}"
+no_presses = "Aucune frappe enregistrée n'a été trouvée."
+position = "Position"
+regenerate = "Régénérer les segments clavier"
+show_modifiers = "Afficher les modificateurs"
+show_special_keys = "Afficher les touches spéciales"
+size_label = "Taille"
+text_color = "Couleur du texte"
+timeline_unavailable = "La timeline du projet n'est pas disponible."
+timeline_unreadable = "Impossible de lire la timeline du projet."
+uppercase = "Majuscules"
+
+[editor.tabs.position]
+bottom_center = "En bas au centre"
+bottom_left = "En bas à gauche"
+bottom_right = "En bas à droite"
+manual = "Manuelle"
+top_center = "En haut au centre"
+top_left = "En haut à gauche"
+top_right = "En haut à droite"
+
+[editor.tabs.sync]
+auto_description = "Changlu a calculé ces décalages automatiquement pour garder l'audio synchronisé avec la vidéo. Ajustez-les si quelque chose sonne encore faux."
+auto_synced = "Synchronisé automatiquement"
+camera = "Décalage de la caméra"
+clip = "Clip {number}"
+description = "Ajustez finement les décalages des sources si l'audio ou la caméra se désynchronise de l'enregistrement d'écran."
+microphone = "Décalage du micro"
+system_audio = "Décalage de l'audio système"
+title = "Synchronisation"
+
+[editor.tabs.weight]
+bold = "Gras"
+medium = "Moyen"
+normal = "Normal"
+
+[editor.tabs.font]
+source_han_serif = "Source Han Serif"
+songgu_hei = "SongGu Hei"
+songgu_rounded = "SongGu Rounded"
+sarasa_gothic = "Sarasa Gothic"
+gensen_rounded_tw = "GenSen Rounded · Chinois traditionnel"
+inter = "Inter"
+montserrat = "Montserrat"
+source_serif = "Source Serif 4"
+system_sans_serif = "Sans-serif système"
+system_serif = "Serif système"
+system_monospace = "Monospace système"
+lxgw_wenkai = "LXGW WenKai"
+smiley_sans = "Smiley Sans"
+source_han_sans = "Source Han Sans"
+
+[editor.shape]
+stroke = "Contour"
+width = "Épaisseur"
+fill = "Remplissage"
+fill_opacity = "Opacité du remplissage"
+corner_radius = "Arrondi des coins"
+arrowhead = "Pointe de flèche"
+number = "Numéro"
+look = "Apparence"
+shadow = "Ombre"
+animation = "Animation"
+draw = "Dessiner une forme"
+toolbar = "Formes"
+draw_hint = "Faites glisser sur l’aperçu pour dessiner. Cliquez pour en placer une."
+decrease = "Diminuer"
+increase = "Augmenter"
+
+[editor.shape.kinds]
+arrow = "Flèche"
+line = "Ligne"
+rectangle = "Rectangle"
+ellipse = "Ellipse"
+highlight = "Surlignage"
+badge = "Étape"
+
+[editor.shape.heads]
+filled = "Pleine"
+open = "Ouverte"
+double = "Double"
+
+[editor.shape.animations]
+none = "Aucune"
+fade = "Fondu"
+scale = "Échelle"
+draw = "Tracé"
+
+[editor.timeline]
+add_shot = "Ajouter un plan"
+add_shot_with_look = "Ajouter un plan · {look} · {seconds} s"
+paused = "En pause"
+title = "Timeline"
+
+[editor.timeline.empty]
+record_audio = "Cliquer pour enregistrer"
+add_scene = "Ajouter une scène"
+captions = "Aucun sous-titre"
+keyboard = "Aucun événement clavier"
+scene = "Alternez les dispositions entre votre écran et votre caméra"
+
+[editor.timeline.picker]
+audio = "Ajoutez une musique de fond ou importez votre propre audio."
+caption = "Transcrivez automatiquement votre enregistrement en sous-titres à l'écran."
+clip = "Les images de votre écran enregistré."
+image = "Ajoutez une image à votre enregistrement."
+keyboard = "Affichez les touches à l'écran pendant que vous tapez."
+mask = "Floutez ou noircissez les zones privées de l'écran."
+scene = "Alternez les dispositions entre votre écran et votre caméra."
+scene_unavailable = "Enregistrez avec une caméra pour utiliser les scènes."
+shape = "Dessinez des flèches, des cadres, des cercles et des surlignages sur votre enregistrement."
+style = "Modifiez l'arrière-plan, la caméra et le curseur au fil du temps."
+text_overlay = "Ajoutez des textes et des titres personnalisés sur le canevas."
+three_d = "Inclinez la scène en perspective 3D."
+zoom = "Des zooms fluides qui suivent l'action."
+
+[editor.timeline.remove]
+audio = "Supprimer la piste Audio."
+captions = "Supprimer la piste Sous-titres."
+clip = "Supprimer la piste Clip."
+image = "Supprimer la piste Image."
+keyboard = "Supprimer la piste Clavier."
+mask = "Supprimer la piste Masque."
+scene = "Supprimer la piste Scène."
+shape = "Supprimer la piste Formes."
+style = "Supprimer la piste Style."
+text_track = "Supprimer la piste Texte."
+three_d = "Supprimer la piste 3D."
+zoom = "Supprimer la piste Zoom."
+
+[editor.timeline.scene]
+camera_only = "Caméra seule"
+default = "Par défaut"
+floating = "Flottant"
+hide_camera = "Masquer la caméra"
+split_screen = "Écran partagé"
+
+[editor.timeline.segment]
+audio = "Audio"
+automatic_zoom = "Zoom automatique"
+caption = "Sous-titre"
+clip = "Clip"
+cursor_hidden = "Curseur masqué"
+highlight = "Mise en valeur"
+label = "Libellé"
+manual_zoom = "Zoom manuel"
+muted = "Muet"
+numbered_clip = "Clip {number}"
+sensitive = "Sensible"
+
+[editor.timeline.track]
+audio = "Audio"
+captions = "Sous-titres"
+clip = "Clip"
+image = "Image"
+keyboard = "Clavier"
+layer = "Calque"
+mask = "Masque"
+scene = "Scène"
+shape = "Forme"
+style = "Style"
+text_track = "Texte"
+video = "Vidéo"
+zoom = "Zoom"
+
+[editor.transcript]
+back_to_captions = "Retour aux sous-titres"
+cleanup = "Nettoyer"
+cleanup_tooltip = "Supprimer les mots de remplissage et raccourcir les pauses"
+delete_matches = "Tout supprimer"
+delete_matches_tooltip = "Couper chaque résultat de la vidéo"
+empty_description = "Transcrivez cet enregistrement sur cet ordinateur, puis modifiez la vidéo en modifiant son texte."
+empty_title = "Pas encore de transcription"
+hint = "Cliquez sur un mot pour y aller. Sélectionnez des mots et appuyez sur la touche Supprimer pour les couper de la vidéo."
+next_match = "Résultat suivant"
+no_audio = "Cet enregistrement n'a pas d'audio à transcrire."
+previous_match = "Résultat précédent"
+restore_blocked = "Cette partie a été coupée dans la timeline. Utilisez Annuler ou faites glisser le bord du clip pour la récupérer."
+restore_hint = { one = "Cliquez pour restaurer {count} mot", many = "Cliquez pour restaurer {count} de mots", other = "Cliquez pour restaurer {count} mots" }
+restore_transition = "Supprimez la transition à côté de cette coupe pour la restaurer."
+search = "Rechercher"
+search_count = "{current} sur {total}"
+search_none = "Aucun résultat"
+search_placeholder = "Rechercher dans la transcription"
+seconds = "{value} s"
+selection = { one = "{count} mot sélectionné, {seconds} s", many = "{count} de mots sélectionnés, {seconds} s", other = "{count} mots sélectionnés, {seconds} s" }
+selection_cut = { one = "{count} mot coupé sélectionné. Appuyez sur la touche Supprimer pour le restaurer.", many = "{count} de mots coupés sélectionnés. Appuyez sur la touche Supprimer pour les restaurer.", other = "{count} mots coupés sélectionnés. Appuyez sur la touche Supprimer pour les restaurer." }
+skipped_hold = { one = "{count} coupe ignorée, car une carte de texte plein écran fige cette image", many = "{count} de coupes ignorées, car des cartes de texte plein écran figent ces images", other = "{count} coupes ignorées, car des cartes de texte plein écran figent ces images" }
+skipped_last_clip = "Le dernier clip ne peut pas être coupé."
+skipped_transition = { one = "{count} coupe ignorée, car elle touche une transition", many = "{count} de coupes ignorées, car elles touchent des transitions", other = "{count} coupes ignorées, car elles touchent des transitions" }
+transcribe = "Transcrire"
+transcribing = "Transcription…"
+words = { one = "{count} mot", many = "{count} de mots", other = "{count} mots" }
+replace = "Remplacer"
+replace_all = "Tout remplacer"
+replace_placeholder = "Remplacer par"
+replaced = "Remplacements : {count}"
+
+[editor.transcript.fillers]
+discourse = "Expressions de remplissage"
+false_start = "Faux départs"
+hesitation = "Hésitations"
+listen = "Écouter"
+none = "Plus de mots de remplissage dans ces catégories"
+repetition = "Mots répétés"
+title = "Mots de remplissage"
+action_cut = "Couper"
+action_hide = "Masquer le sous-titre"
+action_keep = "Conserver"
+apply_suggestions = "Appliquer les suggestions"
+by_term = "Ajuster par mot"
+needs_review = "À vérifier ({count})"
+occurrences = { one = "{count} occurrence", other = "{count} occurrences" }
+shorter_by = "{value} s de moins"
+suggestion_summary = "Suggestion : couper {cut}, masquer {hide}, conserver {keep}"
+term_suggestion = "Suggestion : couper {cut}, masquer {hide}, conserver {keep}"
+
+[editor.transcript.pauses]
+apply = "Raccourcir"
+keep = "Raccourcir à"
+longer_than = "Pauses de plus de"
+none = "Aucune pause aussi longue"
+summary = { one = "{count} pause, gagne {seconds} s", many = "{count} de pauses, gagnent {seconds} s", other = "{count} pauses, gagnent {seconds} s" }
+title = "Pauses"
+
+[editor.window]
+audio_filter = "Audio"
+audio_segment_changed = "Ce segment audio a changé. Sélectionnez-le et choisissez de nouveau un remplacement."
+crop = "Recadrer"
+crop_tooltip = "Recadrer la vidéo"
+no_room_for_3d_shot = "Plus de place pour un autre plan 3D"
+redo = "Rétablir"
+save_failed = "Impossible d'enregistrer {path}. Gardez l'éditeur ouvert et réessayez : {error}"
+undo = "Annuler"
+
+[editor.window.add_track]
+hide_3d = "Masquer la piste 3D."
+more = "Plus"
+
+[editor.window.aspect]
+auto = "Auto"
+classic = "Classique"
+classic_ratio = "Classique ⋅4:3"
+square = "Carré"
+square_ratio = "Carré ⋅1:1"
+tall = "Portrait"
+tall_ratio = "Portrait ⋅3:4"
+tooltip = "Format d'image"
+vertical = "Vertical"
+vertical_ratio = "Vertical ⋅9:16"
+wide = "Large"
+wide_ratio = "Large ⋅16:9"
+
+[editor.window.audio_import]
+move_playhead = "Choisissez une position valide dans la timeline pour ajouter du son."
+unreadable = "Ce fichier audio ne peut pas être lu. Choisissez un fichier qui se lit correctement."
+copy_failed = "Impossible de copier le fichier audio : {error}"
+directory_failed = "Impossible de créer le dossier audio : {error}"
+no_extension = "Le fichier audio n'a pas d'extension"
+not_found = "Fichier audio introuvable : {path}"
+unsupported = "Format audio non pris en charge : .{extension}"
+
+[editor.window.busy]
+clip_import = "Attendez la fin de l'importation du clip avant de fermer ou de supprimer cet enregistrement."
+export = "Attendez la fin de l'exportation ou de son annulation avant de fermer ou de supprimer cet enregistrement."
+opening = "Attendez que l'enregistrement soit ouvert avant de le supprimer."
+save_before_delete_failed = "Impossible de sauvegarder l'enregistrement avant de le supprimer : {error}"
+
+[editor.window.camera3d_lane]
+add_shot = "+ Ajouter un plan"
+auto_scene = "Scène auto"
+how_many = "Combien de plans ?"
+prompt = "Ajoutez des plans 3D cinématiques à votre enregistrement"
+
+[editor.window.clip_menu]
+more = "Plus de réglages"
+audio = "AUDIO"
+delete = "Supprimer le clip"
+delete_only_clip = "Impossible de supprimer le seul clip"
+hide_cursor = "Masquer le curseur"
+hide_cursor_description = "Disparaît pendant la lecture de ce clip"
+keep_pitch = "Conserver la tonalité"
+match_speed = "Suivre la vitesse"
+merge_next = "Fusionner avec le clip suivant"
+merge_previous = "Fusionner avec le clip précédent"
+mute = "Muet"
+mute_clip = "Couper le son du clip"
+mute_clip_description = "Coupe l'audio de ce clip"
+rename = "Renommer le clip"
+speed = "VITESSE"
+split = "Couper à la tête de lecture"
+split_hint = "Placez la tête de lecture dans ce clip"
+volume = "Volume"
+transition_seconds = "{seconds} s"
+
+[editor.window.clip_menu.merge_blocker]
+edge = "Aucun clip de ce côté"
+different_recording = "Autre enregistrement"
+gap = "Des images ont été coupées entre les deux"
+speed = "Harmonisez d'abord la vitesse des clips"
+
+[editor.window.frame]
+add_tooltip = "Ajouter un cadre"
+browser = "Navigateur"
+browser_description = "Fenêtre de navigateur avec barre d'adresse"
+button = "Cadre"
+dark = "Sombre"
+global = "Cadre global · S'applique partout où le style hérite de l'arrière-plan."
+heading = "Cadre"
+light = "Clair"
+macbook_description = "Contour d'ordinateur portable autour de l'enregistrement"
+macos_description = "Fenêtre avec boutons de contrôle colorés"
+none = "Aucun"
+none_description = "Afficher l'enregistrement tel quel"
+style_changed = "Ce style a changé. Fermez puis rouvrez le cadre."
+style_only = "Style {index} uniquement · Les paramètres globaux restent inchangés."
+style_only_override = "Style {index} uniquement · La modification active son arrière-plan personnalisé."
+theme = "Thème"
+title = "Titre"
+url = "URL"
+window_title_placeholder = "Titre de la fenêtre"
+windows_description = "Barre de titre avec boutons de fenêtre"
+
+[editor.window.header]
+delete_recording = "Supprimer l'enregistrement"
+export = "Exporter"
+open_bundle = "Ouvrir le dossier de l'enregistrement"
+presets = "Préréglages"
+
+[editor.window.overlay]
+title_hint = "Ajouter un titre (T)"
+redact = "Masquer"
+redact_hint = "Délimiter une zone à masquer (R)"
+redact_draw = "Faites glisser pour couvrir une zone. Échap annule."
+redact_range = "Placez la tête de lecture sur l’enregistrement pour masquer une zone."
+pasted_image = "Image collée"
+paste_failed = "Impossible de coller l’image. Essayez de l’importer depuis un fichier."
+
+[editor.window.image]
+changed = "Cette image a changé pendant le choix d'un remplacement. Sélectionnez-la et réessayez."
+filter = "Images"
+recording_unavailable = "L'enregistrement n'est plus disponible pour cette image. Rouvrez le projet."
+
+[editor.window.open]
+damaged = "Impossible d'ouvrir les pistes vidéo de cet enregistrement. Le dossier semble endommagé."
+failed = "Impossible d'ouvrir cet enregistrement"
+media_failed = "Impossible de lire les médias de cet enregistrement : {error}"
+meta_failed = "Impossible de charger les métadonnées de l'enregistrement : {error}"
+no_segments = "L'enregistrement n'a aucun segment. Il faut peut-être d'abord le récupérer."
+not_found = "Chemin vidéo {path} introuvable !"
+not_studio = "Seuls les enregistrements Studio peuvent être modifiés"
+
+[editor.window.presets]
+apply = "Appliquer"
+create = "Créer"
+create_new = "Créer un préréglage"
+create_title = "Créer un préréglage"
+default = "Par défaut"
+default_badge = "Par défaut"
+delete = "Supprimer"
+delete_confirm = "Voulez-vous vraiment supprimer « {name} » ?"
+delete_title = "Supprimer le préréglage"
+name_placeholder = "Nom du préréglage"
+none_saved = "Aucun préréglage enregistré"
+rename = "Renommer"
+rename_title = "Renommer le préréglage"
+save_settings = "Enregistrer les réglages dans le préréglage"
+set_default = "Définir par défaut"
+
+[editor.window.preview]
+full = "Pleine"
+half = "Moitié"
+quarter = "Quart"
+
+[editor.window.text_menu]
+copy_style = "Copier le style"
+copy_style_first = "Copiez d'abord un style"
+delete_segment = "Supprimer le segment de texte"
+delete_segments = "Supprimer les segments de texte"
+paste_style = "Coller le style"
+paste_style_all = "Coller le style sur toute la sélection"
+segments = { one = "{count} segment de texte", other = "{count} segments de texte" }
+untitled = "Texte"
+
+[editor.window.title]
+invalid_length = "Utilisez un titre de 1 à 100 caractères sans saut de ligne."
+not_saved = "Titre non enregistré"
+not_saved_message = "{error}\n\nVotre titre est toujours dans l'éditeur. Essayez de l'enregistrer à nouveau."
+read_failed = "Impossible de lire le titre de l'enregistrement pour {path} : {error}"
+save_failed = "Impossible d'enregistrer le titre de l'enregistrement pour {path} : {error}"
+
+[editor.window.track]
+clear_all = "Tout effacer"
+delete = "Supprimer"
+
+[editor.window.track_menu]
+hide_row = "Masquer cette ligne"
+mute_row = "Couper le son de cette ligne"
+show_row = "Afficher cette ligne"
+unmute_row = "Réactiver le son"
+add_music = "Ajouter de la musique"
+audio_settings = "Volume et fondus"
+caption_settings = "Réglages des sous-titres"
+mixed = "Mixte"
+more = "Plus d'options"
+remove_fillers = "Supprimer les pauses et les mots de remplissage"
+
+[editor.window.transition]
+title = "Transition"
+add = "Ajouter une transition"
+duration = "Durée"
+remove = "Supprimer la transition"
+cross_fade = "Fondu enchaîné"
+fade_through_black = "Fondu au noir"
+fade_through_white = "Fondu au blanc"
+push_left = "Pousser vers la gauche"
+push_right = "Pousser vers la droite"
+push_up = "Pousser vers le haut"
+push_down = "Pousser vers le bas"
+wipe_left = "Volet vers la gauche"
+wipe_right = "Volet vers la droite"
+wipe_up = "Volet vers le haut"
+wipe_down = "Volet vers le bas"
+zoom = "Zoom"
+
+[editor.window.transport]
+done_splitting = "Terminer la découpe"
+play_pause = "Lire/mettre en pause la vidéo"
+speed = "Vitesse de la vidéo"
+split = "Couper"
+split_tooltip = "Cliquez sur un segment pour le couper. Échap pour terminer."
+zoom_in = "Zoom avant"
+zoom_out = "Zoom arrière"
+
+[editor.window.zoom_lane]
+generate = "Générer"
+generating = "Génération…"
+no_clicks = "Aucun clic trouvé pour zoomer. Faites glisser sur la piste pour en ajouter un."
+prompt = "Ajouter des zooms automatiquement"
+
+[editor.markers]
+add = "Ajouter un repère"
+button = { one = "{count} repère", other = "{count} repères" }
+default_name = "Repère {number}"
+delete = "Supprimer le repère"
+done = "OK"
+edit = "Modifier le repère"
+empty = "Aucun repère pour l'instant. Appuyez sur M pour marquer la tête de lecture, ou ajoutez des repères pendant l'enregistrement."
+hidden = { one = "{count} repère se trouve dans une partie coupée.", other = "{count} repères se trouvent dans des parties coupées." }
+next = "Repère suivant"
+previous = "Repère précédent"
+split = "Couper les clips aux repères"
+stack = { one = "{count} repère. Cliquez pour le voir.", other = "{count} repères rapprochés. Cliquez pour les voir." }
+title = "Repères"
+
+[ui]
+coming_soon = "Bientôt disponible"
+
+[ui.selection]
+audio = { one = "{count} segment audio sélectionné", other = "{count} segments audio sélectionnés" }
+caption = { one = "{count} segment de sous-titres sélectionné", other = "{count} segments de sous-titres sélectionnés" }
+delete = "Supprimer"
+done = "Terminé"
+image = { one = "{count} segment d'image sélectionné", other = "{count} segments d'image sélectionnés" }
+keyboard = { one = "{count} segment clavier sélectionné", other = "{count} segments clavier sélectionnés" }
+mask = { one = "{count} segment de masque sélectionné", other = "{count} segments de masque sélectionnés" }
+scene = { one = "{count} segment de scène sélectionné", other = "{count} segments de scène sélectionnés" }
+segments = { one = "{count} segment sélectionné", other = "{count} segments sélectionnés" }
+select_all = "Tout sélectionner"
+shape = { one = "{count} forme sélectionnée", other = "{count} formes sélectionnées" }
+style = { one = "{count} segment de style sélectionné", other = "{count} segments de style sélectionnés" }
+text_segments = { one = "{count} segment de texte sélectionné", other = "{count} segments de texte sélectionnés" }
+three_d = { one = "{count} segment 3D sélectionné", other = "{count} segments 3D sélectionnés" }
+zoom = { one = "{count} sélectionné", other = "{count} sélectionnés" }
+zoom_all = { one = "{count} sélectionné", other = "Tous sélectionnés ({count})" }
+zoom_some = { one = "{count} sur {total} sélectionné", other = "{count} sur {total} sélectionnés" }
+
+[dialog.quit]
+canceled = "Fermeture annulée : {error}. Changlu reste ouvert pour que vous puissiez terminer ou récupérer l'enregistrement."
+files_kept = "Tout ce qui a été enregistré jusqu'ici reste dans le dossier de l'enregistrement."
+keep_open = "Garder Changlu ouvert"
+pending = "Fermeture annulée, car l'arrêt de l'enregistrement est toujours en cours. Changlu reste ouvert. Utilisez Arrêter dès que possible, puis quittez à nouveau."
+quit_anyway = "Quitter quand même"
+still_open = "Changlu est toujours ouvert"
+unconfirmed = "Fermeture annulée, car l'arrêt de l'enregistrement n'a pas pu être confirmé. Changlu reste ouvert. Utilisez Arrêter, puis quittez à nouveau."
+
+[dialog.update]
+disabled = "Les mises à jour sont désactivées pour cette version."
+exit_timed_out = "Changlu a mis trop de temps à se fermer. Vous pouvez continuer à utiliser la version actuelle. Réessayez la mise à jour plus tard."
+already_getting = "Changlu prépare déjà la version {version}."
+available = "La version {version} de Changlu est disponible. Changlu la télécharge en arrière-plan et vous prévient quand elle est prête à être installée."
+busy = "Terminez votre enregistrement, exportation, mise en ligne, importation ou transcription avant de mettre à jour Changlu."
+busy_title = "Changlu est occupé"
+check_failed = "Impossible de rechercher des mises à jour : {error}"
+download = "Télécharger"
+download_failed = "Impossible de télécharger la version {version} : {error}"
+failed = "{message}\n\nVous pouvez toujours télécharger la dernière version sur github.com/joeseesun/capwise/releases."
+install_failed = "Impossible d'installer la version {version} : {error}"
+later = "Plus tard"
+no_update = "Vous utilisez déjà la dernière version de Changlu."
+no_update_title = "Aucune mise à jour disponible"
+not_now = "Plus tard"
+package_not_installed = "Le paquet n'a pas été installé. Acceptez la demande du système, ou installez-le depuis github.com/joeseesun/capwise/releases."
+ready = "Changlu {version} est prêt. Redémarrez Changlu pour terminer la mise à jour."
+restart_now = "Redémarrer maintenant"
+title = "Mettre à jour Changlu"
+
+[message.recording]
+task_failed = "La tâche d'enregistrement a échoué."
+startup_failed = "Le démarrage de l'enregistrement a échoué"
+ended_unexpectedly = "L'enregistrement s'est arrêté de façon inattendue."
+stop_task_failed_plain = "La tâche d'arrêt a échoué."
+stop_not_acknowledged = "L'arrêt de la capture n'a pas été confirmé"
+capture_state_timed_out = "Délai dépassé pour confirmer l'état de la capture"
+pause_not_acknowledged = "La capture n'a pas confirmé l'état de pause demandé"
+cleanup_unconfirmed_files_kept = "Le nettoyage de la capture n'est pas confirmé. Les fichiers locaux sont conservés ; utilisez Ctrl+Shift+F9 pour relancer l'arrêt."
+cleanup_unconfirmed_retry = "Le nettoyage de la capture n'est pas confirmé ; relancez l'arrêt."
+discard_not_acknowledged = "Lors de la suppression Studio, l'arrêt de la capture n'a pas été confirmé ; l'enregistrement local est conservé"
+window_still_resizing = "La fenêtre est encore en cours de redimensionnement. Réessayez de démarrer."
+startup_cancelled = "Démarrage de l'enregistrement annulé ; les fichiers locaux sont conservés"
+instant_cleanup_unconfirmed = "Le nettoyage de la capture Instant n'est pas confirmé ; les fichiers locaux sont conservés"
+finalization_no_result = "La finalisation de l'enregistrement s'est terminée sans résultat. Vos fichiers ont été conservés."
+stopped_metadata_unsaved = "La capture est arrêtée, mais ses métadonnées n'ont pas pu être enregistrées ; les fichiers locaux sont conservés"
+discard_stop_unconfirmed = "Lors de la suppression Studio, l'arrêt de la capture n'est pas confirmé ; les fichiers locaux sont conservés"
+discard_unconfirmed = "La suppression Studio n'est pas confirmée ; les fichiers locaux sont conservés"
+crashed_before_capture = "Changlu s'est fermé avant que cet enregistrement ne capture quoi que ce soit."
+capture_state_failed = "Impossible de confirmer l'état de la capture : {error}"
+completion_task_failed = "La tâche de fin d'enregistrement a échoué : {error}"
+stop_task_failed = "La tâche d'arrêt a échoué : {error}"
+control_task_failed = "La tâche de contrôle de la capture a échoué : {error}"
+restart_hide_failed = "Le redémarrage n'a pas pu masquer les fenêtres de Changlu : {error}"
+discard_task_failed = "La tâche de suppression Studio a échoué : {error} ; le nettoyage n'est pas confirmé"
+cancel_task_failed = "La tâche d'annulation a échoué : {error}. Le nettoyage n'est pas confirmé ; relancez l'arrêt."
+then_cleanup_unconfirmed_shortcut = "{error}. Le nettoyage de la capture n'est pas confirmé. Utilisez Ctrl+Shift+F9 pour relancer l'arrêt."
+then_cleanup_unconfirmed_control = "{error}. Le nettoyage de la capture n'est pas confirmé. Utilisez la commande Arrêter de l'enregistrement pour réessayer."
+then_shutdown_unconfirmed = "{error}. L'arrêt de Studio n'est toujours pas confirmé ; l'enregistrement et les fichiers sont conservés."
+then_use_stop_if_unsafe = "{error}. Utilisez Arrêter si l'enregistrement ne peut pas continuer en toute sécurité."
+then_use_stop_control = "{error}. Utilisez la commande Arrêter de l'enregistrement pour l'arrêter."
+then_discard_stopped = "{error} ; suppression/redémarrage interrompu, l'enregistrement local est conservé"
+then_files_preserved = "{error}. Les fichiers de l'enregistrement ayant échoué ont été conservés."
+then_cleanup_retry = "{error}. Le nettoyage n'est pas confirmé ; relancez l'arrêt."
+low_storage_preserved = "Espace de stockage insuffisant. Vos fichiers d'enregistrement sont conservés dans {path}. Libérez de l'espace, puis récupérez l'enregistrement dans Changlu."
+
+[message.permission]
+unavailable = "L'accès « {permission} » n'est pas disponible. Autorisez Changlu dans Réglages Système > Confidentialité et sécurité > {permission}, puis sélectionnez à nouveau l'appareil."
+
+[message.upload]
+offline = "Hors ligne"
+authentication_expired = "L'authentification a expiré"
+no_audio_intent_review = "Cet ancien enregistrement n'a pas de réglage audio enregistré ; vérifiez-le avant de réessayer"
+legacy_no_account = "Cet ancien envoi n'a ni compte ni réglage audio enregistrés. Son enregistrement local est conservé."
+verification_timed_out = "La vérification dans le cloud a expiré ; l'enregistrement local est conservé"
+verification_failed_retry = "La vérification dans le cloud a échoué ; l'enregistrement sauvegardé sera envoyé à nouveau"
+must_save_first = "L'enregistrement doit être sauvegardé localement avant que son envoi puisse reprendre"
+sign_in_original = "Connectez-vous au compte et au serveur d'origine de l'enregistrement pour réessayer"
+sign_in_again = "Reconnectez-vous pour envoyer cet enregistrement"
+needs_upgrade = "L'enregistrement Instant nécessite une offre supérieure"
+changed_during = "L'enregistrement local a changé pendant l'envoi"
+changed_after = "L'enregistrement local a changé après l'envoi ; il a été conservé"
+already_queued = "Cet enregistrement est déjà en attente d'envoi"
+paused = "Envoi en pause ; l'enregistrement local est conservé"
+worker_failed = "Le processus d'envoi a échoué ; l'enregistrement local est conservé"
+empty = "L'enregistrement sauvegardé est vide"
+no_resumable_state = "Cet enregistrement n'a pas d'envoi pouvant reprendre"
+verification_failed = "La vérification de l'enregistrement a échoué : {status}"
+
+[message.cli]
+binary_missing = "CLI intégrée introuvable dans {path}"
+[settings.general.recording.auto_captions]
+label = "Générer les sous-titres après l'enregistrement"
+description = "Prépare les sous-titres des nouveaux enregistrements avec un modèle local téléchargé. Aucun modèle n'est téléchargé et aucun audio n'est envoyé automatiquement."
+
+[editor.tabs.captions.auto_draft]
+snapshot_unloaded = "Une copie des sous-titres existe, mais aucun sous-titre n’est chargé dans ce projet. Générez-les à nouveau ou exportez avec les sous-titres actuels."
+status_unreadable = "Impossible d’accéder à l’état des sous-titres. Vérifiez les permissions du dossier du projet ou exportez avec les sous-titres actuels."
+status_invalid = "Impossible de lire l’état des sous-titres automatiques. Les sous-titres existants ont été conservés. Gardez-les ou générez-les à nouveau."
+queued = "Préparation d'un brouillon de sous-titres local…"
+needs_model = "Les sous-titres automatiques nécessitent un modèle local. Sélectionnez Qwen, Whisper Small ou Medium ci-dessous, téléchargez-le, puis relancez les sous-titres locaux."
+running = "Génération locale des sous-titres avec {model}. Vous pouvez continuer à modifier le projet."
+interrupted = "La génération des sous-titres a été interrompue. Relancez les sous-titres locaux."
+retry = "Relancer les sous-titres locaux"
+skip = "Ignorer les sous-titres automatiques pour ce projet"
+skip_failed = "Impossible d'enregistrer votre choix d'ignorer les sous-titres automatiques. Ce résultat de reconnaissance ne sera pas appliqué. Réessayez : {error}"
+
+[editor.translation]
+custom_language = "Langue personnalisée…"
+custom_language_hint = "Exemple : français canadien, cantonais"
+invalid_language = "Saisissez une langue cible (80 caractères maximum)."
+review_title = "Réviser les traductions"
+source_label = "Original"
+translation_label = "Traduction"
+title = "Sous-titres bilingues"
+disclosure = "Traduit le texte des sous-titres avec le modèle de langage configuré. L'audio et la vidéo restent sur cet appareil."
+auto_updating = "Actualisation des traductions modifiées…"
+auto_failed = "Échec de l’actualisation. Réessayez dans l’onglet Traduction."
+retry_updates = "Relancer la mise à jour"
+running = "Traduction en cours…"
+setup = "Configurer la traduction"
+translate = "Traduire les sous-titres"
+resume = "Reprendre la traduction"
+target_complete = "Traduction terminée"
+original = "Original"
+translated = "Traduction"
+bilingual = "Bilingue"
+save = "Enregistrer la traduction"
+missing = "Ajouter une traduction"
+export = "Exporter"
+invalid_reply = "La réponse de traduction était incomplète ou invalide. Aucun sous-titre n'a été modifié. Relancez la traduction."
+changed = "Les sous-titres ont changé pendant la traduction. Vos modifications ont été conservées ; traduisez-les à nouveau."
+preserved_other_languages = "Les traductions existantes dans d'autres langues sont conservées. La traduction automatique en anglais complète uniquement les entrées manquantes ou périmées. Pour utiliser une seule langue partout, sélectionnez la langue cible et lancez la traduction manuellement."
+target_language = "Traduire en"
+display = "Affichage"
+service = "Service de traduction : {name}"
+no_captions = "Générez les sous-titres avant de les traduire."
+no_translation = "Traduisez les sous-titres pour afficher la traduction ou les deux langues."
+partial = "Sous-titres traduits : {translated}/{total}. Ceux qui ne sont pas traduits affichent le texte original."
+edit = "Modifier la traduction"
+previous = "Précédent"
+next = "Suivant"
+empty_translation = "Saisissez une traduction ou annulez pour conserver le texte enregistré."
+cancel = "Annuler"
+progress = "{completed} sous-titres traduits sur {total}"
+review = "Réviser les traductions · {translated}/{total}"
+
+[settings.workflow]
+delete_description = "Ce préréglage sera supprimé définitivement. Les enregistrements existants resteront inchangés."
+delete_title = "Supprimer « {name} » ?"
+title = "Préréglages après enregistrement"
+description = "S'applique uniquement aux nouveaux enregistrements. Modifiez un préréglage ou dupliquez-le pour créer le vôtre. Les étapes d'IA nécessitent des modèles prêts à l'emploi. Votre choix de désactiver l'amélioration de la voix ou l'embellissement de la caméra reste prioritaire."
+enabled = "Appliquer un préréglage après l'enregistrement"
+selected = "Préréglage par défaut"
+name = "Nom du préréglage"
+rename = "Enregistrer le nom"
+speed = "Vitesse de la vidéo"
+speed_note = "S'applique à la timeline pour que l'aperçu et l'exportation correspondent, tout en préservant la hauteur de la voix."
+review = "Réviser les sous-titres avec l'IA"
+bilingual = "Traduire automatiquement les sous-titres"
+language = "Langue de traduction"
+voice = "Améliorer la voix"
+beauty = "Embellissement caméra (maximum)"
+beauty_note = "Traite uniquement la piste de caméra ; le contenu de l'écran reste inchangé."
+duplicate = "Dupliquer en nouveau préréglage"
+delete = "Supprimer le préréglage actuel"
+copy_name = "{name} · Copie {number}"
+
+[dialog.teleprompter.assist]
+done = "Lire le texte"
+restart = "Relire depuis le début"
+write = "Écrire avec l'IA"
+privacy = "Seul le sujet ci-dessous est envoyé au modèle sélectionné. Votre script actuel reste sur cet appareil. Modifiez le brouillon avant de l'utiliser."
+topic = "Sujet, public et durée, par exemple un tutoriel d'enregistrement d'une minute"
+draft_hint = "Le brouillon généré apparaîtra ici et pourra être modifié"
+script = "Rédiger le script complet"
+outline = "Rédiger les points clés"
+model_missing = "Configurez d'abord un modèle de rédaction dans Réglages"
+settings = "Réglages du modèle"
+use_draft = "Utiliser le brouillon"
+cancel = "Annuler"
+restore = "Rétablir le précédent"
+invalid_result = "Le modèle a renvoyé un brouillon vide ou trop long. Réessayez (20 000 caractères maximum)."
+save_failed = "Script non enregistré : impossible de lire ou d'écrire le fichier de réglages. Gardez cette fenêtre ouverte et réessayez."
+retry_save = "Réessayer l'enregistrement"
+draft_busy = "Génération en cours. Vous pourrez modifier le texte une fois celle-ci terminée."
+
+[editor.export.resource_detail]
+export_drive = "le disque d’exportation"
+recording_drive = "le disque d’enregistrement"
+system_drive = "le disque système"
+disk_warning = "Sur {drive}, il ne reste que {free} Gio disponibles."
+disk_estimate = "Cette exportation peut nécessiter environ {estimate} Gio, fichiers temporaires compris."
+memory_critical = "Le système signale une pression mémoire critique. Fermez les autres applications avant d’exporter."
+warning_footer = "L’exportation peut échouer si les ressources sont épuisées. Elles sont surveillées pendant l’exportation, qui peut s’arrêter si elles deviennent insuffisantes."
+disk_stop = "L’exportation s’est arrêtée car il ne reste que {free} Gio sur {drive}. Libérez de l’espace et réessayez. Votre enregistrement original a été conservé."
+memory_stop = "L’exportation s’est arrêtée car la pression mémoire reste critique. Fermez les autres applications ou réduisez la résolution, puis réessayez. Votre enregistrement original a été conservé."
+
+[editor.cover_controls]
+lock = "Verrouiller"
+unlock = "Déverrouiller"
+custom = "Style de texte personnalisé"
+font_size = "Taille du texte"
+text_color = "Couleur du texte"
+stroke_width = "Épaisseur du contour"
+stroke_color = "Couleur du contour"
+font = "Police"
+background = "Arrière-plan du texte"
+background_color = "Couleur de fond"
+opacity = "Opacité du fond"
+apply = "Appliquer"
+
+[editor.title_cards]
+export_cover = "Exporter la couverture PNG"
+export_image = "Exporter l’image PNG"
+exporting = "Exportation du PNG…"
+export_cancel = "Annuler l’exportation"
+export_size = "PNG · {dimensions} pixels · Proportions du projet"
+export_saved = "PNG de {dimensions} enregistré : {path}"
+export_protected = "Choisissez un autre emplacement. Les fichiers multimédias du projet ne peuvent pas être écrasés."
+export_target_changed = "Le fichier sélectionné a été modifié. Choisissez à nouveau l’emplacement de sauvegarde."
+export_invalid_path = "Choisissez un chemin de fichier ordinaire se terminant par .png."
+export_invalid_card = "Cette carte ne contient aucune image pouvant être exportée."
+intro = "Couverture de début"
+outro = "Carte de fin"
+duration = "Durée d’affichage"
+seconds = "s"
+background = "Arrière-plan"
+solid = "Couleur unie"
+image = "Importer une image"
+remove = "Supprimer la carte"
+default_intro = "Saisissez votre titre"
+default_outro = "Merci d’avoir regardé"
+changed = "La carte a changé. Sélectionnez à nouveau l’image."
+dedicated_controls = "Modifiez la durée ou supprimez la carte dans son panneau. Les cartes ne peuvent pas être déplacées, divisées ni dupliquées."
+content_before_intro = "Déplacez les superpositions hors de l’introduction avant de la raccourcir."
+missing_footage = "Ajoutez un enregistrement avant de créer une carte."
+invalid_duration = "Choisissez une durée entre 0,1 et 30 secondes."
+duplicate_card = "Chaque projet peut avoir une carte de début et une carte de fin."
+invalid_timeline = "Cette modification crée des temps invalides. La version précédente a été conservée."
+unsupported_template = "Mettez l’application à jour pour modifier ce modèle."
+invalid_content = "Vérifiez la longueur du texte et la couleur de fond (#RRGGBB), puis réessayez."
+
+[editor.assets]
+retry_in = "Réessayer dans {seconds} s"
+preview_loading = "Chargement de l’aperçu…"
+preview_failed = "Échec du chargement de l’aperçu"
+preview_unavailable = "Aucun aperçu disponible"
+retry_preview = "Réessayer l’aperçu"
+cache_error = "Impossible de lire ou de mettre à jour le cache de recherche. Vérifiez les autorisations du dossier puis réessayez."
+drop_at = "Relâcher à {time} · Esc pour annuler"
+drop_checking = "Vérification de la durée audio ; l'emplacement sera validé au dépôt"
+drop_invalid = "Choisissez un espace libre suffisant sur une piste du bon type"
+title = "Médias"
+project = "Clips du projet"
+local = "Médias locaux"
+online = "Médias en ligne"
+image = "Images"
+video = "Vidéos"
+busy = "Terminez ou annulez l'importation en cours avant d'ajouter un autre média."
+move_playhead = "Choisissez une position valide dans la timeline pour ajouter un média."
+settings = "Réglages"
+setup_hint = "Connectez Unsplash ou Pixabay pour rechercher et ajouter des images et des vidéos. Les clés restent dans le trousseau de ce Mac."
+setup = "Configurer les banques de médias"
+search = "Rechercher"
+search_placeholder = "Rechercher montagnes, café, ville…"
+search_hint = "Saisissez un mot-clé pour trouver des images ou des vidéos."
+searching = "Recherche…"
+no_results = "Aucun média trouvé. Essayez un autre mot-clé."
+previous = "Précédent"
+next = "Suivant"
+add_image = "Ajouter une incrustation · {time}"
+append_video = "Ajouter un clip vidéo à la fin"
+preparing = "Préparation du média…"
+downloading = "Téléchargement"
+cancel = "Annuler"
+retry = "Réessayer"
+credentials = "La clé de la banque de médias est absente ou invalide. Mettez-la à jour dans Réglages."
+rate_limit = "La limite de requêtes du fournisseur a été atteinte. Réessayez plus tard."
+too_large = "Choisissez une taille inférieure (images jusqu'à 64 Mo, vidéos jusqu'à 128 Mo)."
+tracking_failed = "Téléchargé, mais la confirmation de la source a échoué. Réessayez pour terminer l'importation."
+metadata_error = "Les informations d'origine du média sont absentes ou endommagées. Ajoutez-le à nouveau pour conserver son attribution."
+network_error = "Impossible de joindre la banque de médias. Vérifiez votre connexion et réessayez."
+invalid_media = "Le fournisseur a renvoyé un média indisponible. Réessayez ou choisissez-en un autre."
+project_changed = "Le projet ou la timeline a changé. Ajoutez le média à nouveau."
+missing_media = "Ce fichier multimédia a été déplacé ou supprimé. Importez-le à nouveau."
+
+[editor.title_card_library]
+title = "Mes intros et conclusions"
+hint = "Enregistrées sur cet appareil pour être réutilisées dans d’autres projets. Leur application peut être annulée."
+save_current = "Enregistrer cette carte comme modèle"
+save_intro = "Enregistrer le modèle d’intro"
+save_outro = "Enregistrer le modèle de conclusion"
+name_placeholder = "Nom du modèle"
+save = "Enregistrer"
+cancel = "Annuler"
+loading = "Chargement des modèles…"
+saving = "Enregistrement du modèle…"
+renaming = "Modification du nom…"
+removing = "Suppression du modèle…"
+applying = "Préparation du modèle…"
+saved = "Modèle enregistré."
+renamed = "Modèle renommé."
+removed = "Modèle supprimé. Les projets existants sont inchangés."
+applied = "Modèle appliqué. Vous pouvez annuler cette modification."
+cancelled = "Annulé. Le projet est inchangé."
+empty = "Aucun modèle d'introduction ou de fin enregistré pour le moment."
+details = "{duration} s · {title}"
+use_intro = "Utiliser en intro"
+use_outro = "Utiliser en conclusion"
+replace_intro = "Remplacer l’intro"
+replace_outro = "Remplacer la conclusion"
+rename = "Renommer"
+remove = "Supprimer le modèle"
+remove_confirm = "Supprimer « {name} » ? Les projets qui utilisent déjà ce modèle conserveront leur copie."
+refresh = "Actualiser les modèles"
+project_changed = "Le projet a changé. Sélectionnez à nouveau le modèle."
+invalid_name = "Saisissez 1 à 64 caractères, sans point initial, saut de ligne ni symboles comme /, \\, : ou ?."
+failed = "Impossible de terminer cette action : {error}"
+unreadable = "Impossible de lire ce modèle : {error}. Vous pouvez le supprimer et enregistrer une nouvelle copie."
+unreadable_name = "Modèle illisible"
+
+[editor.voiceover]
+retry_save = "Réessayer d’enregistrer"
+follow_picture = "Enregistrer sur l’image"
+audio_only = "Audio seul"
+selected_clip = "Plage sélectionnée"
+from_playhead = "Depuis la tête de lecture"
+muted_picture = "Lecture muette"
+get_ready = "Préparez-vous"
+starting_picture = "Démarrage de l’image…"
+start_synced = "Enregistrer la voix"
+finish_take = "Arrêter l’enregistrement"
+retake = "Refaire la prise"
+picture_stopped = "La lecture s’est interrompue. Vérifiez la prise ou recommencez."
+replace_title = "Refaire la voix off"
+input_level = "Niveau d’entrée"
+level_low = "Parlez pour vérifier le niveau. S’il reste faible, rapprochez-vous du micro ou augmentez le volume d’entrée."
+level_good = "Bon niveau. Gardez une distance constante."
+level_high = "Risque de saturation. Baissez le volume d’entrée."
+input_settings = "Régler le volume d’entrée du système"
+review_hint = "Écoutez avant d’ajouter à la timeline. L’enregistrement original est conservé."
+normalize = "Ajuster le volume de l’enregistrement"
+add_to_timeline = "Ajouter à la timeline"
+audition_take = "Écouter cette prise"
+title = "Enregistrer une voix off"
+hint = "Vérifiez le niveau du micro avant de commencer. Un enregistrement long prolonge la chronologie."
+position = "Début {time} · Piste audio {track}"
+move_playhead = "Choisissez une position valide dans la timeline pour enregistrer une voix off."
+choose_microphone = "Choisir un microphone"
+microphone_unavailable = "Le microphone n’est pas prêt. Sélectionnez un appareil et réessayez."
+microphone_changed = "Le microphone sélectionné a changé. Vérifiez l’appareil et recommencez."
+ready = "Prêt à enregistrer"
+preparing = "Préparation du microphone…"
+recording = "Enregistrement en cours"
+paused = "En pause"
+saving = "Enregistrement de la prise…"
+recovering = "Récupération de la prise…"
+save_pending = "Enregistré — écoutez avant d’ajouter"
+added = "Ajoutée à la piste audio"
+stopped = "Enregistrement arrêté"
+recording_ended = "L’enregistrement est terminé. Vous pouvez récupérer la partie sauvegardée ci-dessous."
+wait_hint = "Finalisation de l’enregistrement et vérification du fichier. Veuillez patienter."
+start = "Commencer l’enregistrement"
+pause = "Pause"
+resume = "Reprendre"
+finish = "Arrêter et vérifier"
+discard = "Supprimer cette prise"
+play_here = "Lire à partir de la prise"
+stop_playback = "Arrêter la lecture"
+cancel_title = "Supprimer cette voix off ?"
+cancel_message = "L’enregistrement sera arrêté et cette prise sera supprimée. L’audio déjà présent dans le projet sera conservé."
+keep_recording = "Conserver l’enregistrement"
+busy = "Terminez ou supprimez d’abord la voix off en cours."
+asset_name = "Voix off {time}"
+recover_count = "Prises inachevées ({count})"
+unknown_take = "Prise non reconnue"
+take_active = "Enregistrement toujours en cours"
+take_missing = "Fichier audio manquant"
+take_invalid = "Données de prise invalides"
+take_cancelled = "Annulée"
+recover = "Récupérer et ajouter"
+take_empty = "Aucun son reçu du microphone"
+
+[settings.automations.template.reveal_recording]
+description = "Afficher l'enregistrement dans le Finder à la fin d'un enregistrement Studio."
+name = "Afficher les enregistrements terminés"
+
+[settings.about]
+tagline = "De belles captures vidéo qui restent sur votre Mac."
+report_issue = "Signaler un problème"
+guide = "Guide d'utilisation"
+source = "Code source"
+wechat_title = "Suivre sur WeChat"
+wechat_hint = "Recherchez 向阳乔木推荐看"
+reward_title = "M'offrir un café"
+link_blog = "Blog"
+link_picks = "Sélection"
+reward_hint = "Scannez avec WeChat"
+privacy = "Les enregistrements et le traitement par les modèles locaux restent sur votre ordinateur. En activant la reconnaissance dans le cloud ou le traitement par IA, vous envoyez le contenu concerné au service choisi. La recherche de médias nécessite une connexion."
+license = "© {year} 向阳乔木 · AGPL-3.0 · Basé sur Cap"
+advanced = "Afficher les réglages avancés"
+advanced_hint = "Ajoute la page CLI et d’autres options d’enregistrement dans Général."
+advanced_recording = "Plus d’options d’enregistrement"
+advanced_recording_hint = "Les valeurs par défaut conviennent à la plupart des enregistrements. Ne les modifiez qu’en cas de besoin."
+
+[settings.ai]
+account_note = "Connectez-vous dans le navigateur pour utiliser votre abonnement {name}. Aucune clé API requise."
+advanced = "Avancé"
+authorize = "Via connexion"
+check = "Tester"
+cloud_description = "L'audio est envoyé au service, qui facture à l'usage. Les clés API restent dans votre trousseau."
+cloud_setup = "Pas encore configuré · ajoutez sa clé API dans Reconnaissance cloud"
+cloud_tag = "Cloud"
+cloud_title = "Reconnaissance dans le cloud"
+common_models = "Modèles"
+configure = "Configurer"
+default_cloud_note = "Audio envoyé au service · facturation à l'usage"
+default_label = "Par défaut"
+default_local_note = "Exécution locale · l'audio reste sur votre ordinateur"
+default_tag = "Par défaut"
+delete = "Supprimer"
+disk_total = "{size} sur le disque"
+disk_used = "{size} sur le disque"
+download = "Télécharger"
+downloaded = "Téléchargé"
+downloading = "Téléchargement : {percent} %"
+edit = "Modifier"
+field_account = "Compte"
+field_address = "Adresse"
+field_key = "Clé API"
+field_model = "Modèle"
+get_key = "Obtenir une clé API"
+group_account = "Connexion"
+group_provider = "Fournisseur"
+group_relay = "Relais"
+key_optional = "Généralement inutile pour un service local"
+key_placeholder = "Collez la clé API"
+key_saved = "Enregistrée {tail} · laissez vide pour la conserver"
+key_unverified = "Clé non vérifiée"
+llm_add = "Ajouter un fournisseur…"
+llm_default = "Modèle par défaut"
+llm_description = "La révision des sous-titres, la traduction et les scripts du prompteur utilisent le même modèle par défaut."
+llm_empty = "Aucun modèle de langage pour le moment."
+llm_title = "Modèles de texte"
+local_description = "S'exécutent sur votre ordinateur après un téléchargement unique. Qwen prend en charge les Mac avec puce Apple ; choisissez Whisper sur les autres appareils."
+local_tag = "Local"
+local_title = "Modèles locaux"
+model_placeholder = "Nom du modèle"
+needs_download = "À télécharger une fois ({size}), puis utilisable hors ligne"
+not_set = "Non configuré"
+not_signed_in = "Non connecté"
+ready = "Prêt"
+ready_ms = "Prêt · {ms} ms"
+recognizer_description = "Les sous-titres utilisent cette méthode par défaut. Qwen en local est recommandé : gratuit, hors ligne et performant pour la narration en chinois. Les sous-titres automatiques après enregistrement utilisent uniquement les modèles locaux téléchargés."
+recognizer_title = "Sous-titres"
+recommended = "Recommandé"
+remove = "Retirer"
+retired_name = "Ancien modèle Parakeet"
+retired_note = "N'est plus utilisé, vous pouvez le supprimer · {size} sur le disque"
+save = "Enregistrer"
+save_settings_failed = "Impossible d’enregistrer l’adresse du service et le modèle. Réessayez."
+saving = "Vérification et enregistrement…"
+sign_in_again = "Se reconnecter"
+sign_in_with = "Se connecter avec {name}"
+sign_out = "Se déconnecter"
+signed_in = "Connecté"
+signed_in_as = "Connecté : {account}"
+signing_in = "Terminez la connexion dans le navigateur…"
+test = "Tester la connexion"
+test_failed = "Échec de la connexion"
+test_passed = "Connecté · {ms} ms"
+testing = "Test en cours…"
+
+[settings.review]
+title = "Optimisation des sous-titres par IA"
+enabled = "Réviser les sous-titres après leur génération"
+description = "Utilise le modèle de langage par défaut pour corriger les erreurs de reconnaissance évidentes et masquer les tics de langage sans valeur sémantique. Seul le texte des sous-titres est envoyé ; l'audio reste inchangé. Dans les projets existants, la révision n'a lieu qu'à votre demande."
+edit_rules = "Modifier les consignes de révision"
+save = "Enregistrer les consignes"
+restore = "Rétablir les consignes par défaut"
+saved = "Enregistré"
+save_failed = "Impossible d'enregistrer. Les consignes doivent contenir entre 1 et 12 000 caractères."
+
+[settings.stock]
+title = "Banques de médias"
+description = "Connectez des sources de photos et de vidéos. Les clés restent dans le trousseau système de ce Mac. Enregistrer une clé ne vérifie pas l'accès au service."
+unsplash_description = "Photographie · utilise une clé d'accès Unsplash"
+pixabay_description = "Photos et vidéos"
+configured = "Configuré"
+not_configured = "Non configuré"
+configure = "Configurer la clé"
+edit = "Modifier"
+unsplash_placeholder = "Collez votre clé d'accès Unsplash"
+pixabay_placeholder = "Collez votre clé API Pixabay"
+save = "Enregistrer la clé"
+remove = "Supprimer la clé"
+get_key = "Obtenir une clé"
+saved = "Enregistrée dans le trousseau système. L'accès au service n'a pas été testé."
+removed = "La clé a été supprimée de cet appareil."
+invalid_key = "Saisissez une clé API complète (8 à 512 caractères ASCII, sans espaces ni sauts de ligne)."
+save_failed = "Impossible d'enregistrer la clé. Vérifiez l'accès au trousseau système et réessayez."
+remove_failed = "Impossible de supprimer la clé. Vérifiez l'accès au trousseau système et réessayez."
+
+[onboarding.customize.captions]
+description = "Qwen3-ASR gratuit et hors ligne sur votre Mac, ou Doubao et d'autres services cloud"
+title = "Sous-titres par IA"
+
+[onboarding.faq.captions]
+answer = "Générez-les depuis l'onglet Sous-titres de l'éditeur. Par défaut, Qwen3-ASR fonctionne gratuitement sur votre Mac et l'audio n'en sort jamais. Vous pouvez configurer des services cloud comme Doubao dans Réglages → Modèles d'IA."
+question = "Comment les sous-titres sont-ils créés ?"
+
+[transcription]
+qwen_missing_server = "Le composant llama-server manque à cette copie de Changlu ; réinstallez Changlu."
+qwen_name = "Qwen3-ASR (local)"
+qwen_not_installed = "Téléchargez d'abord Qwen3-ASR dans Réglages → Modèles d'IA."
+
+[editor.panel.audio_ducking]
+title = "Baisser la musique pendant la parole"
+description = "Réduit ce clip de 12 dB lorsque le microphone capte de la parole, puis rétablit progressivement son volume."
+no_microphone = "Cet enregistrement n'a pas de piste de microphone. La réduction automatique de la musique nécessite de la parole enregistrée au microphone."
+microphone_muted = "Le microphone est coupé. Ce clip conserve son volume actuel jusqu'à la réactivation du son du microphone."
+
+[editor.export.captions]
+current_note_idle = "Exporte les sous-titres actuellement enregistrés. Le traitement inachevé ne sera pas inclus dans cette vidéo."
+waiting = "Préparation des sous-titres avant exportation"
+needs_attention = "Les sous-titres nécessitent votre attention"
+recognizing = "Transcription de la parole…"
+aligning = "Ajustement du minutage des sous-titres…"
+reviewing = "Révision des sous-titres…"
+translating = "Traduction des sous-titres…"
+current = "Exporter avec les sous-titres actuels"
+current_note = "Exporter maintenant utilise les sous-titres actuellement enregistrés. Leur traitement continue en arrière-plan."
+cancel_wait = "Annuler l'attente"
+check = "Vérifier les sous-titres"
+setup_required = "Terminez la préparation de l'enregistrement avant d'attendre les sous-titres."
+not_started = "Le traitement des sous-titres n'a pas démarré. Vérifiez ses réglages ou exportez la version actuelle."
+project_changed = "Le projet a changé pendant la préparation de l'exportation. Relancez l'exportation pour utiliser la dernière version."
+
+[editor.review]
+action = "Optimisation des sous-titres par IA"
+running = "Optimisation des sous-titres…"
+proofreading = "Révision des sous-titres · {completed}/{total} lignes"
+reflow = "Ajustement des retours à la ligne · {completed}/{total} lots"
+saving = "Enregistrement des sous-titres…"
+request_timeout = "L’IA a mis trop de temps à réviser un lot. Les sous-titres d’origine ont été conservés. Réessayez."
+cancel = "Annuler"
+hidden = "Masqué dans les sous-titres"
+invalid = "La réponse de révision n'a pas passé la validation. Les sous-titres originaux ont été conservés ; réessayez."
+changed = "Les sous-titres ou les traductions ont changé. Le traitement automatique a été mis en pause pour conserver vos modifications ; vous pouvez demander une nouvelle révision."
+setup = "Configurez un modèle de langage dans Réglages pour réviser les sous-titres."
+interrupted = "La précédente révision des sous-titres a été interrompue. Relancez-la pour continuer."
+waiting_save = "Les sous-titres ne sont pas encore enregistrés. Réessayez de les enregistrer pour poursuivre le traitement."
+retry_processing = "Réessayer et continuer"
+translation_failed = "Les sous-titres anglais n'ont pas été terminés. Réessayez pour continuer en conservant les traductions existantes."
+recovery_notice = "Les sous-titres existants ont été conservés. Le traitement automatique n'a pas pu continuer."
+record_missing = "La tâche de sous-titrage précédente est introuvable."
+record_damaged = "La tâche de sous-titrage précédente contient des données invalides."
+record_unreadable = "Impossible de lire l'état des sous-titres : {error}"
+retain_current = "Conserver les sous-titres actuels"
+retain_note = "Termine ce traitement automatique. Vous pourrez ensuite réviser ou traduire les sous-titres manuellement."
+recheck = "Vérifier à nouveau"
+summary = "L’IA a modifié {count} mots, marqués ci-dessous"
+next = "Suivant"
+revert = "Rétablir"
+clean = "L’IA n’a rien trouvé à modifier"
+settled = "Toutes les modifications de l’IA sont traitées"
+
+[editor.setup]
+notice = "Votre enregistrement est sauvegardé. La préparation automatique n'est pas terminée."
+retry = "Poursuivre la préparation"
+keep = "Conserver les modifications actuelles"
+keep_note = "Termine la préparation automatique de cet enregistrement. Vous pouvez le modifier manuellement."
+changed = "Cet enregistrement a changé. Les modifications actuelles ont été conservées et les réglages automatiques n'ont pas été réappliqués."
+unsupported = "La tâche de préparation enregistrée ne peut pas être lue en toute sécurité."
+not_persisted = "Impossible d'enregistrer la préparation pour la reprendre après un redémarrage : {error}"
+cleanup_failed = "Impossible de mettre à jour l'état de reprise de la préparation. Réessayez."
+
+[brand]
+name = "Changlu"
+alt_name = "畅录"
+
+[asr]
+auth_failed = "{service} a refusé la clé API. Vérifiez la clé et assurez-vous que le service est activé pour celle-ci."
+connection_failed = "Impossible de joindre {service} : {detail}"
+failed = "Échec de {service} ({code}) : {detail}"
+invalid_key = "La clé API contient des espaces."
+keychain_failed = "Impossible d'enregistrer la clé dans le trousseau"
+no_key = "Configurez d'abord {service} dans Réglages → Modèles d'IA."
+quota = "Quota de {service} épuisé ou paiement en retard : {detail}"
+unreadable = "{service} a renvoyé une réponse que Changlu ne peut pas lire."
+
+[ai]
+fewer_speech_services = "Afficher moins de services vocaux"
+more_speech_services = "Autres services vocaux ({count})"
+discovery_fetch = "Obtenir les modèles"
+discovery_choices = "Modèles récupérés"
+discovery_loading = "Récupération des noms de modèles…"
+discovery_found = "{count} noms de modèles récupérés. Sélectionnez-en un ou conservez le nom saisi ; la disponibilité est vérifiée lors de l'enregistrement."
+discovery_empty = "Aucun modèle correspondant n'a été renvoyé. Vous pouvez toujours saisir un nom de modèle."
+discovery_unsupported = "Cette adresse ne prend pas en charge la découverte automatique des modèles. Saisissez un nom de modèle."
+discovery_missing_key = "Saisissez une clé API avant de récupérer les modèles."
+discovery_authentication = "Le service a refusé la clé API ou l'autorisation d'accès. Vérifiez la clé ou saisissez un nom de modèle."
+discovery_http = "La demande de liste des modèles a échoué (HTTP {status}). Vous pouvez toujours saisir un nom de modèle."
+discovery_connection = "Impossible de joindre le service de modèles. Vérifiez l'adresse ou réessayez. La saisie manuelle reste disponible."
+discovery_timeout = "La récupération des modèles a expiré. Réessayez ou saisissez un nom de modèle."
+discovery_response = "Le service a renvoyé une liste de modèles illisible. Saisissez un nom de modèle."
+discovery_limit = "La liste des modèles dépasse la taille prise en charge. Saisissez un nom de modèle."
+address_invalid = "L'adresse doit utiliser https, ou http pour un service sur cet ordinateur."
+model_missing = "Choisissez ou saisissez un nom de modèle."
+oauth_failed = "Échec de la connexion ({status}) : {detail}"
+oauth_network = "Impossible de joindre le service de connexion : {detail}"
+oauth_cancelled = "Connexion annulée."
+oauth_timeout = "La connexion a expiré. Réessayez."
+oauth_done = "Connecté. Vous pouvez revenir à Changlu."
+oauth_port_busy = "Le port {port} de ce Mac est occupé. Fermez les autres apps en cours de connexion (comme Codex CLI) puis réessayez."
+oauth_state = "La connexion ne correspond pas à cette demande. Réessayez."
+oauth_incomplete = "La connexion n'a pas abouti."
+oauth_no_plan = "Ce compte ChatGPT ne peut pas encore utiliser son abonnement via l'API. Connectez-vous plutôt avec Codex."
+oauth_expired = "La connexion à {name} a expiré. Reconnectez-vous dans les réglages."
+
+[ai.asr.doubao]
+name = "Doubao Speech"
+note = "Reconnaissance dans le cloud avec minutage par mot. L'audio est envoyé au service ; des frais s'appliquent."
+
+[ai.asr.siliconflow]
+name = "SiliconFlow"
+note = "Choisissez Qwen3-ASR, SenseVoice ou d'autres modèles vocaux dans le cloud."
+
+[ai.asr.glm]
+name = "Zhipu GLM"
+note = "Les longs enregistrements sont divisés en segments plus courts, puis réunis sous forme de sous-titres."
+
+[ai.asr.stepfun]
+name = "StepFun"
+note = "Transcrit les enregistrements envoyés avec Step ASR. Les tarifs du fournisseur s'appliquent."
+
+[ai.asr.mimo]
+name = "Xiaomi MiMo"
+note = "Reconnaît le cantonais, le wu, le hokkien et le sichuanais."
+
+[ai.asr.groq]
+name = "Groq (Whisper)"
+note = "Renvoie le minutage des phrases. Pas encore testé ici."
+
+[ai.asr.openai]
+name = "OpenAI"
+note = "whisper-1 renvoie le minutage des phrases. Pas encore testé ici."
+
+[ai.asr.local_server]
+name = "Serveur local (compatible OpenAI)"
+note = "Un serveur de reconnaissance que vous exécutez sur ce Mac, comme mlx-qwen3-asr. L'audio n'en sort jamais."
+
+[ai.asr.custom]
+name = "Personnalisé (compatible OpenAI)"
+note = "Tout service proposant /audio/transcriptions."
+
+[ai.llm]
+doubao = "Doubao (Ark)"
+hunyuan = "Tencent Hunyuan"
+mimo = "Xiaomi MiMo"
+qianfan = "Baidu Qianfan"
+qwen = "Qwen"
+siliconflow = "SiliconFlow"
+stepfun = "StepFun"
+tokendance = "Tokendance"
+zhipu = "Zhipu GLM"
+
+[settings.cover]
+title = "Images de couverture IA (facultatif)"
+description = "Générez des fonds avec votre fournisseur d’images configuré. Les titres restent modifiables sur ce Mac. Configurez une clé dédiée aux images ; les clés texte et voix ne sont jamais reprises automatiquement. Enregistrer ne génère aucune image."
+not_configured = "Non configuré"
+model = "ID du modèle d’image"
+key = "API Key"
+key_hint = "Laissez vide pour conserver la clé d’image enregistrée"
+invalid_model = "Saisissez un ID de modèle d’image valide."
+saved = "Enregistré. Aucune image n’a été générée."
+save_failed = "Enregistrement impossible. Vérifiez la clé d’image et réessayez."
+removed = "Configuration d’images supprimée"
+remove = "Supprimer la configuration"
+fetch_models = "Obtenir les noms des modèles"
+models_found = "Choisissez un modèle reçu ou saisissez son ID. Cette liste ne valide pas la génération."
+models_empty = "Aucun modèle d’image reçu. Vous pouvez saisir un ID de modèle ou de point d’accès."
+models_failed = "Impossible d’obtenir les noms. Vérifiez la clé ou saisissez l’ID manuellement."
+
+provider_ark = "Doubao · Volcengine Ark"
+provider_custom = "Personnalisé (compatible OpenAI)"
+provider = "Fournisseur"
+address = "URL de base API"
+auth_failed = "Échec de l’authentification. Vérifiez la clé, le fournisseur et l’URL."
+permission_failed = "Cette clé ne dispose pas des droits d’accès."
+network_failed = "Connexion impossible. Vérifiez l’URL et le réseau."
+listing_unavailable = "Cet endpoint ne fournit pas de liste. Saisissez l’ID du modèle."
+rate_limited = "Trop de requêtes. Réessayez plus tard."
+invalid_address = "Saisissez une URL HTTPS valide. HTTP est autorisé en local."
+choose_model = "Charger les modèles ou saisir un ID"
+choose_from_list = "Choisir dans la liste"
+edit_model = "Modifier l’ID du modèle"
+
+[editor.cover]
+model_not_activated = "Ce modèle d’image n’est pas activé pour votre compte. Activez-le dans la console Volcengine Ark ou sélectionnez un modèle déjà activé."
+open = "Fond IA"
+configure = "Configurez les images de couverture dans Réglages → Modèles IA."
+description_hint = "Décrivez le fond, les couleurs et l’ambiance. Les titres seront ajoutés localement."
+description_required = "Saisissez une description du fond (8 000 octets maximum)."
+generating = "Génération…"
+asset_name = "Fond IA"
+authentication = "Vérifiez la clé API d’images et les droits du service dans les réglages."
+changed = "Le projet ou la carte a changé. Générez à nouveau pour la carte actuelle."
+unsupported_size = "Le modèle d’image ne prend pas en charge cette taille de canevas."
+timeout = "La requête a expiré. Réessayer envoie une nouvelle demande de génération."
+rate_limited = "Le service d’images est occupé. Patientez avant de relancer."
+http_error = "Le service a renvoyé HTTP {status}. Vérifiez sa configuration avant de réessayer."
+rejected = "Le service a refusé la requête. Modifiez la description ou vérifiez le modèle."
+network_error = "Service d’images inaccessible. Vérifiez la connexion."
+invalid_image = "L’image reçue n’a pas pu être vérifiée. Aucun fond n’a été appliqué."
+save_failed = "Impossible d’enregistrer le fond. L’image est conservée ; réessayez de l’appliquer ou de l’enregistrer."
+
+[dialog.teleprompter.follow]
+title = "Suivi vocal"
+privacy = "Seul le son du microphone est envoyé à Doubao lorsque le suivi est actif ; le script reste sur ce Mac. Votre tarif Doubao s’applique."
+connecting = "Connexion à Doubao…"
+listening = "Suivi de votre voix"
+manual = "Pause pour le contrôle manuel. Le son n’est plus envoyé."
+recording_paused = "L’enregistrement est en pause. Reprenez le suivi vocal quand vous le souhaitez."
+muted = "Le microphone est coupé. Réactivez-le avant de continuer."
+microphone = "Choisissez un microphone dans la fenêtre d’enregistrement avant d’activer le suivi vocal."
+transition = "L’entrée d’enregistrement a changé. Continuez pour reconnecter."
+key_missing = "Configurez d’abord le service vocal officiel Doubao dans les réglages."
+endpoint = "Le suivi utilise uniquement le service vocal officiel Doubao. Vérifiez son adresse dans les réglages."
+permission = "Doubao a refusé la connexion. Vérifiez la clé et l’accès à la reconnaissance vocale en continu."
+network = "Connexion interrompue. Continuez pour réessayer."
+audio_lag = "Le son du microphone n’a pas pu suivre. Continuez pour reconnecter."
+service = "Doubao n’a pas pu traiter cette session. Vérifiez le service et réessayez."
+script = "Ajoutez un script avant de commencer. Les très longs paragraphes peuvent nécessiter des sauts de ligne."
+layout = "La mise en page du script est en cours. Réessayez."
+settings = "Ouvrir les réglages"
+choose_microphone = "Choisir le microphone"
+apple_privacy = "Suit votre voix avec la reconnaissance Apple sur cet appareil. Aucun compte cloud requis."
+apple_connecting = "Démarrage de la reconnaissance vocale Apple…"
+apple_permission = "Autorisez Changlu à utiliser la reconnaissance vocale dans Réglages Système."
+apple_unavailable = "La reconnaissance vocale locale est indisponible pour cette langue ou ce Mac."
+apple_interrupted = "La reconnaissance vocale a été interrompue. Appuyez sur Lecture pour réessayer."
+apple_manual = "Suivi vocal en pause. Appuyez sur Espace pour reprendre."
+waiting = "En attente de lecture"
+pause_action = "Mettre en pause"
+start_action = "Démarrer le suivi vocal"
+scroll_action = "Démarrer le défilement"
+previous_sentence = "Phrase précédente"
+next_sentence = "Phrase suivante"
+use_steady = "Passer au défilement régulier"
+
+[editor.workbench]
+captions_hidden = "Les sous-titres sont masqués dans l’aperçu et à l’exportation."
+content = "Contenu"
+translation = "Traduction"
+previous = "Précédent"
+next = "Suivant"
+back_audio = "Retour à l’audio"
+added_audio = "Audio ajouté"
+audio_empty = "Enregistrez une voix off ou ajoutez de la musique avec les boutons ci-dessus."
+adjust = "Ajuster"
+recognize_again = "Reconnaître à nouveau"
+text_video_edit = "Monter la vidéo par le texte"
+video_edit_hint = "Supprimer du texte ici coupe aussi la vidéo correspondante."
+caption_empty = "Générez des sous-titres à partir de votre enregistrement."
+adjust_style = "Modifier le style"
+original_audio = "Audio de l’enregistrement"
+no_microphone = "Cet enregistrement ne contient pas de piste microphone."
+voice_enhance = "Améliorer la voix"
+edit_all_captions = "Modifier tous les sous-titres"
+caption_editor_hint = "Cliquez sur un sous-titre pour le modifier. Sélectionnez du texte et faites un clic droit pour le supprimer. Seuls les sous-titres sont modifiés."
+delete_selected_text = "Supprimer le texte sélectionné"
+caption_text_placeholder = "Saisir le texte du sous-titre"
+setup_ai = "Configurer la correction IA"
+more_actions = "Autres actions"
+show_captions = "Afficher les sous-titres"
+my_styles = "Mes styles"
+
+[settings.ai_tabs]
+narration = "Synthèse vocale"
+recognition = "Reconnaissance des sous-titres"
+content = "Génération de contenu"
+cover = "Génération de couvertures"
+
+[settings.teleprompter]
+launcher = "Prompteur"
+launcher_active = "Le prompteur est ouvert"
+scrolling = "Défilement"
+mode = "Mode par défaut"
+mode_help = "S’applique à la prochaine ouverture du prompteur."
+steady = "Défilement régulier"
+speed = "Vitesse de défilement"
+speed_help = "Utilisée en mode régulier et réglable pendant la lecture."
+auto_start = "Démarrer avec l’enregistrement"
+auto_start_help = "Démarre après le compte à rebours si le prompteur est ouvert et prêt."
+writing = "Rédaction avec l’IA"
+writing_help = "Choisissez un modèle existant pour la rédaction des scripts."
+model = "Modèle de rédaction"
+use_content_model = "Utiliser le modèle de contenu par défaut"
+model_unavailable_short = "Modèle indisponible"
+model_unavailable = "Le modèle de rédaction est indisponible. Sélectionnez-en un autre dans Réglages → Prompteur."
+narration = "Lecture à voix haute"
+narration_help = "La voix système de macOS lit le début du script ou un court exemple."
+narration_speed = "Vitesse de lecture"
+read_sample = "Écouter"
+stop_reading = "Arrêter"
+read_failed = "Lecture impossible. Vérifiez les réglages vocaux de macOS."
+save_failed = "Impossible d’enregistrer le réglage. Réessayez."
+
+[settings.speech]
+checking = "Vérification de la clé API enregistrée…"
+disconnected = "Aucune clé API enregistrée"
+recognition_key = "Utilisation de la clé Doubao de la reconnaissance des sous-titres"
+dedicated_key = "Utilisation d’une clé dédiée à la synthèse vocale"
+recognition_permission = "Si la clé de reconnaissance ne permet pas la synthèse, utilisez une clé dédiée."
+replace_key = "Utiliser une autre clé API"
+default_model = "Synthèse vocale Doubao 2.0"
+cloned_model = "Clonage vocal Doubao 2.0"
+custom_voice = "Voix personnalisée"
+advanced = "Avancé"
+title = "Synthèse vocale Doubao"
+description = "La CLI utilise ce modèle et cette voix pour générer une narration. La clé API est conservée dans le trousseau macOS."
+key = "Clé API vocale Doubao"
+key_hint = "Collez votre clé API vocale Doubao"
+model = "ID de la ressource du modèle"
+voice_label = "Voix"
+stop_preview = "Arrêter"
+voice = "ID de la voix"
+voice_list = "Catalogue des voix"
+preview_failed = "Doubao n’a pas pu générer l’extrait. Réessayez ou choisissez une autre voix."
+preview = "Écouter un extrait"
+working = "Traitement…"
+sample = "Bonjour, voici un exemple de votre voix de narration Changlu."
+preview_done = "Extrait lu."
+saved = "Enregistré. La CLI utilisera ce modèle et cette voix."
+save_failed = "Impossible d’enregistrer les paramètres vocaux. Réessayez."
+key_required = "Saisissez une clé API vocale Doubao."
+invalid_settings = "Vérifiez les identifiants du modèle et de la voix."
+play_failed = "Impossible de lire l’extrait. Vérifiez la sortie audio."
+
+[settings.export_folder]
+save_failed = "Impossible d’enregistrer le dossier d’export. Réessayez."
+title = "Dossier d’export"
+description = "Dossier par défaut des vidéos, sous-titres et couvertures. Modifiable lors de l’export."
+default_location = "Utiliser le dernier emplacement du système"
+
+[editor.assistant]
+no_changes = "Aucun contenu correspondant à modifier. Le projet reste inchangé."
+favorites = "Favoris"
+custom_model = "Modèle personnalisé : {model}"
+skills = "Compétences"
+skill_search = "Rechercher une compétence…"
+skill_notice = "La compétence sélectionnée est envoyée au modèle. Changlu prévisualise les modifications sans exécuter ses scripts."
+skill_none = "Aucune compétence"
+skill_import = "Importer SKILL.md"
+skill_loading = "Chargement…"
+skill_empty = "Aucune compétence trouvée. Importez un fichier SKILL.md."
+skill_invalid = "Choisissez un fichier SKILL.md valide (64 Ko maximum)."
+welcome = "What would you like to create?"
+copy_reply = "Copy response"
+details = "View details"
+edit_request = "Edit and retry"
+send_shortcut = "⌘ Enter to send"
+caption_edits = "Caption text changes"
+translate = "Translate captions"
+suggest_rewrite = "Rewrite captions"
+suggest_fillers = "Remove filler words"
+model_search = "Search models…"
+model_settings = "Model settings"
+model_empty = "No matching models"
+default_agent = "Agent default"
+new_chat = "Nouvelle conversation"
+working = "Préparation des modifications…"
+suggest_cover = "Créer une couverture"
+title = "Assistant IA"
+notice = "Envoie votre demande, les réglages de la chronologie et jusqu’à 80 sous-titres au modèle de texte configuré. Vérifiez les modifications avant de les appliquer."
+placeholder = "Décrivez une modification ou une idée de couverture…"
+configure = "Configurez un modèle de génération de contenu dans les réglages."
+request_limit = "Saisissez une demande de 8 000 octets maximum."
+invalid = "La proposition contient une modification invalide ou non prise en charge. Précisez votre demande."
+cut_blocked = "Cette coupe affecte une transition, un carton ou le dernier clip. Choisissez une autre plage."
+failed = "La demande a échoué. Réessayez."
+changed = "Le projet a changé. Générez une nouvelle proposition."
+applied = "Modifications appliquées. Utilisez Annuler pour revenir en arrière."
+apply = "Appliquer"
+send = "Envoyer"
+stop = "Arrêter"
+duration = "Durée"
+cut = "Retirer du clip"
+zoom = "Ajouter un zoom"
+audio = "Volume audio"
+camera = "Caméra"
+captions = "Sous-titres"
+visible = "Afficher"
+hidden = "Masquer"
+
+[settings.agents]
+models_no_matches = "Aucun modèle correspondant"
+search_models = "Rechercher un modèle"
+content_default = "Par défaut pour le contenu"
+prepare = "Télécharger et connecter"
+preparing = "Préparation de l’assistant…"
+prepare_failed = "Impossible de préparer l’assistant. Vérifiez votre connexion et réessayez."
+use_for_content = "Choisir le modèle de contenu"
+choose_model = "Choisir un modèle"
+show_unavailable = "Afficher les assistants indisponibles"
+hide_unavailable = "Masquer les assistants indisponibles"
+title = "Local AI agents (ACP)"
+description = "Connectez un assistant installé ou téléchargez son adaptateur. Les modèles connectés servent aux sous-titres, aux traductions et aux textes du prompteur."
+save_failed = "Could not save the agent."
+invalid_command = "Choose an executable using an absolute path. Arguments must be a JSON array of strings."
+launch_failed = "Could not start this agent. Check its installation and command."
+protocol_error = "This agent returned an unsupported ACP response. Check its adapter version."
+disconnected = "The agent disconnected before completing the request."
+login_required = "Sign in using this agent’s CLI, then reconnect."
+timeout = "The agent did not respond in time."
+cancelled = "The agent cancelled this request."
+empty_reply = "The agent returned no text."
+connect = "Connecter"
+refresh = "Refresh models"
+remove = "Disconnect"
+detect = "Détecter les assistants"
+not_found = "Not detected"
+connected = "Connected"
+custom = "Ajouter un assistant personnalisé"
+name = "Display name"
+command = "Executable path"
+args = "Arguments (JSON array)"
+connecting = "Connecting…"
+
+[camera.avatar]
+title = "Avatar"
+camera = "Caméra"
+cat = "Chat"
+bear = "Ours"
+fox = "Renard"
+raven = "Corbeau"
+retro_robot = "Robot rétro"
+silver_presenter = "Présentateur aux cheveux argentés"
+studio_live = "Mina (2.5D)"
+cyber_neko = "Cyber Neko (2.5D)"
+sakura_live = "Sakura (2.5D)"
+kaito_live = "Kaito (2.5D)"
+haru_live = "Haru (2.5D)"
+ren_live = "Ren (2.5D)"
+copy_prompt = "Copier le prompt d'avatar IA"
+import_image = "Importer une image ou un pack d'avatar IA…"
+open_folder = "Ouvrir le dossier des avatars"
+prompt_copied = "Prompt d'avatar IA copié"
+importing = "Création de l'avatar 2.5D…"
+imported = "Avatar installé :"
+import_failed = "Impossible d'importer l'avatar"
+import_dialog_prompt = "Choisissez une image d'avatar IA (planche 2x1 ou portrait) ou un dossier de pack"
+manage_avatars = "Gérer les avatars…"
+
+[settings.avatars]
+studio_title = "Créer avec l'IA"
+studio_description = "Copiez le prompt dans Gemini, GPT ou Midjourney pour générer une planche 2×1 (ou un portrait de face), puis importez l'image pour créer un avatar 2.5D local."
+show_prompt = "Aperçu du prompt"
+hide_prompt = "Masquer le prompt"
+custom_title = "Mes avatars"
+custom_description = "Packs d'avatars 2.5D installés sur ce Mac."
+custom_empty = "Aucun avatar personnalisé pour le moment. Copiez le prompt ci-dessus puis importez l'image ici."
+builtin_title = "Avatars intégrés"
+builtin_description = "Basculez à tout moment entre la caméra et les avatars 2.5D intégrés."
+active = "Actif"
+use_avatar = "Utiliser"
+delete = "Supprimer"
+confirm_delete = "Confirmer la suppression"
+cancel = "Annuler"
+deleted = "Avatar supprimé :"
+delete_failed = "Impossible de supprimer l'avatar"
+
+[editor.cover_templates]
+canvas_hint = "Glissez pour déplacer · Double-cliquez sur le texte pour le modifier"
+cover = "Couverture"
+outro = "Fin"
+workspace = "Couverture"
+create_cover = "Créer une couverture"
+create_outro = "Ajouter une fin"
+intro_hint = "Créez l’ouverture de la vidéo. Vous pouvez aussi l’exporter en PNG."
+outro_hint = "Ajoutez un écran de fin après le dernier clip."
+preview_card = "Afficher dans le canevas"
+elements = "Éléments"
+
+[settings.general.app_icon]
+about_egg_unlocked = "Easter egg débloqué : toutes les icônes sont désormais disponibles."
+banner_apply = "Appliquer"
+banner_dismiss = "Plus tard"
+banner_unlocked_title = "Nouvelle icône débloquée : {name}"
+description = "Personnalisez votre icône du Dock et de la barre des menus en franchissant des étapes de création."
+lens_rule_exports = "Exports {done}/{total}"
+lens_rule_features = "Outils IA {done}/{total}"
+lens_rule_minutes = "Enregistré {done}/{total} min"
+owl_rule_exports = "Exporter {done}/{total} projets"
+owl_rule_night = "Ou la croiser la nuit (23:00–05:00)"
+owl_share_action = "Copier la carte et débloquer"
+owl_share_copied = "Carte copiée · Hibou Sage débloqué"
+owl_share_copied_again = "Carte copiée dans le presse-papiers"
+reason_director = "Les trois étapes de réalisateur sont terminées"
+reason_easter_egg = "Easter egg découvert"
+reason_exports = "Étape d'export atteinte"
+reason_night_owl = "Succès Oiseau de nuit débloqué"
+reason_share_card = "Merci d'avoir partagé votre carte Changlu"
+share_card_exports = "Exports"
+share_card_minutes = "Enregistré"
+status_active = "Active"
+status_locked = "Verrouillée"
+status_unlocked = "Débloquée"
+title = "Icône de l'application"
+
+[settings.general.app_icon.classic]
+subtitle = "Logo principal"
+title = "Cadre Classique"
+
+[settings.general.app_icon.lens]
+subtitle = "Director's Cut"
+title = "Objectif Obsidienne"
+
+[settings.general.app_icon.owl]
+subtitle = "Compagnon nocturne"
+title = "Hibou Sage"
+
+[dialog.teleprompter.library]
+scripts = "Textes"
+untitled = "Texte sans titre"
+title = "Titre (facultatif)"
+search = "Rechercher un titre ou du texte"
+new_script = "Nouveau"
+empty = "Aucun texte correspondant"
+blank = "Texte vide"
+duplicate = "Dupliquer"
+copy_title = "{title} (copie)"
+delete = "Supprimer"
+confirm = "Suppression définitive"
+transparency = "Transparence"

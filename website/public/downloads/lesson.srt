@@ -1,0 +1,34 @@
+1
+00:00:00,390 --> 00:00:02,229
+我们来做一张动态壁纸。
+Let’s make a live wallpaper.
+
+2
+00:00:03,760 --> 00:00:05,893
+嗯，先试试暖色调。
+Start with warm tones.
+
+3
+00:00:06,810 --> 00:00:08,910
+呃，再换成冰蓝色。
+Switch to ice blue.
+
+4
+00:00:09,447 --> 00:00:11,952
+调高起伏，让波峰更明显。
+Raise the peaks for a bolder shape.
+
+5
+00:00:12,590 --> 00:00:15,442
+啊，向右拖动，加快流速。
+Drag right to speed up the flow.
+
+6
+00:00:16,200 --> 00:00:17,673
+最后加一点珊瑚红。
+Finish with a touch of coral.
+
+7
+00:00:19,050 --> 00:00:21,200
+全屏预览，看看最终效果。
+Preview the result in full screen.
